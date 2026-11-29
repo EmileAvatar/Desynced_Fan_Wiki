@@ -1,0 +1,45 @@
+Desynced Fan Wiki (unofficial)
+==============================
+
+Game content
+------------
+Desynced and all game data, text, icons and images in assets/ are
+(c) Stage Games, Inc. All rights belong to their respective owners.
+This project is not affiliated with, endorsed or sponsored by
+Stage Games, Inc., Forklift Interactive or Gamersky Games.
+
+AI disclosure
+-------------
+This project's code and documentation were written with the help of AI:
+Claude (Anthropic), working in Claude Code, directed and reviewed by
+EmileAvatar. The game data, text and images in assets/ are not
+AI-generated. They are extracted unchanged from the game's files.
+
+Third-party code
+----------------
+tools/export_data.py imports the Lua loader from Desynced-Wiki-Scripts
+by Mazorlion (https://github.com/Mazorlion/Desynced-Wiki-Scripts,
+https://github.com/Mazorlion). That code is not included in this
+repository, and is used under the following license:
+
+MIT License
+
+Copyright (c) 2023 Mazorlion
+
+Permission is hereby granted, free of charge, to any person obtaining a copy
+of this software and associated documentation files (the "Software"), to deal
+in the Software without restriction, including without limitation the rights
+to use, copy, modify, merge, publish, distribute, sublicense, and/or sell
+copies of the Software, and to permit persons to whom the Software is
+furnished to do so, subject to the following conditions:
+
+The above copyright notice and this permission notice shall be included in all
+copies or substantial portions of the Software.
+
+THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
+FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE
+AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
+LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
+OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
+SOFTWARE.

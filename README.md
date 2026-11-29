@@ -1,0 +1,78 @@
+# Desynced Fan Wiki (unofficial)
+
+> **Unofficial fan tool. Not an official Desynced product.**
+> This is a free, non-commercial reference tool. It is not affiliated with, endorsed or sponsored by Stage Games, Inc., Forklift Interactive or Gamersky Games.
+>
+> *Desynced* and all game data, text, icons and images in this repository (`assets/`) are © Stage Games, Inc. All rights belong to their respective owners. The data was read from the game's own mod files (`mods/main.zip`) in a legally purchased copy of the game, for reference only. See the [Desynced EULA](https://store.steampowered.com/eula/1450900_eula_0).
+>
+> If you are a rights holder and want anything changed or removed, please get in touch and it will be done promptly.
+>
+> Built with the help of AI (Claude, by Anthropic). See [AI disclosure](#ai-disclosure). Data extraction uses [Desynced-Wiki-Scripts](https://github.com/Mazorlion/Desynced-Wiki-Scripts) by [Mazorlion](https://github.com/Mazorlion).
+
+A single-page reference for Desynced research and production chains:
+
+- **Left:** the research tree, laid out like the in-game tree. Branch tabs (Virus, Human, Robots, Alien, Blight) lead to sub-category tabs and tech boxes. Each box shows the research cost, the time, lines to the techs it needs first, and the items it unlocks.
+- **Right:** click any item to see a large image, its description and its **production chain**, stacked from the raw resource at the top to the finished item at the bottom. Each step shows the machine and craft time, extra ingredients beside the step they join, total base resources, and what the item is used in.
+- **Search** jumps to any item, component, bot or building.
+
+## Official links
+
+- [Desynced on Steam](https://store.steampowered.com/app/1450900/Desynced/): buy and play the game
+- [Official site](https://www.desyncedgame.com/)
+- [Desynced community wiki](https://wiki.desyncedgame.com/Main_Page): guides and full details
+- [Desynced EULA](https://store.steampowered.com/eula/1450900_eula_0)
+
+## Using it
+
+Open `index.html` in a browser. There's no server or build step, and it works offline.
+
+## Repository layout
+
+```
+index.html          the whole site (HTML, CSS and JS in one file)
+assets/data.js      generated game data: items, recipes, research tree
+assets/icons/       generated icons copied from the game files
+tools/export_data.py  regenerates assets/ from your own copy of the game
+```
+
+## Updating after a game patch
+
+You need Python 3.13+ and Desynced installed. Keep this repo next to a clone of Desynced-Wiki-Scripts:
+
+```
+<parent>/
+├── Desynced-Wiki-Scripts/          git clone https://github.com/Mazorlion/Desynced-Wiki-Scripts
+│   └── game_data/                  main.zip extracted here
+└── Desynced_Fan_Wiki/              this repo
+```
+
+1. **Extract the game's mod files.** Unzip `<Steam>\steamapps\common\Desynced\Desynced\Content\mods\main.zip` into `Desynced-Wiki-Scripts\game_data\`. You can skip `sounds/`, `scenarios/maps/` and `textures/landscape/`.
+2. **Set up Python once.** Run this in `Desynced-Wiki-Scripts`:
+   ```powershell
+   python -m venv .venv
+   .venv\Scripts\pip install lupa colorlog jinja2
+   ```
+3. **Export.** Run this in `Desynced_Fan_Wiki`:
+   ```powershell
+   ..\Desynced-Wiki-Scripts\.venv\Scripts\python tools\export_data.py
+   ```
+   Options: `--wiki-scripts DIR`, `--game-data DIR`, `--out DIR`.
+
+Notes:
+- Game durations are in ticks (5 ticks = 1 second). Research cost = recipe items × `progress_count`.
+- Descriptions use the game's markup: `<hl>…</>` is a highlighted value and `<bl>…</>` is a blue label.
+
+## Credits
+
+- **Data extraction:** [Desynced-Wiki-Scripts](https://github.com/Mazorlion/Desynced-Wiki-Scripts) by [Mazorlion](https://github.com/Mazorlion) (MIT License, © 2023 Mazorlion). These are the scripts used to export game data for the Desynced community wiki. Our exporter uses its Lua loader to read the game's data files. See [NOTICE](NOTICE).
+- **Project:** EmileAvatar.
+
+## AI disclosure
+
+This project was built with the help of AI: [Claude](https://www.anthropic.com/claude) (Anthropic), working in Claude Code. Directed and reviewed by EmileAvatar, Claude:
+
+- wrote the data exporter (`tools/export_data.py`), which reads items, recipes and the research tree from the game files using the Desynced-Wiki-Scripts loader and copies the icons;
+- designed and wrote the site (`index.html`): the research tree layout, production chain view, search and disclaimer footer;
+- researched Desynced's official pages (Steam page, community wiki, privacy policy, EULA) for the disclaimers, and wrote this README and the NOTICE.
+
+The game data, text and images are **not** AI-generated. They come straight from the game's files. AI can make mistakes, so if something looks wrong, check it in-game or on the [community wiki](https://wiki.desyncedgame.com/Main_Page) and open an issue.
