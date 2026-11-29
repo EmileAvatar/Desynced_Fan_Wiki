@@ -114,6 +114,7 @@
   .mach img { width: 30px; height: 30px; }
   .mach .t { color: var(--muted); }
   .mach .alt { display: block; font-size: 11px; color: var(--muted); }
+  .mach [data-id] { cursor: pointer; }
   .sides { display: flex; flex-direction: column; gap: 6px; }
   .sides .card { min-width: 0; padding: 4px 12px 4px 4px; }
   .sides .card img { width: 30px; height: 30px; }
@@ -125,6 +126,58 @@
   .chip b { color: var(--glow); }
   .empty { color: var(--muted); font-style: italic; }
   .err { padding: 40px; color: #ffb4a8; }
+
+  /* ---------- Types view ---------- */
+  body { grid-template-rows: auto auto auto 1fr auto; }
+  #subs2:empty { border: 0; }
+  #treeWrap.types { padding: 0 20px 24px; background-image: none; }
+  #treeWrap.types #tree, #treeWrap.research #filters, #treeWrap.research #list { display: none; }
+  .modebtn { display: flex; align-items: center; gap: 6px; padding: 4px 12px 4px 6px; background: var(--bg); border: 1px solid var(--line); border-radius: 4px; margin-right: 10px; }
+  .modebtn svg { width: 26px; height: 26px; }
+  .modebtn.on { border-color: var(--glow); background: var(--box); box-shadow: 0 0 8px #63d3ea55; }
+  #subs.typerow { padding: 8px 16px; gap: 8px; }
+  .typebtn { display: flex; align-items: center; gap: 8px; padding: 5px 12px 5px 5px; background: var(--bg); border: 1px solid var(--line); border-radius: 4px; }
+  .typebtn img { width: 32px; height: 32px; }
+  .typebtn span { color: var(--muted); font-size: 11px; }
+  .typebtn.on { border-color: var(--glow); background: var(--box); box-shadow: 0 0 8px #63d3ea55; }
+  #filters { position: sticky; top: 0; z-index: 5; display: flex; flex-wrap: wrap; align-items: center; gap: 6px; padding: 12px 0; background: var(--bg); border-bottom: 1px solid var(--line); margin-bottom: 4px; }
+  #filters .lbl { color: var(--muted); font-size: 12px; margin-right: 2px; }
+  .rchip { font-size: 12px; padding: 3px 10px; border-radius: 999px; background: var(--bg2); border: 1px solid var(--line); }
+  .rchip.on { border-color: var(--glow); color: #fff; background: var(--box2); }
+  .rchip i { display: inline-block; width: 8px; height: 8px; border-radius: 50%; margin-right: 5px; }
+  #filters label { margin-left: auto; font-size: 12px; color: var(--muted); display: flex; gap: 6px; align-items: center; cursor: pointer; }
+  .tierhead { display: flex; align-items: baseline; gap: 10px; margin: 18px 0 8px; padding-bottom: 4px; border-bottom: 1px dashed var(--line); }
+  .tierhead b { font-size: 13px; color: var(--glow); letter-spacing: .04em; }
+  .tierhead span { font-size: 12px; color: var(--muted); }
+  .grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(232px, 1fr)); gap: 8px; }
+  .ent { display: flex; gap: 10px; align-items: center; padding: 6px 10px 6px 6px; background: var(--box); border: 1px solid var(--line); cursor: pointer; min-width: 0; }
+  .ent:hover { border-color: var(--glow); }
+  .ent.on { border-color: var(--glow); background: #335468; box-shadow: 0 0 10px #63d3ea66; }
+  .ent.chain { border-color: #d4a25e99; }
+  .ent img { width: 46px; height: 46px; flex: none; background: #24333f; }
+  .ent .nm { font-size: 13px; line-height: 1.25; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
+  .ent .bd { display: flex; flex-wrap: wrap; gap: 4px; margin-top: 4px; }
+  .pill { font-size: 10px; line-height: 15px; padding: 0 6px; border-radius: 3px; background: #ffffff12; color: var(--muted); white-space: nowrap; }
+  .pill.t { color: var(--glow); background: #63d3ea1c; font-weight: 600; }
+  .pill.simple { color: #cfd8df; background: #cfd8df1f; }
+  .pill.advanced { color: #8fd18f; background: #8fd18f1f; }
+  .pill.hitech { color: #c79bff; background: #c79bff22; }
+  .pill.special { color: #f2b84b; background: #f2b84b22; }
+  .race-robot { background: #63d3ea; } .race-human { background: #f2b84b; } .race-alien { background: #b48cff; }
+  .race-blight { background: #ff7a7a; } .race-virus { background: #7dde6e; } .race-neutral { background: #93a7b7; }
+  .typecard-desc { color: var(--muted); font-size: 12px; margin: 10px 0 0; }
+  .prow { display: grid; grid-template-columns: 260px 1fr; gap: 12px; align-items: start; padding: 5px 0; border-bottom: 1px solid #ffffff0d; }
+  .prow .outs { display: flex; flex-wrap: wrap; gap: 4px; padding-top: 2px; }
+  .simtop { display: flex; align-items: center; gap: 12px; margin: 12px 0 4px; }
+  .simtop .ent { width: 260px; }
+  .simtop .note { color: var(--muted); font-size: 12px; }
+  .simneeds { display: flex; flex-wrap: wrap; align-items: center; gap: 6px; margin: 0 0 8px; }
+  .simneeds .lbl { color: var(--muted); font-size: 12px; }
+  .srow { display: grid; grid-template-columns: minmax(200px, 1fr) 22px minmax(200px, 1fr) 170px; align-items: center; gap: 8px; padding: 4px 0; }
+  .sarrow { color: var(--glow); font-size: 18px; text-align: center; }
+  .scost { display: flex; align-items: center; gap: 8px; font-size: 12px; color: var(--muted); line-height: 1.35; }
+  .facthead { display: flex; align-items: center; gap: 6px; margin: 12px 0 4px; font-size: 11px; text-transform: uppercase; letter-spacing: .1em; color: var(--muted); }
+  .facthead i { width: 8px; height: 8px; border-radius: 50%; }
 </style>
 </head>
 <body>
@@ -134,8 +187,9 @@
   <div class="branches" id="branches"></div>
 </header>
 <nav class="subs" id="subs"></nav>
+<nav class="subs" id="subs2"></nav>
 <main>
-  <div id="treeWrap"><div id="tree"></div></div>
+  <div id="treeWrap"><div id="filters"></div><div id="list"></div><div id="tree"></div></div>
   <section id="panel"></section>
 </main>
 <footer>
@@ -157,7 +211,7 @@
       <p><b>AI disclosure:</b> this project was built with the help of AI: <a href="https://www.anthropic.com/claude" target="_blank" rel="noopener">Claude</a> (Anthropic), working in Claude Code. Directed and reviewed by EmileAvatar, Claude:</p>
       <ul style="margin:4px 0 8px 18px;padding:0">
         <li>wrote the data exporter (<code>tools/export_data.py</code>), which reads items, recipes and the research tree from the game files using the Desynced-Wiki-Scripts loader and copies the icons;</li>
-        <li>designed and wrote this page: the research tree layout, production chain view, search and disclaimer;</li>
+        <li>designed and wrote this page: the Types view (resources, materials, components, buildings, bots, research data, production machines and Re-Simulator upgrades, in crafting and research order), the research tree layout, the production chain view, search and disclaimer;</li>
         <li>researched Desynced's official pages and EULA for the disclaimers, and wrote the README and notices.</li>
       </ul>
       <p>The game data, text and images themselves are not AI-generated. They come straight from the game's files. AI can make mistakes, so if something looks wrong, check it in-game or on the <a href="https://wiki.desyncedgame.com/Main_Page" target="_blank" rel="noopener">community wiki</a>.</p>
@@ -197,7 +251,7 @@ for (const e of ITEMS) for (const [k, n] of Object.entries(e.recipe?.inputs || {
 let state = { branch: "Robots", sub: "Basic", selected: null, chainIds: new Set() };
 
 // ================= research tree =================
-function renderBranches() {
+function researchNav() {
   $("#branches").innerHTML = TECH.branches.map(b =>
     `<button class="branch${b.icon ? "" : " noimg"}${b.name === state.branch ? " on" : ""}" data-branch="${esc(b.name)}">
       ${b.icon ? `<img class="ico" src="${src(b.icon)}" alt="">` : ""}${esc(b.name)}</button>`).join("");
@@ -233,7 +287,7 @@ function slot(id, n, cls = "") {
   return `<span class="slot ${cls}${on}" data-id="${esc(id)}" title="${esc(nameOf(id))}"><img class="ico" src="${iconOf(id)}" alt="">${n != null ? `<b>${n}</b>` : ""}</span>`;
 }
 
-function renderTree() {
+function researchTree() {
   const { ts, pos, ids } = layout(state.sub);
   const tree = $("#tree");
   tree.innerHTML = `<svg id="links"></svg>` + ts.map(t => {
@@ -294,7 +348,15 @@ function pickMachine(map, itemRace) {
   return list;
 }
 // machine names collide ("Production" for several human buildings) – add race when not robot
-const machName = id => { const r = byId[id]?.race; return esc(nameOf(id)) + (r && r !== "robot" ? ` (${esc(r)})` : ""); };
+// built-in (hidden) production units belong to a building: show and open that building instead
+// (e.g. c_human_refinery "Production" → the human "Refinery" building). Non-enemy buildings first.
+const HOST = {};
+for (const f of ITEMS) for (const c of f.builtin || []) {
+  const enemy = f.race === "virus" || ["Virus", "Hive"].includes(f.size);
+  if (byId[c]?.category === "hidden" && (!HOST[c] || (!enemy && HOST[c].enemy))) HOST[c] = { id: f.id, enemy };
+}
+const machineEntity = id => HOST[id]?.id ?? id;
+const machName = id => { const m = machineEntity(id), r = byId[m]?.race; return esc(nameOf(m)) + (r && r !== "robot" ? ` (${esc(r)})` : ""); };
 function rawTotals(id, mult, acc, seen) {
   const r = recipeOf(id);
   if (!r || seen.has(id)) { acc[id] = (acc[id] || 0) + mult; return; }
@@ -339,9 +401,11 @@ function machineHtml(step) {
   const ms = pickMachine(r.producers, e.race);
   if (!ms.length) return `<div class="mach"><span class="t">no machine listed</span></div>`;
   const [m, ...alts] = ms;
-  return `<div class="mach"><img class="ico" src="${iconOf(m.id)}" alt="">
-    <span>${machName(m.id)} <span class="t">· ${fmt(m.s)}s</span>
-    ${alts.length ? `<span class="alt">also: ${alts.map(a => `${machName(a.id)} ${fmt(a.s)}s`).join(", ")}</span>` : ""}</span></div>`;
+  // machine icon, name and each alternative are clickable (data-id) and open that machine
+  const me = machineEntity(m.id);
+  return `<div class="mach"><img class="ico" src="${iconOf(me)}" alt="" data-id="${esc(me)}">
+    <span><span data-id="${esc(me)}">${machName(m.id)}</span> <span class="t">· ${fmt(m.s)}s</span>
+    ${alts.length ? `<span class="alt">also: ${alts.map(a => `<span data-id="${esc(machineEntity(a.id))}">${machName(a.id)} ${fmt(a.s)}s</span>`).join(", ")}</span>` : ""}</span></div>`;
 }
 
 function renderPanel() {
@@ -358,7 +422,7 @@ function renderPanel() {
     let sub;
     if (i === 0) {
       const ms = pickMachine(se?.mining, se?.race);
-      sub = ms.length ? `Raw resource · mined by ${machName(ms[0].id)} (${fmt(ms[0].s)}s)` : `Raw · ${howMade(s.id)}`;
+      sub = ms.length ? `Raw resource · mined by <span data-id="${esc(machineEntity(ms[0].id))}">${machName(ms[0].id)}</span> (${fmt(ms[0].s)}s)` : `Raw · ${howMade(s.id)}`;
     } else {
       const r = s.r, ins = Object.entries(r.inputs).map(([k, n]) => `${n} ${esc(nameOf(k))}`).join(" + ");
       sub = `${ins} → ${r.amount || 1}`;
@@ -378,9 +442,10 @@ function renderPanel() {
     ${e.desc ? `<p class="desc">${rich(e.desc)}</p>` : ""}
     ${(e.techs || []).length ? `<div class="techs">Unlocked by: ${e.techs.map(t => `<span class="tlink" data-tech-link="${t}">${esc(techById[t].name)} <span style="color:var(--muted)">· ${esc(techById[t].category)}</span></span>`).join("")}</div>` : ""}
     </div><img class="ico bigimg" src="${iconOf(id)}" alt="${esc(e.name)}"></div>
+    ${hasTotals ? `<h3>Base resources per 1 ${esc(e.name)}</h3><div class="chips">${Object.entries(totals).sort((a, b) => b[1] - a[1]).map(([k, n]) => `<span class="chip" data-id="${esc(k)}"><img class="ico" src="${iconOf(k)}" alt=""><b>${fmt(n)}×</b>${esc(nameOf(k))}</span>`).join("")}</div>` : ""}
+    ${typeof simInfo === "function" ? simInfo(id) : ""}
     <h3>Production chain</h3>
     <div class="chainv">${chain}</div>
-    ${hasTotals ? `<h3>Base resources per 1 ${esc(e.name)}</h3><div class="chips">${Object.entries(totals).sort((a, b) => b[1] - a[1]).map(([k, n]) => `<span class="chip" data-id="${esc(k)}"><img class="ico" src="${iconOf(k)}" alt=""><b>${fmt(n)}×</b>${esc(nameOf(k))}</span>`).join("")}</div>` : ""}
     <h3>Used in (${uses.length})</h3>
     ${uses.length ? `<div class="chips">${uses.map(u => `<span class="chip" data-id="${esc(u.id)}"><img class="ico" src="${iconOf(u.id)}" alt=""><b>${u.n}×</b>${esc(nameOf(u.id))}</span>`).join("")}</div>` : `<p class="empty">Not an ingredient in anything.</p>`}`;
   $("#panel").scrollTop = 0;
@@ -391,33 +456,19 @@ function chainSet(id) {
   const set = new Set(), walk = x => { if (set.has(x)) return; set.add(x); const r = recipeOf(x); if (r) Object.keys(r.inputs).forEach(walk); };
   walk(id); return set;
 }
-function goToTech(techId) {
-  const t = techById[techId]; if (!t) return;
-  state.sub = t.category; state.branch = subToBranch[t.category] ?? state.branch;
-  renderBranches();
-}
-function select(id, jump) {
-  if (!byId[id]) return;
-  state.selected = id; state.chainIds = chainSet(id);
-  if (jump) {
-    const visible = (byId[id].techs || []).find(t => techById[t].category === state.sub)
-      || (byId[id].techs || []).find(t => subToBranch[techById[t].category]);
-    if (visible && techById[visible].category !== state.sub) goToTech(visible);
-  }
-  renderTree(); renderPanel();
-  if (jump) $(`.tech .slot.on`)?.scrollIntoView({ block: "nearest", inline: "nearest", behavior: "smooth" });
-  location.hash = id;
-}
+// select(), goToTech(), renderBranches() and renderTree() are defined in the second script below:
+// they switch between the Types view and the research-tree view.
 
 document.addEventListener("click", ev => {
   const b = ev.target.closest("[data-branch]");
-  if (b) { state.branch = b.dataset.branch; state.sub = TECH.branches.find(x => x.name === state.branch).subs[0].name; renderBranches(); renderTree(); return; }
+  if (b) { state.mode = "research"; state.top = b.dataset.branch; state.branch = b.dataset.branch; state.sub = TECH.branches.find(x => x.name === state.branch).subs[0].name; renderBranches(); renderTree(); return; }
   const s = ev.target.closest("[data-sub]");
   if (s) { state.sub = s.dataset.sub; renderBranches(); renderTree(); return; }
   const tl = ev.target.closest("[data-tech-link]");
   if (tl) { goToTech(tl.dataset.techLink); renderTree(); return; }
   const it = ev.target.closest("[data-id]");
-  if (it) { const inTree = !!ev.target.closest("#tree"); select(it.dataset.id, !inTree); $("#results").classList.remove("open"); return; }
+  // [data-stay]: clicking there only updates the right side (no tab jump)
+  if (it) { const inTree = !!ev.target.closest("#tree, [data-stay]"); select(it.dataset.id, !inTree); $("#results").classList.remove("open"); return; }
   if (!ev.target.closest(".search")) $("#results").classList.remove("open");
 });
 
@@ -432,9 +483,368 @@ $("#q").addEventListener("keydown", ev => {
   if (ev.key === "Escape") $("#results").classList.remove("open");
 });
 
-renderBranches();
+</script>
+
+<script>
+// ================= Types view + mode switch (Types tab, or a faction's Types / research tree) =================
+const TYPES = [
+  { key: "raw", name: "Raw Resources", icon: "metalore", subs: ["Mined", "Harvested / converted", "Extracted / special"],
+    desc: "Taken from the world, not crafted. The start of every production chain." },
+  { key: "mat", name: "Materials", icon: "metalplate", subs: ["Simple", "Advanced", "Hi-Tech", "Special"],
+    desc: "Crafted from raw resources and other materials. Listed in crafting order: everything appears below the things it's made from." },
+  { key: "comp", name: "Components", icon: "c_fabricator", subs: ["Small", "Medium", "Large", "Internal", "Built-in"],
+    desc: "Modules that plug into building and bot sockets. These are the machines: fabricators, miners, turrets, power." },
+  { key: "build", name: "Buildings", icon: "f_building1x1a", subs: ["Robot", "Human", "Alien", "Special", "Walls", "Foundations", "Other", "Enemies"],
+    desc: "Placed structures. Robot buildings are frames named after their sockets, e.g. 1x2 (1M1S) = 1 Medium + 1 Small." },
+  { key: "bots", name: "Bots", icon: "f_bot_1s_a", subs: ["Units", "Drones", "Enemies"],
+    desc: "Moving units and drones. Like buildings, they are frames with sockets for components." },
+  { key: "research", name: "Research Data", icon: null, subs: ["Datacubes", "Datakeys", "Research", "Other"],
+    desc: "Datacubes, datakeys and research items. These are used to pay for research in the tech tree." },
+  { key: "prod", name: "Production", icon: "c_assembler", subs: ["Crafting", "Mining", "Bots & drones", "Research"],
+    desc: "Every machine that makes something, with everything it can make and how long each takes. Built-in production units are shown as their building. Click a machine to see how to build it, or click any item to see that item." },
+  { key: "sim", name: "Simulator", icon: "f_building_sim", subs: ["Robot", "Human", "Virus", "Blight", "Alien"],
+    desc: "The Re-Simulator (a Robot building, unlocked by Gateway Technology) upgrades bots and components you already have. Charge it with datacubes or research, put the item in, and it comes out as the upgraded version. Robot upgrades work straight away; other factions first need their Simulation Core plugged into the Re-Simulator." },
+];
+const TYPE_BY_KEY = Object.fromEntries(TYPES.map(t => [t.key, t]));
+TYPE_BY_KEY.research.icon = (ITEMS.find(e => e.name === "Robotics Datacube") || {}).id;
+const GAME_TIER = { simple_material: ["Simple", "simple"], advanced_material: ["Advanced", "advanced"], hitech_material: ["Hi-Tech", "hitech"] };
+
+function classify(e) {
+  if (e.category === "hidden") return null;
+  const enemy = e.group === "frame" && (e.race === "virus" || ["Virus", "Hive"].includes(e.size));
+  if (e.group === "item") {
+    if (e.category === "resource")
+      return { type: "raw", sub: e.mining ? "Mined" : e.recipe ? "Harvested / converted" : "Extracted / special" };
+    if (GAME_TIER[e.category])
+      return { type: "mat", sub: recipeOf(e.id) ? GAME_TIER[e.category][0] : "Special" };
+    if (e.category === "research") {
+      const n = e.name;
+      return { type: "research", sub: /Cube/i.test(n) ? "Datacubes" : /Key/i.test(n) ? "Datakeys" : /Research/i.test(n) ? "Research" : "Other" };
+    }
+  }
+  // components with no recipe are built into frames / game logic – players never craft them
+  if (e.group === "component") return e.recipe ? { type: "comp", sub: e.category } : { type: "comp", sub: "Built-in", enemy: true };
+  if (e.group === "frame") {
+    if (e.category === "bot") return { type: "bots", sub: enemy ? "Enemies" : e.size === "Drone" ? "Drones" : "Units", enemy };
+    if (e.category === "other") return e.size === "Foundation" ? { type: "build", sub: "Foundations" } : { type: "bots", sub: "Drones" };
+    const sub = enemy ? "Enemies" : e.size === "Wall" ? "Walls" : e.size === "Human" ? "Human"
+      : (e.size === "Alien" || e.race === "alien") ? "Alien" : e.size === "Special" ? "Special"
+      : (e.race === "robot" && ["Small", "Medium", "Large"].includes(e.size)) ? "Robot" : "Other";
+    return { type: "build", sub, enemy };
+  }
+  return null;
+}
+const CLS = {}, TIER = {};
+for (const e of ITEMS) { const c = classify(e); if (c) { CLS[e.id] = c; TIER[e.id] = depth(e.id); } }
+
+Object.assign(state, { top: "all", mode: "types", type: "raw", subtype: "All", enemies: false, lastSel: {} });
+
+// header tab -> faction. "all" (the Types tab) shows every faction; shared (no-race) items show in every faction.
+const FACTION = { Virus: "virus", Human: "human", Robots: "robot", Alien: "alien", Blight: "blight" };
+function inScope(id) {
+  const c = CLS[id]; if (!c) return false;
+  if (c.enemy && !state.enemies) return false;
+  const f = FACTION[state.top];
+  if (f) { const r = byId[id].race || ""; if (r !== f && r !== "") return false; }
+  return true;
+}
+// ---------- Simulator type: Re-Simulator upgrades (from → to, charge, time, required core) ----------
+const RESIM = window.DESYNCED_RESIM || { upgrades: [], charges: [] };
+const CHARGE_LABEL = { robot: "Robot", human: "Human", virus: "Virus", blight: "Blight", alien: "Alien" };
+const RESIM_BUILDING = (ITEMS.find(e => (e.builtin || []).includes("c_resimulator")) || {}).id;
+const simInScope = u => { const f = FACTION[state.top]; return !f || u.charge === f; };
+const simList = () => RESIM.upgrades.filter(simInScope);
+const simShown = () => simList().filter(u => state.subtype === "All" || CHARGE_LABEL[u.charge] === state.subtype);
+const chipOf = (id, pre = "") => `<span class="chip" data-id="${esc(id)}"><img class="ico" src="${iconOf(id)}" alt="">${pre ? `<b>${pre}</b>` : ""}${esc(nameOf(id))}</span>`;
+const chargeIcon = c => (RESIM.charges.find(x => x.charge === c && x.amount === 1) || RESIM.charges.find(x => x.charge === c) || {}).item;
+
+function simCard(id) {
+  const e = byId[id] || { name: id };
+  const isBot = e.category === "bot" || ["Unit", "Drone", "Virus"].includes(e.size);   // upgrade-only frames have no category
+  const kind = e.group === "frame" ? (isBot ? "bot" : "building") : e.group === "component" ? (e.category === "hidden" ? "component" : `${e.category} component`) : e.group;
+  return `<div class="ent${id === state.selected ? " on" : ""}" data-id="${esc(id)}"><img class="ico" src="${iconOf(id)}" alt="">
+    <div style="min-width:0"><div class="nm">${esc(e.name)}</div><div class="bd"><span class="pill">${esc(kind || "")}</span></div></div></div>`;
+}
+function simRender() {
+  const T = TYPE_BY_KEY.sim, list = simShown();
+  let html = `<p class="typecard-desc">${esc(T.desc)}</p>`;
+  if (RESIM_BUILDING) html += `<div class="simtop" data-stay>${simCard(RESIM_BUILDING)}<span class="note">Click the building to see how to build it.</span></div>`;
+  for (const c of Object.keys(CHARGE_LABEL)) {
+    const ups = list.filter(u => u.charge === c); if (!ups.length) continue;
+    const charges = RESIM.charges.filter(x => x.charge === c);
+    const core = ups.find(u => u.requires)?.requires;
+    html += `<div class="tierhead"><b><i class="race-${c}" style="display:inline-block;width:9px;height:9px;border-radius:50%;margin-right:7px"></i>${CHARGE_LABEL[c]} upgrades</b><span>${ups.length}</span></div>
+      <div class="simneeds" data-stay>
+        <span class="lbl">Charge with:</span>${charges.map(x => chipOf(x.item, `+${x.amount}`)).join("")}
+        ${core ? `<span class="lbl" style="margin-left:10px">Needs plugged in:</span>${chipOf(core)}` : `<span class="lbl" style="margin-left:10px">No core needed</span>`}
+      </div>`;
+    for (const u of ups) html += `<div class="srow" data-stay>${simCard(u.from)}<span class="sarrow">→</span>${simCard(u.to)}
+      <div class="scost"><span class="slot" data-id="${esc(chargeIcon(c))}" title="${esc(nameOf(chargeIcon(c)))}"><img class="ico" src="${iconOf(chargeIcon(c))}" alt=""><b>${u.amount}</b></span>
+      <span>${u.amount} ${CHARGE_LABEL[c]} charge<br>⏱ ${fmt(u.seconds)}s</span></div></div>`;
+  }
+  if (!list.length) html += `<p class="empty">No Re-Simulator upgrades for this faction.</p>`;
+  $("#list").innerHTML = html;
+}
+// right-side panel: shown for items that are an upgrade, or can be upgraded
+function simInfo(id) {
+  const rows = RESIM.upgrades.filter(u => u.to === id || u.from === id);
+  if (!rows.length) return "";
+  return `<h3>Re-Simulator upgrade</h3>` + rows.map(u => `<div class="chips" style="align-items:center;margin-bottom:6px">
+      ${chipOf(u.from)}<span style="color:var(--muted)">→</span>${chipOf(u.to)}
+      <span class="chip" data-id="${esc(chargeIcon(u.charge))}" title="Charge used · ${esc(nameOf(chargeIcon(u.charge)))}"><img class="ico" src="${iconOf(chargeIcon(u.charge))}" alt=""><b>${u.amount}</b>${CHARGE_LABEL[u.charge]} charge</span>
+      <span class="chip">⏱ ${fmt(u.seconds)}s</span>
+      ${RESIM_BUILDING ? chipOf(RESIM_BUILDING, "in") : ""}
+      ${u.requires ? chipOf(u.requires, "needs") : ""}</div>`).join("");
+}
+
+function visible(id) {
+  if (state.type === "sim") return simShown().some(u => u.from === id || u.to === id);
+  if (state.type === "prod") return prodShown().some(p => p.id === id);
+  const c = CLS[id];
+  return inScope(id) && c.type === state.type && (state.subtype === "All" || c.sub === state.subtype);
+}
+
+// ---------- Production type: every machine that makes something ----------
+// keyed by the machine you actually build/place (built-in units → their building)
+const PROD = {};
+function addOut(machine, out, s, mine) {
+  const id = machineEntity(machine);
+  const p = (PROD[id] ||= { id, raw: [], outs: {} });
+  if (!p.raw.includes(machine)) p.raw.push(machine);
+  if (!p.outs[out] || s < p.outs[out].s) p.outs[out] = { s, mine };
+}
+for (const e of ITEMS) {
+  if (e.category === "hidden") continue;
+  for (const [m, s] of Object.entries(e.recipe?.producers || {})) addOut(m, e.id, s, false);
+  for (const [m, s] of Object.entries(e.mining || {})) addOut(m, e.id, s, true);
+}
+for (const p of Object.values(PROD)) {
+  const outs = Object.keys(p.outs).map(id => byId[id]);
+  p.sub = Object.values(p.outs).some(o => o.mine) ? "Mining"
+    : outs.filter(o => o.group === "frame").length * 2 > outs.length ? "Bots & drones"   // mostly bots
+    : outs.every(o => o.category === "research") ? "Research" : "Crafting";
+  p.building = p.raw.some(m => HOST[m]);
+  // enemies, and built-in units with no building (mission-only etc.) sit behind the "show enemies & built-in" box
+  p.enemy = !!CLS[p.id]?.enemy || byId[p.id]?.race === "virus" || byId[p.id]?.category === "hidden";
+}
+function prodInScope(p) {
+  if (p.enemy && !state.enemies) return false;
+  const f = FACTION[state.top];
+  if (f) { const r = byId[p.id]?.race || ""; if (r !== f && r !== "") return false; }
+  return true;
+}
+const prodList = () => Object.values(PROD).filter(prodInScope);
+const prodShown = () => prodList().filter(p => state.subtype === "All" || p.sub === state.subtype);
+
+// ---------- progression order: faction, then how deep in the research tree it unlocks, then crafting tier ----------
+const FACTION_ORDER = { robot: 0, "": 1, virus: 2, blight: 3, alien: 4, human: 5 };
+const FACTION_LABEL = { robot: "Robot", "": "Shared", virus: "Virus", blight: "Blight", alien: "Alien", human: "Human" };
+const TDEPTH = {};
+function techDepth(id, seen = new Set()) {            // number of research steps before this tech
+  if (TDEPTH[id] != null) return TDEPTH[id];
+  const t = techById[id]; if (!t || seen.has(id)) return 0;
+  seen.add(id);
+  const d = t.requires.length ? 1 + Math.max(...t.requires.map(r => techDepth(r, seen))) : 0;
+  seen.delete(id);
+  return (TDEPTH[id] = d);
+}
+// earliest real research that unlocks it. "Start" techs (given when you begin as a faction) are ignored.
+function progressTech(id) {
+  const ts = (byId[id]?.techs || []).filter(t => techById[t].category !== "Start");
+  return ts.sort((a, b) => techDepth(a) - techDepth(b))[0] || null;
+}
+const unlockDepth = id => { const t = progressTech(id); return t ? techDepth(t) : (byId[id]?.techs?.length ? 0 : 99); };
+const byProgress = (a, b) => (FACTION_ORDER[byId[a].race || ""] - FACTION_ORDER[byId[b].race || ""])
+  || unlockDepth(a) - unlockDepth(b) || (TIER[a] ?? 0) - (TIER[b] ?? 0) || nameOf(a).localeCompare(nameOf(b));
+
+function prodRender() {
+  const T = TYPE_BY_KEY.prod;
+  // one list in progression order: Robot first (Fabricator → Assembler → Robotics Assembler → …), then Virus, Blight, Alien, Human
+  const list = prodShown().sort((a, b) => byProgress(a.id, b.id));
+  let html = `<p class="typecard-desc">${esc(T.desc)}</p>`, lastRace = null;
+  for (const p of list) {
+    const e = byId[p.id], race = e.race || "neutral";
+    if ((e.race || "") !== lastRace) {
+      lastRace = e.race || "";
+      html += `<div class="tierhead"><b><i class="race-${race}" style="display:inline-block;width:9px;height:9px;border-radius:50%;margin-right:7px"></i>${FACTION_LABEL[lastRace] ?? race}</b><span>${list.filter(x => (byId[x.id].race || "") === lastRace).length} machines · in research order</span></div>`;
+    }
+    const pt = progressTech(p.id);
+    const kind = p.building ? "building" : e.group === "component" ? (e.category === "hidden" ? "built-in" : `${e.category} component`) : e.category;
+    const outs = Object.entries(p.outs).sort((a, b) => (TIER[a[0]] ?? 0) - (TIER[b[0]] ?? 0) || nameOf(a[0]).localeCompare(nameOf(b[0])));
+    html += `<div class="prow" data-stay>
+      <div class="ent${p.id === state.selected ? " on" : ""}" data-id="${esc(p.id)}"><img class="ico" src="${iconOf(p.id)}" alt="">
+        <div style="min-width:0"><div class="nm">${esc(e.name)}</div><div class="bd">
+          <span class="pill">${esc(kind)}</span>${state.subtype === "All" ? `<span class="pill">${esc(p.sub)}</span>` : ""}<span class="pill t">${outs.length} item${outs.length > 1 ? "s" : ""}</span>
+          ${pt ? `<span class="pill" title="Unlocked by this research">🔓 ${esc(techById[pt].name)}</span>` : ""}</div></div></div>
+      <div class="outs">${outs.map(([id, o]) => slot(id, fmt(o.s) + "s")).join("")}</div></div>`;
+  }
+  if (!list.length) html += `<p class="empty">Nothing matches these filters.</p>`;
+  $("#list").innerHTML = html;
+}
+
+// returns the HTML for the Type buttons and the current Type's sub-tabs (scoped to the active faction)
+function typeButtons() {
+  return TYPES.map(t => {
+    const n = t.key === "sim" ? simList().length : t.key === "prod" ? prodList().length : ITEMS.filter(e => CLS[e.id]?.type === t.key && inScope(e.id)).length;
+    const on = state.mode === "types" && t.key === state.type ? " on" : "";
+    return `<button class="typebtn${on}" data-type="${t.key}">
+      ${t.icon ? `<img class="ico" src="${iconOf(t.icon)}" alt="">` : ""}${esc(t.name)} <span>${n}</span></button>`;
+  }).join("");
+}
+function subtypeTabs() {
+  const T = TYPE_BY_KEY[state.type];
+  const count = sub => T.key === "sim" ? simList().filter(u => sub === "All" || CHARGE_LABEL[u.charge] === sub).length
+    : T.key === "prod" ? prodList().filter(p => sub === "All" || p.sub === sub).length
+    : ITEMS.filter(e => { const c = CLS[e.id]; return c?.type === T.key && (sub === "All" || c.sub === sub) && inScope(e.id); }).length;
+  return ["All", ...T.subs].filter(s => count(s) > 0).map(s =>
+    `<button class="sub${s === state.subtype ? " on" : ""}" data-subtype="${esc(s)}">${esc(s)}<span>${count(s)}</span></button>`).join("");
+}
+function renderFilters() {
+  const f = FACTION[state.top];
+  $("#filters").innerHTML = (f
+      ? `<span class="lbl"><i class="race-${f}" style="display:inline-block;width:9px;height:9px;border-radius:50%;margin-right:6px"></i>Showing <b style="color:var(--text)">${esc(state.top)}</b> only, plus shared resources and materials</span>`
+      : `<span class="lbl">Showing all factions</span>`) +
+    `<label><input type="checkbox" id="enemies" ${state.enemies ? "checked" : ""}> Show enemies &amp; built-in parts</label>`;
+}
+
+const tierLabel = t => t === 0 ? "Tier 0 · raw / found, no crafting" : `Tier ${t} · ${t} crafting step${t > 1 ? "s" : ""} from raw`;
+
+function entCard(id) {
+  const e = byId[id], c = CLS[id];
+  const on = id === state.selected ? " on" : state.chainIds.has(id) ? " chain" : "";
+  const pills = [`<span class="pill t">T${TIER[id]}</span>`];
+  if (GAME_TIER[e.category]) pills.push(`<span class="pill ${c.sub === "Special" ? "special" : GAME_TIER[e.category][1]}">${c.sub === "Special" ? "Special" : GAME_TIER[e.category][0]}</span>`);
+  else if (state.subtype === "All") pills.push(`<span class="pill">${esc(c.sub)}</span>`);
+  if (e.group !== "item" && e.size && !pills.join("").includes(e.size)) pills.push(`<span class="pill">${esc(e.size)}</span>`);
+  const race = e.race || "neutral";
+  pills.push(`<span class="pill"><i class="race-${race}" style="display:inline-block;width:7px;height:7px;border-radius:50%;margin-right:4px"></i>${race}</span>`);
+  return `<div class="ent${on}" data-id="${esc(id)}" title="${esc(plain(e.desc))}"><img class="ico" src="${iconOf(id)}" alt="">
+    <div style="min-width:0"><div class="nm">${esc(e.name)}</div><div class="bd">${pills.join("")}</div></div></div>`;
+}
+
+function typesList() {
+  if (state.type === "prod") return prodRender();
+  if (state.type === "sim") return simRender();
+  const T = TYPE_BY_KEY[state.type];
+  // found/story materials (no recipe) go in their own group at the end instead of "Tier 0"
+  const grp = id => (CLS[id].type === "mat" && CLS[id].sub === "Special") ? 99 : TIER[id];
+  const ids = ITEMS.map(e => e.id).filter(visible)
+    .sort((a, b) => grp(a) - grp(b) || T.subs.indexOf(CLS[a].sub) - T.subs.indexOf(CLS[b].sub) || nameOf(a).localeCompare(nameOf(b)));
+  const label = g => g === 99 ? "Special · found or story items, not craftable" : tierLabel(g);
+  let html = `<p class="typecard-desc">${esc(T.desc)}</p>`, last = -1;
+  for (const id of ids) {
+    if (grp(id) !== last) { if (last !== -1) html += `</div>`; last = grp(id); html += `<div class="tierhead"><b>${label(last)}</b><span>${ids.filter(x => grp(x) === last).length}</span></div><div class="grid">`; }
+    html += entCard(id);
+  }
+  if (last !== -1) html += `</div>`; else html += `<p class="empty">Nothing matches these filters.</p>`;
+  $("#list").innerHTML = html;
+}
+
+// ---------- mode switch: "Types" or one of the research branches ----------
+const TYPES_ICON = `<svg viewBox="0 0 24 24" fill="#63d3ea"><rect x="3" y="3" width="8" height="8" rx="1"/><rect x="13" y="3" width="8" height="8" rx="1" opacity=".7"/><rect x="3" y="13" width="8" height="8" rx="1" opacity=".7"/><rect x="13" y="13" width="8" height="8" rx="1" opacity=".45"/></svg>`;
+const TREE_ICON = `<svg viewBox="0 0 24 24" fill="none" stroke="#63d3ea" stroke-width="2"><rect x="9" y="2" width="6" height="5" rx="1"/><rect x="2" y="16" width="6" height="5" rx="1"/><rect x="16" y="16" width="6" height="5" rx="1"/><path d="M12 7v4M5 16v-3h14v3"/></svg>`;
+function renderBranches() {
+  const all = state.top === "all", fac = FACTION[state.top];
+  if (!all && !fac) state.mode = "research";            // "Story & Start" has only a research tree
+  if (all) state.mode = "types";                        // the Types tab has no research tree
+  let researchSubs = "";
+  if (!all) {
+    state.branch = state.top;
+    const subs = TECH.branches.find(b => b.name === state.top).subs;
+    if (!subs.some(s => s.name === state.sub)) state.sub = subs[0].name;
+    researchNav(); researchSubs = $("#subs").innerHTML;
+  }
+  // row 2: [Research Tree] (faction tabs only) + the 6 Types
+  $("#subs").innerHTML = (all ? "" : `<button class="typebtn${state.mode === "research" ? " on" : ""}" data-view="tree" style="padding-left:8px">${TREE_ICON.replace("<svg", '<svg style="width:28px;height:28px"')}Research Tree</button>`)
+    + (fac || all ? typeButtons() : "");
+  $("#subs").classList.add("typerow");
+  // row 3: research sub-categories or the Type's sub-tabs
+  $("#subs2").innerHTML = state.mode === "research" ? researchSubs : subtypeTabs();
+  renderFilters();
+  // header: [Types] + faction branches; only one is active
+  $("#branches").innerHTML = `<button class="modebtn${all ? " on" : ""}" data-mode="types">${TYPES_ICON}Types</button>` +
+    TECH.branches.map(b => `<button class="branch${b.icon ? "" : " noimg"}${b.name === state.top ? " on" : ""}" data-branch="${esc(b.name)}">
+      ${b.icon ? `<img class="ico" src="${src(b.icon)}" alt="">` : ""}${esc(b.name)}</button>`).join("");
+}
+function renderTree() {
+  const types = state.mode === "types";
+  $("#treeWrap").className = types ? "types" : "research";
+  types ? typesList() : researchTree();
+}
+function goToTech(techId) {
+  const t = techById[techId]; if (!t) return;
+  state.mode = "research"; state.sub = t.category; state.branch = subToBranch[t.category] ?? state.branch;
+  state.top = state.branch;
+  if (state.selected) state.lastSel[state.top] = state.selected;
+  renderBranches();
+}
+function select(id, jump) {
+  if (!byId[id]) return;
+  state.selected = id; state.chainIds = chainSet(id);
+  if (jump && state.mode === "types" && CLS[id] && !visible(id)) {
+    if (CLS[id].enemy) state.enemies = true;
+    if (!inScope(id)) state.top = "all";                // belongs to another faction: go to all Types
+    state.type = CLS[id].type; state.subtype = "All";
+  }
+  if (jump && state.mode === "research") {
+    const ts = byId[id].techs || [];
+    const vis = ts.find(t => techById[t].category === state.sub) || ts.find(t => subToBranch[techById[t].category]);
+    if (vis && techById[vis].category !== state.sub) goToTech(vis);
+  }
+  state.lastSel[state.top] = id;                        // each header tab remembers its own selection
+  renderBranches(); renderTree(); renderPanel();
+  $(state.mode === "types" ? ".ent.on" : ".tech .slot.on")?.scrollIntoView({ block: "nearest", inline: "nearest", behavior: jump ? "smooth" : "auto" });
+}
+
+// ---------- defaults (first open / refresh, and first visit of each header tab) ----------
+const SITE_DEFAULT = "circuit_board";
+// faction tabs: the first cost item of the middle top research block in the faction's first sub-tree
+// (Robots → Basic → "Basic Structures" → Metal Plate)
+function factionDefault(top) {
+  const br = TECH.branches.find(b => b.name === top); if (!br) return SITE_DEFAULT;
+  const { ts, pos } = layout(br.subs[0].name);
+  const row0 = ts.filter(t => pos[t.id].row === 0).sort((a, b) => pos[a.id].col - pos[b.id].col);
+  if (!row0.length) return SITE_DEFAULT;
+  const cols = Math.max(...ts.map(t => pos[t.id].col)) + 1, mid = (cols - 1) / 2;
+  const t = row0.slice().sort((a, b) => Math.abs(pos[a.id].col - mid) - Math.abs(pos[b.id].col - mid))[0];
+  return Object.keys(t.cost)[0] || t.unlocks[0] || SITE_DEFAULT;
+}
+// called after switching header tab: restore that tab's last item, or its default on first visit
+function openTabSelection() {
+  const id = state.lastSel[state.top] ?? (state.top === "all" ? SITE_DEFAULT : factionDefault(state.top));
+  select(id, false);
+}
+
+document.addEventListener("click", ev => {
+  const m = ev.target.closest("[data-mode]");
+  if (m) { state.top = "all"; state.mode = "types"; openTabSelection(); return; }
+  // faction tab clicked (the research-tree handler above has already switched tab): pick its item
+  if (ev.target.closest("[data-branch]")) { openTabSelection(); return; }
+  const v = ev.target.closest("[data-view]");
+  if (v) { state.mode = "research"; renderBranches(); renderTree(); return; }
+  const t = ev.target.closest("[data-type]");
+  if (t) { state.mode = "types"; state.type = t.dataset.type; state.subtype = "All"; renderBranches(); renderTree(); return; }
+  const s = ev.target.closest("[data-subtype]");
+  if (s) { state.subtype = s.dataset.subtype; renderBranches(); renderTree(); return; }
+  const r = ev.target.closest("[data-race]");
+  if (r) { state.race = r.dataset.race; renderBranches(); renderTree(); }
+});
+document.addEventListener("change", ev => {
+  if (ev.target.id === "enemies") { state.enemies = ev.target.checked; renderBranches(); renderTree(); }
+});
+
+// test/deep links: ?Robots (faction Types view), ?Robots&tree (faction research tree)
+const qs = decodeURIComponent(location.search.slice(1)).split("&");
+if (FACTION[qs[0]] || qs[0] === "Story & Start") { state.top = qs[0]; state.mode = qs.includes("tree") ? "research" : "types"; }
+const tq = qs.find(x => TYPE_BY_KEY[x]); if (tq) state.type = tq;            // e.g. ?prod or ?Human&prod
+// first open / refresh: Types tab → Raw Resources, Circuit Board on the right.
+// An explicit link like index.html#c_wind_turbine still opens that item once; the address
+// is then cleaned, so a refresh always returns to the defaults.
 const start = location.hash.slice(1);
-select(byId[start] ? start : "circuit_board", !!byId[start]);
+if (byId[start]) select(start, true);
+else if (state.top === "all") select(SITE_DEFAULT, false);
+else openTabSelection();
+if (location.hash) history.replaceState(null, "", location.pathname + location.search);
 </script>
 </body>
 </html>

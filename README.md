@@ -11,8 +11,12 @@
 
 A single-page reference for Desynced research and production chains:
 
-- **Left:** the research tree, laid out like the in-game tree. Branch tabs (Virus, Human, Robots, Alien, Blight) lead to sub-category tabs and tech boxes. Each box shows the research cost, the time, lines to the techs it needs first, and the items it unlocks.
-- **Right:** click any item to see a large image, its description and its **production chain**, stacked from the raw resource at the top to the finished item at the bottom. Each step shows the machine and craft time, extra ingredients beside the step they join, total base resources, and what the item is used in.
+- **Types** (top-right tab): everything sorted into **Raw Resources, Materials, Components, Buildings, Bots, Research Data, Production** and **Simulator**, with sub-tabs (e.g. Simple / Advanced / Hi-Tech).
+  - Lists are in **crafting order**: an item never appears above something it's made from.
+  - **Production** lists every machine with everything it makes, in research order (Robot first, then Virus, Blight, Alien, Human). Built-in units show as their building, e.g. "Refinery (human)".
+  - **Simulator** lists every Re-Simulator upgrade (e.g. Worker → Engineer), with the charge, time and Simulation Core needed.
+- **Faction tabs** (Virus, Human, Robots, Alien, Blight): the same Types, showing only that faction plus shared items, and a **Research Tree** laid out like the in-game tree (cost, time, prerequisite lines, unlocked items).
+- **Right side:** click any item for a large image, its description, the total base resources, any Re-Simulator upgrade, and its **production chain**, stacked from the raw resource at the top to the finished item at the bottom. Machines in the chain are clickable.
 - **Search** jumps to any item, component, bot or building.
 
 ## Official links

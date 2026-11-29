@@ -4833,6 +4833,14 @@ window.DESYNCED_DATA = [
   ]
  },
  {
+  "builtin": [
+   "c_fission_reactor",
+   "c_human_explorer_slot2",
+   "c_human_small_scanner",
+   "c_integrated_blight_shield",
+   "c_intel_extractor",
+   "c_mission_human_docker"
+  ],
   "category": "bot",
   "desc": "Advanced rover with a hi-tech data acquisition and transfer suite",
   "group": "frame",
@@ -4860,6 +4868,9 @@ window.DESYNCED_DATA = [
   ]
  },
  {
+  "builtin": [
+   "c_satellite_launcher"
+  ],
   "category": "building",
   "desc": "This structure allows for the construction and launching of satellites capable of operating in space.",
   "group": "frame",
@@ -4907,6 +4918,9 @@ window.DESYNCED_DATA = [
   ]
  },
  {
+  "builtin": [
+   "c_adv_miner"
+  ],
   "category": "bot",
   "desc": "",
   "group": "frame",
@@ -4955,6 +4969,11 @@ window.DESYNCED_DATA = [
   "size": ""
  },
  {
+  "builtin": [
+   "c_alien_field",
+   "c_alien_powercore",
+   "c_observer_eye"
+  ],
   "category": "building",
   "desc": "Alien structure capable of scanning wide areas and detecting anomalies",
   "group": "frame",
@@ -4980,6 +4999,11 @@ window.DESYNCED_DATA = [
   ]
  },
  {
+  "builtin": [
+   "c_alien_powercore",
+   "c_integrated_teleporter",
+   "c_plasma_shot"
+  ],
   "category": "bot",
   "desc": "An Alien combat unit with integrated teleportation",
   "group": "frame",
@@ -5007,6 +5031,12 @@ window.DESYNCED_DATA = [
   ]
  },
  {
+  "builtin": [
+   "c_alien_mini_turret",
+   "c_alien_powercore",
+   "c_alien_sensor",
+   "c_integrated_stealth"
+  ],
   "category": "bot",
   "desc": "Advanced unit with sensor array and stealth capability",
   "group": "frame",
@@ -5035,6 +5065,9 @@ window.DESYNCED_DATA = [
   ]
  },
  {
+  "builtin": [
+   "c_alien_powercore"
+  ],
   "category": "bot",
   "desc": "An Alien vehicle for transporting items and units",
   "group": "frame",
@@ -5062,6 +5095,10 @@ window.DESYNCED_DATA = [
   ]
  },
  {
+  "builtin": [
+   "c_alien_core",
+   "c_alien_crane3"
+  ],
   "category": "bot",
   "desc": "Basic Alien unit",
   "group": "frame",
@@ -5090,6 +5127,10 @@ window.DESYNCED_DATA = [
   ]
  },
  {
+  "builtin": [
+   "c_human_barracks",
+   "c_integrated_micro_reactor"
+  ],
   "category": "building",
   "desc": "The Barracks handles both the training of Human operators and Mech production",
   "group": "frame",
@@ -5137,6 +5178,9 @@ window.DESYNCED_DATA = [
   ]
  },
  {
+  "builtin": [
+   "c_internal_crane1"
+  ],
   "category": "building",
   "desc": "A position marker in the world with item transfer ability",
   "group": "frame",
@@ -5159,6 +5203,11 @@ window.DESYNCED_DATA = [
   ]
  },
  {
+  "builtin": [
+   "c_human_blight_extractor",
+   "c_human_datacomplex",
+   "c_integrated_micro_reactor"
+  ],
   "category": "building",
   "desc": "Allows extraction and research of the blight.",
   "group": "frame",
@@ -5184,6 +5233,10 @@ window.DESYNCED_DATA = [
   ]
  },
  {
+  "builtin": [
+   "c_alien_powercore",
+   "c_alien_powergenerator"
+  ],
   "category": "bot",
   "desc": "Alien mass power generator",
   "group": "frame",
@@ -5660,6 +5713,9 @@ window.DESYNCED_DATA = [
   ]
  },
  {
+  "builtin": [
+   "c_integrated_cell"
+  ],
   "category": "building",
   "desc": "",
   "group": "frame",
@@ -5684,6 +5740,9 @@ window.DESYNCED_DATA = [
   ]
  },
  {
+  "builtin": [
+   "c_integrated_power_cell"
+  ],
   "category": "building",
   "desc": "",
   "group": "frame",
@@ -5709,6 +5768,13 @@ window.DESYNCED_DATA = [
   ]
  },
  {
+  "builtin": [
+   "c_bunker_repair_2",
+   "c_human_autocannons",
+   "c_human_repairkit",
+   "c_integrated_micro_reactor",
+   "c_internal_field"
+  ],
   "category": "building",
   "desc": "Hardened structure equipped with mounted autocannons and advanced network integration. Unit garages provide repairs.",
   "group": "frame",
@@ -5762,6 +5828,10 @@ window.DESYNCED_DATA = [
   ]
  },
  {
+  "builtin": [
+   "c_deployment",
+   "c_higrade_capacitor"
+  ],
   "category": "bot",
   "desc": "",
   "group": "frame",
@@ -5788,6 +5858,10 @@ window.DESYNCED_DATA = [
   ]
  },
  {
+  "builtin": [
+   "c_human_commandcenter",
+   "c_small_fusion_reactor"
+  ],
   "category": "building",
   "desc": "Command structure with a range of basic functions supporting establishment of base of operations",
   "group": "frame",
@@ -5813,6 +5887,11 @@ window.DESYNCED_DATA = [
   ]
  },
  {
+  "builtin": [
+   "c_admin_shell",
+   "c_alien_field",
+   "c_alien_powercore"
+  ],
   "category": "building",
   "desc": "Alien simulation interface structure",
   "group": "frame",
@@ -5838,6 +5917,9 @@ window.DESYNCED_DATA = [
   ]
  },
  {
+  "builtin": [
+   "c_integrated_capacitor"
+  ],
   "category": "bot",
   "desc": "This bot is the first to mount a medium component",
   "group": "frame",
@@ -5864,6 +5946,9 @@ window.DESYNCED_DATA = [
   ]
  },
  {
+  "builtin": [
+   "c_integrated_capacitor"
+  ],
   "category": "bot",
   "desc": "A faster upgrade to the worker bot with additional inventory",
   "group": "frame",
@@ -5911,6 +5996,9 @@ window.DESYNCED_DATA = [
   ]
  },
  {
+  "builtin": [
+   "c_defense_drone_turret"
+  ],
   "category": "bot",
   "desc": "",
   "group": "frame",
@@ -5940,6 +6028,10 @@ window.DESYNCED_DATA = [
   ]
  },
  {
+  "builtin": [
+   "c_alien_miner",
+   "c_alien_powercore"
+  ],
   "category": "bot",
   "desc": "Alien structure capable of harvesting most resources",
   "group": "frame",
@@ -5997,6 +6089,9 @@ window.DESYNCED_DATA = [
   ]
  },
  {
+  "builtin": [
+   "c_higrade_capacitor"
+  ],
   "category": "bot",
   "desc": "Engineer unit with excellent production speed and extensive upgradeability",
   "group": "frame",
@@ -6023,6 +6118,10 @@ window.DESYNCED_DATA = [
   ]
  },
  {
+  "builtin": [
+   "c_human_factory",
+   "c_integrated_micro_reactor"
+  ],
   "category": "building",
   "desc": "Human factories are able to produce hi-tech materials and Human components",
   "group": "frame",
@@ -6048,6 +6147,10 @@ window.DESYNCED_DATA = [
   ]
  },
  {
+  "builtin": [
+   "c_higrade_capacitor",
+   "c_integrated_blight_shield"
+  ],
   "category": "bot",
   "desc": "A fast flying drone that can perform construction based logistics operations outside of the logistics network when docked in a landing pad",
   "group": "frame",
@@ -6075,6 +6178,10 @@ window.DESYNCED_DATA = [
   ]
  },
  {
+  "builtin": [
+   "c_alien_factory",
+   "c_alien_powercore"
+  ],
   "category": "building",
   "desc": "Primary unit production building",
   "group": "frame",
@@ -6168,6 +6275,12 @@ window.DESYNCED_DATA = [
   ]
  },
  {
+  "builtin": [
+   "c_fission_reactor",
+   "c_human_repairkit",
+   "c_internal_field",
+   "c_transport_repair"
+  ],
   "category": "bot",
   "desc": "Human transportation and logistics barge, with network and repair capabilities",
   "group": "frame",
@@ -6195,6 +6308,9 @@ window.DESYNCED_DATA = [
   ]
  },
  {
+  "builtin": [
+   "c_fusion_generator"
+  ],
   "category": "building",
   "desc": "",
   "group": "frame",
@@ -6241,6 +6357,10 @@ window.DESYNCED_DATA = [
   ]
  },
  {
+  "builtin": [
+   "c_trilobyte_attack_t2",
+   "c_trilobyte_consume"
+  ],
   "category": "bot",
   "desc": "",
   "group": "frame",
@@ -6287,6 +6407,9 @@ window.DESYNCED_DATA = [
   ]
  },
  {
+  "builtin": [
+   "c_integrated_capacitor"
+  ],
   "category": "bot",
   "desc": "A bot with a medium socket, excellent speed and expanded storage",
   "group": "frame",
@@ -6313,6 +6436,12 @@ window.DESYNCED_DATA = [
   ]
  },
  {
+  "builtin": [
+   "c_alien_field",
+   "c_alien_heart_repair",
+   "c_alien_powercore",
+   "c_heart_factory"
+  ],
   "category": "building",
   "desc": "The primary structure for an alien base.",
   "group": "frame",
@@ -6338,6 +6467,13 @@ window.DESYNCED_DATA = [
   ]
  },
  {
+  "builtin": [
+   "c_bunker_repair_4",
+   "c_human_autocannons",
+   "c_human_repairkit",
+   "c_integrated_micro_reactor",
+   "c_internal_field"
+  ],
   "category": "building",
   "desc": "A more heavily armored version of the bunker with additional unit repair garages",
   "group": "frame",
@@ -6363,6 +6499,10 @@ window.DESYNCED_DATA = [
   ]
  },
  {
+  "builtin": [
+   "c_alien_powercore",
+   "c_fusion_bolt"
+  ],
   "category": "bot",
   "desc": "Heavy Alien soldier unit",
   "group": "frame",
@@ -6414,6 +6554,9 @@ window.DESYNCED_DATA = [
   ]
  },
  {
+  "builtin": [
+   "c_integrated_capacitor"
+  ],
   "category": "bot",
   "desc": "An upgraded version of the Cub, adding a small socket in the back",
   "group": "frame",
@@ -6462,6 +6605,10 @@ window.DESYNCED_DATA = [
   ]
  },
  {
+  "builtin": [
+   "c_fission_reactor",
+   "c_human_miner"
+  ],
   "category": "bot",
   "desc": "Human operated Mech with adaptable fusion beam drillers",
   "group": "frame",
@@ -6486,6 +6633,26 @@ window.DESYNCED_DATA = [
   "size": "Unit"
  },
  {
+  "builtin": [
+   "c_fission_reactor",
+   "c_human_tank_turret"
+  ],
+  "category": "hidden",
+  "desc": "A human armored fighting vehicle armed with a turret",
+  "group": "frame",
+  "health": 1000,
+  "icon": "icons/human__human_tank.png",
+  "id": "f_human_tank",
+  "name": "Human Tank",
+  "race": "human",
+  "recipe": null,
+  "size": "Unit"
+ },
+ {
+  "builtin": [
+   "c_alien_powercore",
+   "c_alien_ripper"
+  ],
   "category": "bot",
   "desc": "Alien soldier unit combining robot and alien technology",
   "group": "frame",
@@ -6512,6 +6679,11 @@ window.DESYNCED_DATA = [
   ]
  },
  {
+  "builtin": [
+   "c_alien_core",
+   "c_alien_crane2",
+   "c_alien_powercore"
+  ],
   "category": "bot",
   "desc": "Alien unit",
   "group": "frame",
@@ -6538,6 +6710,11 @@ window.DESYNCED_DATA = [
   ]
  },
  {
+  "builtin": [
+   "c_fission_reactor",
+   "c_human_autocannons",
+   "c_human_supportlauncher"
+  ],
   "category": "bot",
   "desc": "Human piloted skirmisher Mech with light support weapons",
   "group": "frame",
@@ -6565,6 +6742,10 @@ window.DESYNCED_DATA = [
   ]
  },
  {
+  "builtin": [
+   "c_human_deployment",
+   "c_small_fusion_reactor"
+  ],
   "category": "bot",
   "desc": "Versatile dropship and short range explorer vessel capable of establishing a preliminary base of operations",
   "group": "frame",
@@ -6592,6 +6773,9 @@ window.DESYNCED_DATA = [
   ]
  },
  {
+  "builtin": [
+   "c_internal_crane2"
+  ],
   "category": "building",
   "desc": "",
   "group": "frame",
@@ -6615,6 +6799,12 @@ window.DESYNCED_DATA = [
   ]
  },
  {
+  "builtin": [
+   "c_bug_spawner_large",
+   "c_bug_wave_spawner",
+   "c_hive_spawner",
+   "c_virus_cure"
+  ],
   "category": "building",
   "desc": "",
   "group": "frame",
@@ -6638,6 +6828,9 @@ window.DESYNCED_DATA = [
   ]
  },
  {
+  "builtin": [
+   "c_fission_reactor"
+  ],
   "category": "bot",
   "desc": "A heavily armored fighting vehicle with a large turret mount",
   "group": "frame",
@@ -6665,6 +6858,9 @@ window.DESYNCED_DATA = [
   ]
  },
  {
+  "builtin": [
+   "c_fission_reactor"
+  ],
   "category": "bot",
   "desc": "A human light fighting vehicle with a gun mount",
   "group": "frame",
@@ -6715,6 +6911,9 @@ window.DESYNCED_DATA = [
   ]
  },
  {
+  "builtin": [
+   "c_trilobyte_attack2"
+  ],
   "category": "bot",
   "desc": "",
   "group": "frame",
@@ -6740,6 +6939,9 @@ window.DESYNCED_DATA = [
   ]
  },
  {
+  "builtin": [
+   "c_higrade_capacitor"
+  ],
   "category": "bot",
   "desc": "An advanced bot with a medium socket and exceptional speed and capacity",
   "group": "frame",
@@ -6766,6 +6968,9 @@ window.DESYNCED_DATA = [
   ]
  },
  {
+  "builtin": [
+   "c_miner"
+  ],
   "category": "bot",
   "desc": "",
   "group": "frame",
@@ -6795,6 +7000,10 @@ window.DESYNCED_DATA = [
   ]
  },
  {
+  "builtin": [
+   "c_fission_reactor",
+   "c_human_miner"
+  ],
   "category": "bot",
   "desc": "Human operated Mech with adaptable fusion beam drillers",
   "group": "frame",
@@ -6822,6 +7031,12 @@ window.DESYNCED_DATA = [
   ]
  },
  {
+  "builtin": [
+   "c_alien_field",
+   "c_alien_powercore",
+   "c_monolith_effect",
+   "c_monolith_lightning"
+  ],
   "category": "building",
   "desc": "Primary defense structure",
   "group": "frame",
@@ -6847,6 +7062,9 @@ window.DESYNCED_DATA = [
   ]
  },
  {
+  "builtin": [
+   "c_mothika_attack"
+  ],
   "category": "bot",
   "desc": "",
   "group": "frame",
@@ -6872,6 +7090,9 @@ window.DESYNCED_DATA = [
   ]
  },
  {
+  "builtin": [
+   "c_higrade_capacitor"
+  ],
   "category": "bot",
   "desc": "A final hybrid engineer built from technologies that should not coexist inside a single simulation branch.",
   "group": "frame",
@@ -6901,6 +7122,9 @@ window.DESYNCED_DATA = [
   ]
  },
  {
+  "builtin": [
+   "c_higrade_capacitor"
+  ],
   "category": "bot",
   "desc": "A final hybrid scout built from technologies that should not coexist inside a single simulation branch.",
   "group": "frame",
@@ -6930,6 +7154,11 @@ window.DESYNCED_DATA = [
   ]
  },
  {
+  "builtin": [
+   "c_human_aicenter",
+   "c_integrated_micro_reactor",
+   "c_radar_array"
+  ],
   "category": "building",
   "desc": "A hi-tech and multi-functional building handling micro and macro level networks",
   "group": "frame",
@@ -6956,6 +7185,10 @@ window.DESYNCED_DATA = [
   ]
  },
  {
+  "builtin": [
+   "c_alien_powercore",
+   "c_alien_research"
+  ],
   "category": "building",
   "desc": "Alien structure for research and communications",
   "group": "frame",
@@ -7007,6 +7240,11 @@ window.DESYNCED_DATA = [
   ]
  },
  {
+  "builtin": [
+   "c_alien_powercore",
+   "c_alien_teleporter",
+   "c_nexus_teleporter_effect"
+  ],
   "category": "building",
   "desc": "Transport units across large distances",
   "group": "frame",
@@ -7032,6 +7270,10 @@ window.DESYNCED_DATA = [
   ]
  },
  {
+  "builtin": [
+   "c_alien_attack",
+   "c_alien_powercore"
+  ],
   "category": "bot",
   "desc": "Basic Alien combat unit",
   "group": "frame",
@@ -7059,6 +7301,9 @@ window.DESYNCED_DATA = [
   ]
  },
  {
+  "builtin": [
+   "c_alien_powercore"
+  ],
   "category": "bot",
   "desc": "A heavy Alien combat vehicle with a turret mount",
   "group": "frame",
@@ -7087,6 +7332,9 @@ window.DESYNCED_DATA = [
   ]
  },
  {
+  "builtin": [
+   "c_particle_forge"
+  ],
   "category": "building",
   "desc": "",
   "group": "frame",
@@ -7133,6 +7381,9 @@ window.DESYNCED_DATA = [
   ]
  },
  {
+  "builtin": [
+   "c_phase_plant"
+  ],
   "category": "building",
   "desc": "Flora on the plateau which causes matter disturbances. Can be used to provide excellent defenses.",
   "group": "frame",
@@ -7155,6 +7406,11 @@ window.DESYNCED_DATA = [
   ]
  },
  {
+  "builtin": [
+   "c_alien_feeder",
+   "c_alien_powercore",
+   "c_bloom_producer"
+  ],
   "category": "building",
   "desc": "Plasma production building",
   "group": "frame",
@@ -7179,6 +7435,9 @@ window.DESYNCED_DATA = [
   ]
  },
  {
+  "builtin": [
+   "c_damage_plant"
+  ],
   "category": "building",
   "desc": "Flora on the plateau which causes disruptions in power. Can be used to provide excellent defenses.",
   "group": "frame",
@@ -7201,6 +7460,10 @@ window.DESYNCED_DATA = [
   ]
  },
  {
+  "builtin": [
+   "c_fusion_reactor",
+   "c_internal_transmitter"
+  ],
   "category": "building",
   "desc": "Power plants house fusion reactor cores that produce a tremendous amount of power",
   "group": "frame",
@@ -7250,6 +7513,13 @@ window.DESYNCED_DATA = [
   ]
  },
  {
+  "builtin": [
+   "c_alien_droneport",
+   "c_alien_field",
+   "c_alien_powercore",
+   "c_alien_terraformer",
+   "c_pylon_effect"
+  ],
   "category": "building",
   "desc": "Structure terraforms land to blight and expands the network",
   "group": "frame",
@@ -7274,6 +7544,12 @@ window.DESYNCED_DATA = [
   ]
  },
  {
+  "builtin": [
+   "c_ravager_virus_converter",
+   "c_trilobyte_attack3",
+   "c_virus_claws",
+   "c_virus_protection"
+  ],
   "category": "bot",
   "desc": "",
   "group": "frame",
@@ -7299,6 +7575,9 @@ window.DESYNCED_DATA = [
   ]
  },
  {
+  "builtin": [
+   "c_resimulator"
+  ],
   "category": "building",
   "desc": "Reconstructs objects on a simulation level, charged via datacubes",
   "group": "frame",
@@ -7347,6 +7626,10 @@ window.DESYNCED_DATA = [
   ]
  },
  {
+  "builtin": [
+   "c_human_refinery",
+   "c_integrated_micro_reactor"
+  ],
   "category": "building",
   "desc": "The refinery handles the processing of simple to advanced materials",
   "group": "frame",
@@ -7371,6 +7654,11 @@ window.DESYNCED_DATA = [
   ]
  },
  {
+  "builtin": [
+   "c_alien_powercore",
+   "c_reforming_pool",
+   "c_synthesis_pool"
+  ],
   "category": "building",
   "desc": "Structure capable reconstructing and refining raw materials",
   "group": "frame",
@@ -7396,6 +7684,9 @@ window.DESYNCED_DATA = [
   ]
  },
  {
+  "builtin": [
+   "c_higrade_capacitor"
+  ],
   "category": "bot",
   "desc": "Slow moving but mounts a large component and has exceptional inventory space",
   "group": "frame",
@@ -7422,6 +7713,10 @@ window.DESYNCED_DATA = [
   ]
  },
  {
+  "builtin": [
+   "c_fission_reactor",
+   "c_radar_suite"
+  ],
   "category": "bot",
   "desc": "Fast scout and exploration vehicle",
   "group": "frame",
@@ -7477,6 +7772,9 @@ window.DESYNCED_DATA = [
   ]
  },
  {
+  "builtin": [
+   "c_satellite"
+  ],
   "category": "other",
   "desc": "",
   "group": "frame",
@@ -7503,6 +7801,9 @@ window.DESYNCED_DATA = [
   ]
  },
  {
+  "builtin": [
+   "c_trilobyte_attack1"
+  ],
   "category": "bot",
   "desc": "",
   "group": "frame",
@@ -7526,6 +7827,10 @@ window.DESYNCED_DATA = [
   "size": "Virus"
  },
  {
+  "builtin": [
+   "c_human_science",
+   "c_integrated_micro_reactor"
+  ],
   "category": "building",
   "desc": "The science lab is the center of research and communications",
   "group": "frame",
@@ -7551,6 +7856,9 @@ window.DESYNCED_DATA = [
   ]
  },
  {
+  "builtin": [
+   "c_higrade_capacitor"
+  ],
   "category": "bot",
   "desc": "Advanced high-speed starter bot with a single small socket",
   "group": "frame",
@@ -7577,6 +7885,28 @@ window.DESYNCED_DATA = [
   ]
  },
  {
+  "builtin": [
+   "c_lucanops_beam",
+   "c_virus_protection"
+  ],
+  "category": "hidden",
+  "desc": "",
+  "group": "frame",
+  "health": 6000,
+  "icon": "icons/bugs__lucanops.png",
+  "id": "f_lucanops1",
+  "name": "Scyther",
+  "race": "virus",
+  "recipe": null,
+  "size": "Virus"
+ },
+ {
+  "builtin": [
+   "c_alien_powercore",
+   "c_alien_sensor_wide",
+   "c_alien_terraformer",
+   "c_sensortower_effect"
+  ],
   "category": "building",
   "desc": "Alien wave receptor",
   "group": "frame",
@@ -7602,6 +7932,11 @@ window.DESYNCED_DATA = [
   ]
  },
  {
+  "builtin": [
+   "c_alien_powercore",
+   "c_sentinel_lance",
+   "c_turret_building_effect"
+  ],
   "category": "building",
   "desc": "Alien base mobile defense structure",
   "group": "frame",
@@ -7631,6 +7966,22 @@ window.DESYNCED_DATA = [
   ]
  },
  {
+  "builtin": [
+   "c_shieldworm_attack",
+   "c_shieldworm_shield"
+  ],
+  "category": "hidden",
+  "desc": "",
+  "group": "frame",
+  "health": 350,
+  "icon": "icons/bugs__shieldworm.png",
+  "id": "f_gastarias2",
+  "name": "Shield Worm",
+  "race": "virus",
+  "recipe": null,
+  "size": "Virus"
+ },
+ {
   "category": "bot",
   "desc": "An airborne fast-moving human vehicle",
   "group": "frame",
@@ -7658,6 +8009,10 @@ window.DESYNCED_DATA = [
   ]
  },
  {
+  "builtin": [
+   "c_higrade_capacitor",
+   "c_integrated_blight_shield"
+  ],
   "category": "bot",
   "desc": "A bot that flies",
   "group": "frame",
@@ -7684,6 +8039,9 @@ window.DESYNCED_DATA = [
   ]
  },
  {
+  "builtin": [
+   "c_alien_powercore"
+  ],
   "category": "bot",
   "desc": "An Alien combat vehicle with a turret mount",
   "group": "frame",
@@ -7711,6 +8069,9 @@ window.DESYNCED_DATA = [
   ]
  },
  {
+  "builtin": [
+   "c_satellite"
+  ],
   "category": "other",
   "desc": "Small single thruster human satellite.",
   "group": "frame",
@@ -7738,6 +8099,10 @@ window.DESYNCED_DATA = [
   ]
  },
  {
+  "builtin": [
+   "c_alien_converter",
+   "c_alien_powercore"
+  ],
   "category": "building",
   "desc": "This structure draws anomaly particles from blight crystal and forms anomaly clusters",
   "group": "frame",
@@ -7763,6 +8128,11 @@ window.DESYNCED_DATA = [
   ]
  },
  {
+  "builtin": [
+   "c_human_spaceport",
+   "c_integrated_micro_reactor",
+   "c_space_launcher"
+  ],
   "category": "building",
   "desc": "The production and launch facilities of human aerospace",
   "group": "frame",
@@ -7859,6 +8229,11 @@ window.DESYNCED_DATA = [
   ]
  },
  {
+  "builtin": [
+   "c_alien_deconstructor",
+   "c_alien_powercore",
+   "c_alien_storage_effect"
+  ],
   "category": "building",
   "desc": "Alien pods for storage",
   "group": "frame",
@@ -7883,6 +8258,10 @@ window.DESYNCED_DATA = [
   ]
  },
  {
+  "builtin": [
+   "c_alien_powercore",
+   "c_socketbuilding_effect"
+  ],
   "category": "building",
   "desc": "Evolved structure to be able to socket components",
   "group": "frame",
@@ -7908,6 +8287,9 @@ window.DESYNCED_DATA = [
   ]
  },
  {
+  "builtin": [
+   "c_fission_reactor"
+  ],
   "category": "bot",
   "desc": "A human armored fighting vehicle with a turret mount",
   "group": "frame",
@@ -7935,6 +8317,11 @@ window.DESYNCED_DATA = [
   ]
  },
  {
+  "builtin": [
+   "c_alien_field",
+   "c_alien_powercore",
+   "c_time_egg_transference"
+  ],
   "category": "building",
   "desc": "Special alien item transference structure.",
   "group": "frame",
@@ -7989,6 +8376,9 @@ window.DESYNCED_DATA = [
   ]
  },
  {
+  "builtin": [
+   "c_higrade_capacitor"
+  ],
   "category": "bot",
   "desc": "A cargo bot that gives up components in favor of inventory space",
   "group": "frame",
@@ -8015,6 +8405,10 @@ window.DESYNCED_DATA = [
   ]
  },
  {
+  "builtin": [
+   "c_trilobyte_attack",
+   "c_trilobyte_consume"
+  ],
   "category": "bot",
   "desc": "",
   "group": "frame",
@@ -8038,6 +8432,26 @@ window.DESYNCED_DATA = [
   "size": "Virus"
  },
  {
+  "builtin": [
+   "c_trilobyte_attack_t3",
+   "c_trilobyte_consume",
+   "c_trilobyte_shield"
+  ],
+  "category": "hidden",
+  "desc": "",
+  "group": "frame",
+  "health": 80,
+  "icon": "icons/bugs__trilopew.png",
+  "id": "f_trilobyte1b",
+  "name": "Trilopew",
+  "race": "virus",
+  "recipe": null,
+  "size": "Virus"
+ },
+ {
+  "builtin": [
+   "c_integrated_capacitor"
+  ],
   "category": "bot",
   "desc": "A bot with two small components to allow complimentary functionality",
   "group": "frame",
@@ -8064,6 +8478,10 @@ window.DESYNCED_DATA = [
   ]
  },
  {
+  "builtin": [
+   "c_human_vehiclefactory",
+   "c_integrated_micro_reactor"
+  ],
   "category": "building",
   "desc": "A factory dedicated specifically to the production of vehicle units",
   "group": "frame",
@@ -8136,6 +8554,10 @@ window.DESYNCED_DATA = [
   ]
  },
  {
+  "builtin": [
+   "c_internal_transporter",
+   "c_small_fusion_reactor"
+  ],
   "category": "building",
   "desc": "Fusion powered structures store mass volumes of resources and expand the network range",
   "group": "frame",
@@ -8160,6 +8582,9 @@ window.DESYNCED_DATA = [
   ]
  },
  {
+  "builtin": [
+   "c_wasp_attack1"
+  ],
   "category": "bot",
   "desc": "",
   "group": "frame",
@@ -8206,6 +8631,9 @@ window.DESYNCED_DATA = [
   ]
  },
  {
+  "builtin": [
+   "c_integrated_capacitor"
+  ],
   "category": "bot",
   "desc": "Initial low-tech bots. Mount a single small component and have a single inventory.",
   "group": "frame",
@@ -12821,6 +13249,258 @@ window.DESYNCED_TECH = {
     "c_unit_teleport",
     "c_turret_phaseflower"
    ]
+  }
+ ]
+};
+window.DESYNCED_RESIM = {
+ "charges": [
+  {
+   "amount": 1,
+   "charge": "robot",
+   "item": "robot_datacube",
+   "requires": null,
+   "seconds": 1.0
+  },
+  {
+   "amount": 5,
+   "charge": "robot",
+   "item": "robot_research",
+   "requires": null,
+   "seconds": 1.0
+  },
+  {
+   "amount": 1,
+   "charge": "human",
+   "item": "human_datacube",
+   "requires": "c_human_ac",
+   "seconds": 1.0
+  },
+  {
+   "amount": 5,
+   "charge": "human",
+   "item": "human_research",
+   "requires": "c_human_ac",
+   "seconds": 1.0
+  },
+  {
+   "amount": 5,
+   "charge": "virus",
+   "item": "virus_research",
+   "requires": "c_virus_ac",
+   "seconds": 1.0
+  },
+  {
+   "amount": 1,
+   "charge": "virus",
+   "item": "virus_research_data",
+   "requires": "c_virus_ac",
+   "seconds": 1.0
+  },
+  {
+   "amount": 1,
+   "charge": "blight",
+   "item": "blight_datacube",
+   "requires": "c_blight_ac",
+   "seconds": 1.0
+  },
+  {
+   "amount": 5,
+   "charge": "blight",
+   "item": "blight_research",
+   "requires": "c_blight_ac",
+   "seconds": 1.0
+  },
+  {
+   "amount": 1,
+   "charge": "alien",
+   "item": "alien_datacube",
+   "requires": "c_alien_ac",
+   "seconds": 1.0
+  },
+  {
+   "amount": 5,
+   "charge": "alien",
+   "item": "alien_research",
+   "requires": "c_alien_ac",
+   "seconds": 1.0
+  }
+ ],
+ "upgrades": [
+  {
+   "amount": 5,
+   "charge": "robot",
+   "from": "c_miner",
+   "requires": null,
+   "seconds": 10.0,
+   "to": "c_adv_miner"
+  },
+  {
+   "amount": 15,
+   "charge": "robot",
+   "from": "f_bot_1m_a",
+   "requires": null,
+   "seconds": 40.0,
+   "to": "f_bot_1l_a"
+  },
+  {
+   "amount": 20,
+   "charge": "robot",
+   "from": "f_bot_1s_a",
+   "requires": null,
+   "seconds": 40.0,
+   "to": "f_bot_1s_adw"
+  },
+  {
+   "amount": 15,
+   "charge": "robot",
+   "from": "f_bot_1s_b",
+   "requires": null,
+   "seconds": 40.0,
+   "to": "f_bot_1s_as"
+  },
+  {
+   "amount": 10,
+   "charge": "human",
+   "from": "c_power_transmitter",
+   "requires": "c_human_ac",
+   "seconds": 10.0,
+   "to": "c_large_power_transmitter"
+  },
+  {
+   "amount": 5,
+   "charge": "human",
+   "from": "c_turret",
+   "requires": "c_human_ac",
+   "seconds": 10.0,
+   "to": "c_extractor"
+  },
+  {
+   "amount": 10,
+   "charge": "human",
+   "from": "f_bot_1m1s",
+   "requires": "c_human_ac",
+   "seconds": 20.0,
+   "to": "f_human_tank"
+  },
+  {
+   "amount": 5,
+   "charge": "human",
+   "from": "f_drone_miner_a",
+   "requires": "c_human_ac",
+   "seconds": 40.0,
+   "to": "f_drone_adv_miner"
+  },
+  {
+   "amount": 10,
+   "charge": "human",
+   "from": "f_flyer_bot",
+   "requires": "c_human_ac",
+   "seconds": 20.0,
+   "to": "f_human_flyer"
+  },
+  {
+   "amount": 5,
+   "charge": "virus",
+   "from": "c_deconstructor",
+   "requires": "c_virus_ac",
+   "seconds": 2.0,
+   "to": "c_virus_recycler"
+  },
+  {
+   "amount": 1,
+   "charge": "virus",
+   "from": "f_drone_transfer_a",
+   "requires": "c_virus_ac",
+   "seconds": 6.0,
+   "to": "f_wasp1"
+  },
+  {
+   "amount": 5,
+   "charge": "virus",
+   "from": "f_gastarias1",
+   "requires": "c_virus_ac",
+   "seconds": 20.0,
+   "to": "f_gastarias2"
+  },
+  {
+   "amount": 20,
+   "charge": "virus",
+   "from": "f_gastarid1",
+   "requires": "c_virus_ac",
+   "seconds": 20.0,
+   "to": "f_lucanops1"
+  },
+  {
+   "amount": 1,
+   "charge": "virus",
+   "from": "f_trilobyte1",
+   "requires": "c_virus_ac",
+   "seconds": 6.0,
+   "to": "f_trilobyte1b"
+  },
+  {
+   "amount": 20,
+   "charge": "blight",
+   "from": "c_blight_converter",
+   "requires": "c_blight_ac",
+   "seconds": 20.0,
+   "to": "c_blight_magnifier"
+  },
+  {
+   "amount": 5,
+   "charge": "blight",
+   "from": "c_crystal_power",
+   "requires": "c_blight_ac",
+   "seconds": 10.0,
+   "to": "c_blightcrystal_power"
+  },
+  {
+   "amount": 1,
+   "charge": "blight",
+   "from": "c_shield_generator",
+   "requires": "c_blight_ac",
+   "seconds": 10.0,
+   "to": "c_blight_shield"
+  },
+  {
+   "amount": 5,
+   "charge": "blight",
+   "from": "c_shield_generator2",
+   "requires": "c_blight_ac",
+   "seconds": 20.0,
+   "to": "c_shield_generator3"
+  },
+  {
+   "amount": 5,
+   "charge": "alien",
+   "from": "c_photon_beam",
+   "requires": "c_alien_ac",
+   "seconds": 10.0,
+   "to": "c_alien_ion_lance"
+  },
+  {
+   "amount": 10,
+   "charge": "alien",
+   "from": "c_plasma_turret",
+   "requires": "c_alien_ac",
+   "seconds": 10.0,
+   "to": "c_sentinel_lance_comp"
+  },
+  {
+   "amount": 20,
+   "charge": "alien",
+   "from": "f_human_tankframe",
+   "requires": "c_alien_ac",
+   "seconds": 10.0,
+   "to": "f_alien_tankframe"
+  },
+  {
+   "amount": 10,
+   "charge": "alien",
+   "from": "f_hybrid_alien_soldier",
+   "requires": "c_alien_ac",
+   "seconds": 10.0,
+   "to": "f_alien_soldier"
   }
  ]
 };

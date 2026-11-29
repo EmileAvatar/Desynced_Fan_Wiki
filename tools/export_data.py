@@ -111,6 +111,10 @@ def main():
             e["size"] = str(obj["size"] or "")
             if obj["health_points"]:
                 e["health"] = obj["health_points"]
+            # components built into this frame, e.g. the human Refinery has c_human_refinery ("Production")
+            builtin = {str(c[1]) for _, c in (tbl(obj["components"]) or {}).items() if tbl(c) and c[1]}
+            if builtin:
+                e["builtin"] = sorted(builtin)
         entries[obj_id] = e
 
     for item_id, item in data["items"].items():
@@ -129,13 +133,41 @@ def main():
         cat = "bot" if "bot" in channels else "building" if "building" in channels else "other"
         add(str(frame_id), frame, "frame", cat)
 
+    # ---- Re-Simulator upgrades ----
+    # The Re-Simulator building (f_building_sim) has a built-in "Kernel" unit (c_resimulator) with its own
+    # recipe table: put a bot/component in, spend faction "charge", get the upgraded version.
+    # use/fill keys: bb = robot, hb = human, yb = virus, rb = blight, ab = alien charge.
+    charge_of = {"bb": "robot", "hb": "human", "yb": "virus", "rb": "blight", "ab": "alien"}
+    kernel = data["components"]["c_resimulator"]
+    resim_upgrades, resim_charges = [], []
+    for src_id, r in (tbl(kernel["resim_recipes"]) if kernel else {}).items():
+        r = tbl(r)
+        if not r or r["hidden"] or r["event"]:
+            continue
+        common = {
+            "charge": charge_of.get(str(r["use"] or r["fill"]), str(r["use"] or r["fill"])),
+            "amount": int(r["amount"] or 0),
+            "seconds": (r["time"] or 0) / TICKS_PER_SECOND,
+            "requires": str(r["requires"]) if r["requires"] else None,
+        }
+        if r["to"] and r["use"]:
+            resim_upgrades.append({"from": str(src_id), "to": str(r["to"]), **common})
+        elif r["fill"]:
+            resim_charges.append({"item": str(src_id), **common})
+    charge_rank = {c: i for i, c in enumerate(charge_of.values())}
+    resim_upgrades.sort(key=lambda u: (charge_rank.get(u["charge"], 9), u["from"]))
+    resim_charges.sort(key=lambda c: (charge_rank.get(c["charge"], 9), c["item"]))
+    resim_ids = ({u["from"] for u in resim_upgrades} | {u["to"] for u in resim_upgrades}
+                 | {c["item"] for c in resim_charges}
+                 | {x["requires"] for x in resim_upgrades + resim_charges if x["requires"]})
+
     # Make sure producers/inputs that aren't in the list still resolve to a name+icon
     for src in ("components", "frames", "items"):
         for obj_id, obj in data[src].items():
             obj_id = str(obj_id)
             if obj_id in entries:
                 continue
-            referenced = any(
+            referenced = obj_id in resim_ids or any(
                 e["recipe"] and (obj_id in e["recipe"]["inputs"] or obj_id in e["recipe"].get("producers", {}))
                 for e in entries.values()
             ) or any(obj_id in e.get("mining", {}) for e in entries.values())
@@ -197,6 +229,8 @@ def main():
         json.dump(sorted(entries.values(), key=lambda e: (e["group"], e["name"], e["id"])), f, indent=1, sort_keys=True)
         f.write(";\nwindow.DESYNCED_TECH = ")
         json.dump({"branches": branches, "techs": techs}, f, indent=1, sort_keys=True)
+        f.write(";\nwindow.DESYNCED_RESIM = ")
+        json.dump({"upgrades": resim_upgrades, "charges": resim_charges}, f, indent=1, sort_keys=True)
         f.write(";\n")
 
     with_icon = sum(1 for e in entries.values() if e["icon"])
