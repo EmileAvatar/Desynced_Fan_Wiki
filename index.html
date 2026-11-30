@@ -170,6 +170,8 @@
   .typecard-desc { color: var(--muted); font-size: 12px; margin: 10px 0 0; }
   .prow { display: grid; grid-template-columns: 260px 1fr; gap: 12px; align-items: start; padding: 5px 0; border-bottom: 1px solid #ffffff0d; }
   .prow .outs { display: flex; flex-wrap: wrap; gap: 4px; padding-top: 2px; }
+  .chip.txt { padding: 5px 10px; cursor: default; }   /* text-only chips: sockets and storage */
+  .chip.txt:hover { border-color: var(--line); }
   .simtop { display: flex; align-items: center; gap: 12px; margin: 12px 0 4px; }
   .simtop .ent { width: 260px; }
   .simtop .note { color: var(--muted); font-size: 12px; }
@@ -444,6 +446,7 @@ function renderPanel() {
     ${e.desc ? `<p class="desc">${rich(e.desc)}</p>` : ""}
     ${(e.techs || []).length ? `<div class="techs">Unlocked by: ${e.techs.map(t => `<span class="tlink" data-tech-link="${t}">${esc(techById[t].name)} <span style="color:var(--muted)">· ${esc(techById[t].category)}</span></span>`).join("")}</div>` : ""}
     </div><img class="ico bigimg" src="${iconOf(id)}" alt="${esc(e.name)}"></div>
+    ${typeof frameInfo === "function" ? frameInfo(id) : ""}
     ${hasTotals ? `<h3>Base resources per 1 ${esc(e.name)}</h3><div class="chips">${Object.entries(totals).sort((a, b) => b[1] - a[1]).map(([k, n]) => `<span class="chip" data-id="${esc(k)}"><img class="ico" src="${iconOf(k)}" alt=""><b>${fmt(n)}×</b>${esc(nameOf(k))}</span>`).join("")}</div>` : ""}
     ${typeof simInfo === "function" ? simInfo(id) : ""}
     <h3>Production chain</h3>
@@ -587,6 +590,26 @@ function simRender() {
   if (!list.length) html += `<p class="empty">No Re-Simulator upgrades for this faction.</p>`;
   $("#list").innerHTML = html;
 }
+// right-side panel, bots & buildings: component sockets (by size only), storage/special slots, built-in parts
+const SOCKET_ORDER = ["Small", "Medium", "Large", "Internal"];
+const SLOT_LABEL = { storage: "Storage", anomaly: "Anomaly", gas: "Gas", virus: "Virus", garage: "Garage (bot bay)", bughole: "Bug hole" };
+function frameInfo(id) {
+  const e = byId[id];
+  if (e?.group !== "frame") return "";
+  const socks = Object.entries(e.sockets || {}).sort((a, b) => SOCKET_ORDER.indexOf(a[0]) - SOCKET_ORDER.indexOf(b[0]));
+  const slots = Object.entries(e.slots || {}).sort((a, b) => (a[0] !== "storage") - (b[0] !== "storage") || a[0].localeCompare(b[0]));
+  const built = (e.builtin || []).filter(c => byId[c]);
+  if (!socks.length && !slots.length && !built.length) return "";
+  return `<h3>Component sockets &amp; storage</h3>
+    <div class="chips">
+      ${socks.length ? socks.map(([s, n]) => `<span class="chip txt" title="${n} ${s} component socket${n > 1 ? "s" : ""}"><b>${n}×</b>${s}</span>`).join("")
+        : `<span class="chip txt">No component sockets</span>`}
+      ${slots.map(([k, n]) => `<span class="chip txt" title="${n} ${SLOT_LABEL[k] || k} slot${n > 1 ? "s" : ""}"><b>${n}×</b>${SLOT_LABEL[k] || k}</span>`).join("")}
+    </div>
+    ${built.length ? `<div class="chips" style="margin-top:6px;align-items:center"><span style="color:var(--muted);font-size:12px">Built-in:</span>
+      ${built.map(c => `<span class="chip" data-id="${esc(c)}"><img class="ico" src="${iconOf(c)}" alt="">${esc(nameOf(c))}</span>`).join("")}</div>` : ""}`;
+}
+
 // right-side panel: shown for items that are an upgrade, or can be upgraded
 function simInfo(id) {
   const rows = RESIM.upgrades.filter(u => u.to === id || u.from === id);

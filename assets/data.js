@@ -227,6 +227,18 @@ window.DESYNCED_DATA = [
   ]
  },
  {
+  "category": "hidden",
+  "desc": "Creates or expands your logistics network, transferring power to nearby units and buildings. Produces no power on its own.",
+  "group": "component",
+  "icon": "icons/components__alien_powercore.png",
+  "id": "c_alien_field",
+  "name": "Alien Field",
+  "race": "alien",
+  "recipe": null,
+  "size": "Hidden",
+  "stack": 1
+ },
+ {
   "category": "Internal",
   "desc": "A locking device of unknown origin",
   "group": "component",
@@ -236,6 +248,18 @@ window.DESYNCED_DATA = [
   "race": "",
   "recipe": null,
   "size": "",
+  "stack": 1
+ },
+ {
+  "category": "hidden",
+  "desc": "Central source of power and control for the Alien",
+  "group": "component",
+  "icon": "icons/components__alien_powercore.png",
+  "id": "c_alien_powergenerator",
+  "name": "Alien Power Nova",
+  "race": "alien",
+  "recipe": null,
+  "size": "Hidden",
   "stack": 1
  },
  {
@@ -347,6 +371,45 @@ window.DESYNCED_DATA = [
   ]
  },
  {
+  "category": "hidden",
+  "desc": "Internal repair functions",
+  "group": "component",
+  "icon": "icons/alien__alienbuilding_alienheart.png",
+  "id": "c_alien_heart_repair",
+  "name": "Auto Repair Module",
+  "power": -25,
+  "race": "alien",
+  "recipe": null,
+  "size": "Hidden",
+  "stack": 1
+ },
+ {
+  "category": "hidden",
+  "desc": "Internal repair functions",
+  "group": "component",
+  "icon": "icons/components__repairkit_human.png",
+  "id": "c_human_repairkit",
+  "name": "Auto Repair Module",
+  "power": -25,
+  "race": "human",
+  "recipe": null,
+  "size": "Hidden",
+  "stack": 1
+ },
+ {
+  "category": "hidden",
+  "desc": "Mounted rapid-fire cannons. Effective against air targets.",
+  "group": "component",
+  "icon": "icons/human__human_autocannons.png",
+  "id": "c_human_autocannons",
+  "name": "Autocannons",
+  "power": -100,
+  "race": "human",
+  "recipe": null,
+  "size": "Hidden",
+  "stack": 1
+ },
+ {
   "category": "Internal",
   "desc": "Additional small, low-powered programmable device. Can be added to units and buildings without an integrated behavior controller.",
   "group": "component",
@@ -384,6 +447,18 @@ window.DESYNCED_DATA = [
   "stack": 1
  },
  {
+  "category": "hidden",
+  "desc": "Imbued with acidic venom that damages metal",
+  "group": "component",
+  "icon": "icons/hidden__bug__integrated_ravager_bite.png",
+  "id": "c_trilobyte_attack3",
+  "name": "Bite",
+  "race": "virus",
+  "recipe": null,
+  "size": "Hidden",
+  "stack": 1
+ },
+ {
   "category": "Internal",
   "desc": "Allows units to move into blighted areas, provides <hl>50</> power from the blight",
   "group": "component",
@@ -407,6 +482,18 @@ window.DESYNCED_DATA = [
   "techs": [
    "t_blight_shield"
   ]
+ },
+ {
+  "category": "hidden",
+  "desc": "Allows units to move into blighted areas, provides <hl>50</> power from the blight",
+  "group": "component",
+  "icon": "icons/hidden__integrated_blight_shield.png",
+  "id": "c_integrated_blight_shield",
+  "name": "Blight Charger",
+  "race": "blight",
+  "recipe": null,
+  "size": "Hidden",
+  "stack": 1
  },
  {
   "category": "Medium",
@@ -673,6 +760,18 @@ window.DESYNCED_DATA = [
   "stack": 1
  },
  {
+  "category": "hidden",
+  "desc": "Clones waves of bugs into existence by replicating existing copies of the virus. A temporary wave of bugs will be spawned when provided with the required resources.",
+  "group": "component",
+  "icon": "icons/components__bug_wave_spawner.png",
+  "id": "c_bug_wave_spawner",
+  "name": "Bug Wave Spawner",
+  "race": "virus",
+  "recipe": null,
+  "size": "Hidden",
+  "stack": 1
+ },
+ {
   "category": "Internal",
   "desc": "Stores excess power from your logistics network making it available when needed",
   "group": "component",
@@ -886,6 +985,18 @@ window.DESYNCED_DATA = [
   "stack": 1
  },
  {
+  "category": "hidden",
+  "desc": "Allows deconstruction of Alien units",
+  "group": "component",
+  "icon": "icons/hidden__alien__integrated_alien_deconstructor.png",
+  "id": "c_alien_deconstructor",
+  "name": "Deconstructor",
+  "race": "alien",
+  "recipe": null,
+  "size": "Hidden",
+  "stack": 1
+ },
+ {
   "category": "Small",
   "desc": "Allows disassembly of completed units and buildings, refunding 100% of their cost",
   "group": "component",
@@ -913,6 +1024,19 @@ window.DESYNCED_DATA = [
   ]
  },
  {
+  "category": "hidden",
+  "desc": "Basic defensive turret",
+  "group": "component",
+  "icon": "icons/components__turret_defensedrone.png",
+  "id": "c_defense_drone_turret",
+  "name": "Defense Drone Turret",
+  "power": -50,
+  "race": "human",
+  "recipe": null,
+  "size": "Hidden",
+  "stack": 1
+ },
+ {
   "category": "Internal",
   "desc": "Unpacks into a completed unit or building",
   "group": "component",
@@ -936,6 +1060,31 @@ window.DESYNCED_DATA = [
   "techs": [
    "t_storage1"
   ]
+ },
+ {
+  "category": "hidden",
+  "desc": "Initial planetary colonization support package, cannot deploy while frame is active",
+  "group": "component",
+  "icon": "icons/hidden__integrated_deployer.png",
+  "id": "c_deployment",
+  "name": "Deployment",
+  "race": "robot",
+  "recipe": null,
+  "size": "Hidden",
+  "stack": 1
+ },
+ {
+  "category": "hidden",
+  "desc": "Teleport jump short distances",
+  "group": "component",
+  "icon": "icons/components__alien_integrated_component.png",
+  "id": "c_integrated_teleporter",
+  "name": "Displace Ability",
+  "power": -25,
+  "race": "alien",
+  "recipe": null,
+  "size": "Hidden",
+  "stack": 1
  },
  {
   "category": "Small",
@@ -1044,6 +1193,31 @@ window.DESYNCED_DATA = [
   "stack": 1
  },
  {
+  "category": "hidden",
+  "desc": "Extracts blight gas when placed inside a blighted area",
+  "group": "component",
+  "icon": "icons/human__human_blightextractor.png",
+  "id": "c_human_blight_extractor",
+  "name": "Extractor",
+  "power": -50,
+  "race": "human",
+  "recipe": null,
+  "size": "Hidden",
+  "stack": 1
+ },
+ {
+  "category": "hidden",
+  "desc": "",
+  "group": "component",
+  "icon": "icons/hidden__alien__integrated_observer_eye.png",
+  "id": "c_observer_eye",
+  "name": "Eye",
+  "race": "alien",
+  "recipe": null,
+  "size": "Hidden",
+  "stack": 1
+ },
+ {
   "category": "Small",
   "desc": "A small fabrication system able to process raw resources and simple components. Missing ingredients are available via register.",
   "group": "component",
@@ -1099,6 +1273,45 @@ window.DESYNCED_DATA = [
   ]
  },
  {
+  "category": "hidden",
+  "desc": "Energized attack",
+  "group": "component",
+  "icon": "icons/components__Component_AlienAttackIntegrated.png",
+  "id": "c_fusion_bolt",
+  "name": "Fusion Bolt",
+  "power": -325,
+  "race": "alien",
+  "recipe": null,
+  "size": "Hidden",
+  "stack": 1
+ },
+ {
+  "category": "hidden",
+  "desc": "Expends Anomaly Particles to produce power",
+  "group": "component",
+  "icon": "icons/frame__building_3x3_fg.png",
+  "id": "c_fusion_generator",
+  "name": "Fusion Reactor",
+  "power": 50000,
+  "race": "robot",
+  "recipe": null,
+  "size": "Hidden",
+  "stack": 1
+ },
+ {
+  "category": "hidden",
+  "desc": "Expends enriched fuel rods to produce power",
+  "group": "component",
+  "icon": "icons/components__fusion_reactor.png",
+  "id": "c_fusion_reactor",
+  "name": "Fusion Reactor",
+  "power": 50,
+  "race": "human",
+  "recipe": null,
+  "size": "Hidden",
+  "stack": 1
+ },
+ {
   "category": "Internal",
   "desc": "Global Overclocking Rate <hl>+5%</>, must be equipped on a Re-Simulator",
   "group": "component",
@@ -1120,6 +1333,30 @@ window.DESYNCED_DATA = [
   "race": "robot",
   "recipe": null,
   "size": "Internal",
+  "stack": 1
+ },
+ {
+  "category": "hidden",
+  "desc": "Imbued with acidic venom that damages metal",
+  "group": "component",
+  "icon": "icons/hidden__bug__integrated_greelobyte.png",
+  "id": "c_trilobyte_attack_t2",
+  "name": "Greelobyte",
+  "race": "virus",
+  "recipe": null,
+  "size": "Hidden",
+  "stack": 1
+ },
+ {
+  "category": "hidden",
+  "desc": "Initial planetary colonization support package, cannot deploy while frame is active",
+  "group": "component",
+  "icon": "icons/hidden__integrated_deployer.png",
+  "id": "c_human_deployment",
+  "name": "HQ Deployment",
+  "race": "human",
+  "recipe": null,
+  "size": "Hidden",
   "stack": 1
  },
  {
@@ -1176,6 +1413,18 @@ window.DESYNCED_DATA = [
    "t_human_defense3",
    "t_human_faction_npc"
   ]
+ },
+ {
+  "category": "hidden",
+  "desc": "Stores excess power from your logistics network making it available when needed",
+  "group": "component",
+  "icon": "icons/hidden__higrade_capacitor.png",
+  "id": "c_higrade_capacitor",
+  "name": "Hi-Grade Capacitor",
+  "race": "robot",
+  "recipe": null,
+  "size": "Hidden",
+  "stack": 1
  },
  {
   "category": "hidden",
@@ -1340,6 +1589,94 @@ window.DESYNCED_DATA = [
   ]
  },
  {
+  "category": "hidden",
+  "desc": "Stores excess power from your logistics network making it available when needed",
+  "group": "component",
+  "icon": "icons/hidden__integrated_capacitor.png",
+  "id": "c_integrated_capacitor",
+  "name": "Integrated Capacitor",
+  "race": "robot",
+  "recipe": null,
+  "size": "Hidden",
+  "stack": 1
+ },
+ {
+  "category": "hidden",
+  "desc": "Power system built directly into structure",
+  "group": "component",
+  "icon": "icons/hidden__integrated_cell.png",
+  "id": "c_integrated_cell",
+  "name": "Integrated Cell",
+  "power": 200,
+  "race": "robot",
+  "recipe": null,
+  "size": "Hidden",
+  "stack": 1
+ },
+ {
+  "category": "hidden",
+  "desc": "Expends fuel rods to produce power for the structures",
+  "group": "component",
+  "icon": "icons/components__micro_reactor.png",
+  "id": "c_integrated_micro_reactor",
+  "name": "Integrated Micro Reactor",
+  "race": "human",
+  "recipe": null,
+  "size": "Hidden",
+  "stack": 1
+ },
+ {
+  "category": "hidden",
+  "desc": "Power system built directly into structure",
+  "group": "component",
+  "icon": "icons/hidden__integrated_power_cell.png",
+  "id": "c_integrated_power_cell",
+  "name": "Integrated Power Cell",
+  "power": 1000,
+  "race": "robot",
+  "recipe": null,
+  "size": "Hidden",
+  "stack": 1
+ },
+ {
+  "category": "hidden",
+  "desc": "Creates or expands your logistics network, transferring power to nearby units and buildings. Produces no power on its own.",
+  "group": "component",
+  "icon": "icons/components__powerrelay.png",
+  "id": "c_internal_field",
+  "name": "Integrated Power Field",
+  "race": "human",
+  "recipe": null,
+  "size": "Hidden",
+  "stack": 1
+ },
+ {
+  "category": "hidden",
+  "desc": "Energized attack",
+  "group": "component",
+  "icon": "icons/hidden__alien__integrated_ripper.png",
+  "id": "c_alien_ripper",
+  "name": "Integrated Ripper",
+  "power": -150,
+  "race": "alien",
+  "recipe": null,
+  "size": "Hidden",
+  "stack": 1
+ },
+ {
+  "category": "hidden",
+  "desc": "Adapted alien technology that purifies a blighted area",
+  "group": "component",
+  "icon": "icons/hidden__alien__integrated_alien_terraformer.png",
+  "id": "c_alien_terraformer",
+  "name": "Integrated Terraformer",
+  "power": -1000,
+  "race": "alien",
+  "recipe": null,
+  "size": "Hidden",
+  "stack": 1
+ },
+ {
   "category": "Internal",
   "desc": "",
   "group": "component",
@@ -1349,6 +1686,19 @@ window.DESYNCED_DATA = [
   "race": "",
   "recipe": null,
   "size": "",
+  "stack": 1
+ },
+ {
+  "category": "hidden",
+  "desc": "Scan explorables internals to access the console. Can be used to gain the hacking code of enemy factions.",
+  "group": "component",
+  "icon": "icons/human__human_intel_scanner.png",
+  "id": "c_human_small_scanner",
+  "name": "Intel Scanner",
+  "power": -50,
+  "race": "human",
+  "recipe": null,
+  "size": "Hidden",
   "stack": 1
  },
  {
@@ -1377,6 +1727,18 @@ window.DESYNCED_DATA = [
   "techs": [
    "t_defense2"
   ]
+ },
+ {
+  "category": "hidden",
+  "desc": "",
+  "group": "component",
+  "icon": "icons/hidden__alien__integrated_interface.png",
+  "id": "c_admin_shell",
+  "name": "Interface",
+  "race": "alien",
+  "recipe": null,
+  "size": "Hidden",
+  "stack": 1
  },
  {
   "category": "Internal",
@@ -1638,6 +2000,18 @@ window.DESYNCED_DATA = [
   ]
  },
  {
+  "category": "hidden",
+  "desc": "",
+  "group": "component",
+  "icon": "icons/hidden__alien__integrated_time_egg.png",
+  "id": "c_time_egg_transference",
+  "name": "Item Transference",
+  "race": "alien",
+  "recipe": null,
+  "size": "Hidden",
+  "stack": 1
+ },
+ {
   "category": "Medium",
   "desc": "Enables automatic transfer of inventory directly between units and buildings in range",
   "group": "component",
@@ -1662,6 +2036,55 @@ window.DESYNCED_DATA = [
   "techs": [
    "t_storage2"
   ]
+ },
+ {
+  "category": "hidden",
+  "desc": "Enables automatic transfer of inventory directly between adjacent units and buildings",
+  "group": "component",
+  "icon": "icons/hidden__internal_transporter.png",
+  "id": "c_internal_crane1",
+  "name": "Item Transporter",
+  "race": "robot",
+  "recipe": null,
+  "size": "Hidden",
+  "stack": 1
+ },
+ {
+  "category": "hidden",
+  "desc": "Enables automatic transfer of inventory directly between units and buildings in range",
+  "group": "component",
+  "icon": "icons/hidden__internal_transporter.png",
+  "id": "c_internal_crane2",
+  "name": "Item Transporter",
+  "race": "robot",
+  "recipe": null,
+  "size": "Hidden",
+  "stack": 1
+ },
+ {
+  "category": "hidden",
+  "desc": "Enables automatic transfer of inventory directly between units and buildings in range",
+  "group": "component",
+  "icon": "icons/hidden__internal_transporter.png",
+  "id": "c_internal_transporter",
+  "name": "Item Transporter",
+  "race": "human",
+  "recipe": null,
+  "size": "Hidden",
+  "stack": 1
+ },
+ {
+  "category": "hidden",
+  "desc": "Reconstructs objects on a simulation level",
+  "group": "component",
+  "icon": "icons/components__resimulator_robot.png",
+  "id": "c_resimulator",
+  "name": "Kernel",
+  "power": -2000,
+  "race": "robot",
+  "recipe": null,
+  "size": "Hidden",
+  "stack": 1
  },
  {
   "category": "Large",
@@ -2138,6 +2561,30 @@ window.DESYNCED_DATA = [
   ]
  },
  {
+  "category": "hidden",
+  "desc": "Imbued with acidic venom that damages metal",
+  "group": "component",
+  "icon": "icons/hidden__bug__integrated_malika.png",
+  "id": "c_trilobyte_attack2",
+  "name": "Malika",
+  "race": "virus",
+  "recipe": null,
+  "size": "Hidden",
+  "stack": 1
+ },
+ {
+  "category": "hidden",
+  "desc": "Manipulates various resources into other resources. Usable inside the blight.",
+  "group": "component",
+  "icon": "icons/hidden__alien__integrated_resource_manipulator.png",
+  "id": "c_alien_converter",
+  "name": "Manipulator",
+  "race": "alien",
+  "recipe": null,
+  "size": "Hidden",
+  "stack": 1
+ },
+ {
   "category": "Medium",
   "desc": "Rechargeable cell that can store up to <hl>100,000</> power",
   "group": "component",
@@ -2397,6 +2844,19 @@ window.DESYNCED_DATA = [
   ]
  },
  {
+  "category": "hidden",
+  "desc": "",
+  "group": "component",
+  "icon": "icons/components__mini_fission_plant.png",
+  "id": "c_fission_reactor",
+  "name": "Mini Fission Plant",
+  "power": 100,
+  "race": "human",
+  "recipe": null,
+  "size": "Hidden",
+  "stack": 1
+ },
+ {
   "category": "Large",
   "desc": "Mounted Missile turret",
   "group": "component",
@@ -2425,6 +2885,19 @@ window.DESYNCED_DATA = [
   ]
  },
  {
+  "category": "hidden",
+  "desc": "Powerful plasma lightning strike",
+  "group": "component",
+  "icon": "icons/hidden__alien__integrated_monolith_lightning.png",
+  "id": "c_monolith_lightning",
+  "name": "Monolith Lightning",
+  "power": -750,
+  "race": "alien",
+  "recipe": null,
+  "size": "Hidden",
+  "stack": 1
+ },
+ {
   "category": "Large",
   "desc": "Powerful plasma lightning strike",
   "group": "component",
@@ -2450,6 +2923,18 @@ window.DESYNCED_DATA = [
   "techs": [
    "t_power21"
   ]
+ },
+ {
+  "category": "hidden",
+  "desc": "Imbued with acidic venom that damages metal",
+  "group": "component",
+  "icon": "icons/hidden__bug__integrated_mothika.png",
+  "id": "c_mothika_attack",
+  "name": "Mothika",
+  "race": "virus",
+  "recipe": null,
+  "size": "Hidden",
+  "stack": 1
  },
  {
   "category": "Large",
@@ -2516,6 +3001,30 @@ window.DESYNCED_DATA = [
   "race": "",
   "recipe": null,
   "size": "",
+  "stack": 1
+ },
+ {
+  "category": "hidden",
+  "desc": "Enables automatic transfer of inventory directly between units and buildings in range",
+  "group": "component",
+  "icon": "icons/hidden__alien__integrated_phase_teleporter_3.png",
+  "id": "c_alien_crane2",
+  "name": "Phase Transporter",
+  "race": "alien",
+  "recipe": null,
+  "size": "Hidden",
+  "stack": 1
+ },
+ {
+  "category": "hidden",
+  "desc": "Enables automatic transfer of inventory directly between units and buildings in range",
+  "group": "component",
+  "icon": "icons/hidden__alien__integrated_phase_teleporter_4.png",
+  "id": "c_alien_crane3",
+  "name": "Phase Transporter",
+  "race": "alien",
+  "recipe": null,
+  "size": "Hidden",
   "stack": 1
  },
  {
@@ -2615,6 +3124,31 @@ window.DESYNCED_DATA = [
   ]
  },
  {
+  "category": "hidden",
+  "desc": "Energized attack",
+  "group": "component",
+  "icon": "icons/components__Component_AlienAttackIntegrated.png",
+  "id": "c_plasma_shot",
+  "name": "Plasma Blast",
+  "power": -325,
+  "race": "alien",
+  "recipe": null,
+  "size": "Hidden",
+  "stack": 1
+ },
+ {
+  "category": "hidden",
+  "desc": "Alien food production",
+  "group": "component",
+  "icon": "icons/hidden__alien__integrated_plasma_bloom.png",
+  "id": "c_alien_feeder",
+  "name": "Plasma Bloom",
+  "race": "alien",
+  "recipe": null,
+  "size": "Hidden",
+  "stack": 1
+ },
+ {
   "category": "Large",
   "desc": "Alien food production",
   "group": "component",
@@ -2668,6 +3202,19 @@ window.DESYNCED_DATA = [
   "techs": [
    "t_particle_forge"
   ]
+ },
+ {
+  "category": "hidden",
+  "desc": "Energized attack",
+  "group": "component",
+  "icon": "icons/components__Component_AlienPlasmaSlicer.png",
+  "id": "c_alien_mini_turret",
+  "name": "Plasma Slicer",
+  "power": -100,
+  "race": "alien",
+  "recipe": null,
+  "size": "Hidden",
+  "stack": 1
  },
  {
   "category": "Small",
@@ -2906,6 +3453,18 @@ window.DESYNCED_DATA = [
   "techs": [
    "t_power1"
   ]
+ },
+ {
+  "category": "hidden",
+  "desc": "Transfers power to a single unit or building outside the logistics network",
+  "group": "component",
+  "icon": "icons/human__human_power_transmitter.png",
+  "id": "c_internal_transmitter",
+  "name": "Power Plant Transmitter",
+  "race": "human",
+  "recipe": null,
+  "size": "Hidden",
+  "stack": 1
  },
  {
   "category": "Medium",
@@ -3222,6 +3781,18 @@ window.DESYNCED_DATA = [
   ]
  },
  {
+  "category": "hidden",
+  "desc": "Energized attack",
+  "group": "component",
+  "icon": "icons/components__Component_AlienAttackIntegrated.png",
+  "id": "c_alien_attack",
+  "name": "Pulse Ripper",
+  "race": "alien",
+  "recipe": null,
+  "size": "Hidden",
+  "stack": 1
+ },
+ {
   "category": "Internal",
   "desc": "Adapted alien technology that purifies a blighted area",
   "group": "component",
@@ -3247,6 +3818,45 @@ window.DESYNCED_DATA = [
   "techs": [
    "t_grass_terraformer"
   ]
+ },
+ {
+  "category": "hidden",
+  "desc": "Vehicle mounted sensor array",
+  "group": "component",
+  "icon": "icons/hidden__alien__integrated_alien_broad_sensors.png",
+  "id": "c_alien_sensor_wide",
+  "name": "Radar",
+  "power": -10,
+  "race": "alien",
+  "recipe": null,
+  "size": "Hidden",
+  "stack": 1
+ },
+ {
+  "category": "hidden",
+  "desc": "Array of sensor and data processing equipment",
+  "group": "component",
+  "icon": "icons/components__radar_array.png",
+  "id": "c_radar_array",
+  "name": "Radar",
+  "power": -250,
+  "race": "human",
+  "recipe": null,
+  "size": "Hidden",
+  "stack": 1
+ },
+ {
+  "category": "hidden",
+  "desc": "Vehicle mounted sensor array",
+  "group": "component",
+  "icon": "icons/hidden__integrated_radar_suite.png",
+  "id": "c_radar_suite",
+  "name": "Radar Suite",
+  "power": -50,
+  "race": "human",
+  "recipe": null,
+  "size": "Hidden",
+  "stack": 1
  },
  {
   "category": "Internal",
@@ -3554,6 +4164,19 @@ window.DESYNCED_DATA = [
   ]
  },
  {
+  "category": "hidden",
+  "desc": "Spires for gathering and processing information",
+  "group": "component",
+  "icon": "icons/hidden__alien__integrated_alien_research.png",
+  "id": "c_alien_research",
+  "name": "Research",
+  "power": -100,
+  "race": "alien",
+  "recipe": null,
+  "size": "Hidden",
+  "stack": 1
+ },
+ {
   "category": "Medium",
   "desc": "Manipulates various resources into other resources. Usable inside the blight.",
   "group": "component",
@@ -3647,6 +4270,30 @@ window.DESYNCED_DATA = [
   ]
  },
  {
+  "category": "hidden",
+  "desc": "",
+  "group": "component",
+  "icon": "icons/hidden__integrated_satellite_system.png",
+  "id": "c_satellite",
+  "name": "Satellite System",
+  "race": "robot",
+  "recipe": null,
+  "size": "Hidden",
+  "stack": 1
+ },
+ {
+  "category": "hidden",
+  "desc": "Imbued with acidic venom that damages metal",
+  "group": "component",
+  "icon": "icons/hidden__bug__integrated_gastarias.png",
+  "id": "c_trilobyte_attack1",
+  "name": "Scale Worm",
+  "race": "virus",
+  "recipe": null,
+  "size": "Hidden",
+  "stack": 1
+ },
+ {
   "category": "Internal",
   "desc": "Short range detection of resources and other objects in the world",
   "group": "component",
@@ -3698,6 +4345,32 @@ window.DESYNCED_DATA = [
   "techs": [
    "t_anomaly_technology"
   ]
+ },
+ {
+  "category": "hidden",
+  "desc": "Vehicle mounted sensor array",
+  "group": "component",
+  "icon": "icons/components__alien_integrated_component.png",
+  "id": "c_alien_sensor",
+  "name": "Sensors",
+  "power": -5,
+  "race": "alien",
+  "recipe": null,
+  "size": "Hidden",
+  "stack": 1
+ },
+ {
+  "category": "hidden",
+  "desc": "Powerful condensed plasma beam",
+  "group": "component",
+  "icon": "icons/hidden__alien__integrated_sentinel_ion_lance.png",
+  "id": "c_sentinel_lance",
+  "name": "Sentinel Ion Lance",
+  "power": -400,
+  "race": "alien",
+  "recipe": null,
+  "size": "Hidden",
+  "stack": 1
  },
  {
   "category": "Large",
@@ -3927,6 +4600,19 @@ window.DESYNCED_DATA = [
   "techs": [
    "t_power10"
   ]
+ },
+ {
+  "category": "hidden",
+  "desc": "Produces continuous power over a large area",
+  "group": "component",
+  "icon": "icons/components__fusion_reactor_small.png",
+  "id": "c_small_fusion_reactor",
+  "name": "Small Fusion Reactor",
+  "power": 1000,
+  "race": "human",
+  "recipe": null,
+  "size": "Hidden",
+  "stack": 1
  },
  {
   "category": "Small",
@@ -4199,6 +4885,45 @@ window.DESYNCED_DATA = [
   "stack": 1
  },
  {
+  "category": "hidden",
+  "desc": "Alien undetectability",
+  "group": "component",
+  "icon": "icons/components__alien_integrated_component.png",
+  "id": "c_integrated_stealth",
+  "name": "Stealth Ability",
+  "power": -50,
+  "race": "alien",
+  "recipe": null,
+  "size": "Hidden",
+  "stack": 1
+ },
+ {
+  "category": "hidden",
+  "desc": "Mounted Support Grenade Launcher",
+  "group": "component",
+  "icon": "icons/human__human_support_launcher.png",
+  "id": "c_human_supportlauncher",
+  "name": "Support Launcher",
+  "power": -50,
+  "race": "human",
+  "recipe": null,
+  "size": "Hidden",
+  "stack": 1
+ },
+ {
+  "category": "hidden",
+  "desc": "Allow advanced synthesization of Alien and non Alien units",
+  "group": "component",
+  "icon": "icons/hidden__alien__integrated_reformation_synthesizer.png",
+  "id": "c_synthesis_pool",
+  "name": "Synthesizer",
+  "power": -500,
+  "race": "alien",
+  "recipe": null,
+  "size": "Hidden",
+  "stack": 1
+ },
+ {
   "category": "Medium",
   "desc": "A turret weapon for mounting on tanks",
   "group": "component",
@@ -4225,6 +4950,19 @@ window.DESYNCED_DATA = [
    "t_human_defense2",
    "t_human_faction_npc"
   ]
+ },
+ {
+  "category": "hidden",
+  "desc": "Transports units over a great distance. Interact with the teleporter to dock the unit you wish to teleport. Can only link and teleport to another teleporter.",
+  "group": "component",
+  "icon": "icons/hidden__alien__integrated_alien_teleporter.png",
+  "id": "c_alien_teleporter",
+  "name": "Teleporter",
+  "power": -150,
+  "race": "alien",
+  "recipe": null,
+  "size": "Hidden",
+  "stack": 1
  },
  {
   "category": "Internal",
@@ -4316,6 +5054,18 @@ window.DESYNCED_DATA = [
   "techs": [
    "t_anomaly_technology"
   ]
+ },
+ {
+  "category": "hidden",
+  "desc": "Imbued with acidic venom that damages metal",
+  "group": "component",
+  "icon": "icons/hidden__bug__integrated_trilobite.png",
+  "id": "c_trilobyte_attack",
+  "name": "Trilobyte Attack",
+  "race": "virus",
+  "recipe": null,
+  "size": "Hidden",
+  "stack": 1
  },
  {
   "category": "Internal",
@@ -4438,6 +5188,19 @@ window.DESYNCED_DATA = [
   "techs": [
    "t_teleportation"
   ]
+ },
+ {
+  "category": "hidden",
+  "desc": "Human Orbital Comm-Link",
+  "group": "component",
+  "icon": "icons/components__human_science.png",
+  "id": "c_human_science",
+  "name": "Uplink",
+  "power": -2500,
+  "race": "human",
+  "recipe": null,
+  "size": "Hidden",
+  "stack": 1
  },
  {
   "category": "Medium",
@@ -4610,6 +5373,18 @@ window.DESYNCED_DATA = [
   "techs": [
    "t_robots_antivirus"
   ]
+ },
+ {
+  "category": "hidden",
+  "desc": "Manipulates various resources into other resources",
+  "group": "component",
+  "icon": "icons/hidden__bug__integrated_ravager_virus_infector.png",
+  "id": "c_ravager_virus_converter",
+  "name": "Virus Infector",
+  "race": "virus",
+  "recipe": null,
+  "size": "Hidden",
+  "stack": 1
  },
  {
   "category": "Internal",
@@ -4807,6 +5582,18 @@ window.DESYNCED_DATA = [
   ]
  },
  {
+  "category": "hidden",
+  "desc": "Imbued with acidic venom that damages metal",
+  "group": "component",
+  "icon": "icons/hidden__bug__integrated_wasp_dive_attack.png",
+  "id": "c_wasp_attack1",
+  "name": "Wasp Dive Attack",
+  "race": "virus",
+  "recipe": null,
+  "size": "Hidden",
+  "stack": 1
+ },
+ {
   "category": "Medium",
   "desc": "Constant <hl>50</> power generation per second, <hl>100</> when located on the plateau",
   "group": "component",
@@ -4862,6 +5649,13 @@ window.DESYNCED_DATA = [
    }
   },
   "size": "Unit",
+  "slots": {
+   "storage": 5,
+   "virus": 3
+  },
+  "sockets": {
+   "Internal": 4
+  },
   "techs": [
    "t_human_comm2",
    "t_human_faction_npc"
@@ -4891,6 +5685,12 @@ window.DESYNCED_DATA = [
    "seconds": 70.0
   },
   "size": "Special",
+  "slots": {
+   "storage": 4
+  },
+  "sockets": {
+   "Internal": 2
+  },
   "techs": [
    "t_satellites"
   ]
@@ -4945,6 +5745,12 @@ window.DESYNCED_DATA = [
    }
   },
   "size": "Drone",
+  "slots": {
+   "storage": 1
+  },
+  "sockets": {
+   "Internal": 2
+  },
   "techs": [
    "t_storage2"
   ]
@@ -4966,7 +5772,10 @@ window.DESYNCED_DATA = [
    "kind": "construction",
    "seconds": 60.0
   },
-  "size": ""
+  "size": "",
+  "slots": {
+   "storage": 6
+  }
  },
  {
   "builtin": [
@@ -4993,6 +5802,13 @@ window.DESYNCED_DATA = [
    "seconds": 40.0
   },
   "size": "Alien",
+  "slots": {
+   "anomaly": 1,
+   "storage": 3
+  },
+  "sockets": {
+   "Internal": 1
+  },
   "techs": [
    "t_alien_command2",
    "t_alien_faction_npc"
@@ -5025,6 +5841,13 @@ window.DESYNCED_DATA = [
    }
   },
   "size": "Unit",
+  "slots": {
+   "anomaly": 1,
+   "storage": 2
+  },
+  "sockets": {
+   "Internal": 1
+  },
   "techs": [
    "t_alien_extractor",
    "t_alien_faction_npc"
@@ -5059,6 +5882,13 @@ window.DESYNCED_DATA = [
    }
   },
   "size": "Unit",
+  "slots": {
+   "anomaly": 1,
+   "storage": 3
+  },
+  "sockets": {
+   "Internal": 2
+  },
   "techs": [
    "t_alien_extractor",
    "t_alien_faction_npc"
@@ -5089,6 +5919,14 @@ window.DESYNCED_DATA = [
    }
   },
   "size": "Unit",
+  "slots": {
+   "anomaly": 1,
+   "garage": 5,
+   "storage": 12
+  },
+  "sockets": {
+   "Internal": 1
+  },
   "techs": [
    "t_alien_faction_npc",
    "t_alien_producer"
@@ -5120,6 +5958,13 @@ window.DESYNCED_DATA = [
    }
   },
   "size": "Unit",
+  "slots": {
+   "anomaly": 1,
+   "storage": 2
+  },
+  "sockets": {
+   "Internal": 1
+  },
   "techs": [
    "t_alien_faction_npc",
    "t_alien_feeder",
@@ -5150,6 +5995,12 @@ window.DESYNCED_DATA = [
    "seconds": 30.0
   },
   "size": "Human",
+  "slots": {
+   "storage": 8
+  },
+  "sockets": {
+   "Internal": 1
+  },
   "techs": [
    "t_human_defense1",
    "t_human_faction_npc"
@@ -5198,6 +6049,12 @@ window.DESYNCED_DATA = [
    "seconds": 1.0
   },
   "size": "Other",
+  "slots": {
+   "storage": 1
+  },
+  "sockets": {
+   "Internal": 1
+  },
   "techs": [
    "t_signals2"
   ]
@@ -5227,6 +6084,14 @@ window.DESYNCED_DATA = [
    "seconds": 70.0
   },
   "size": "Human",
+  "slots": {
+   "gas": 3,
+   "storage": 8,
+   "virus": 3
+  },
+  "sockets": {
+   "Internal": 3
+  },
   "techs": [
    "t_human_comm2",
    "t_human_faction_npc"
@@ -5260,6 +6125,13 @@ window.DESYNCED_DATA = [
    }
   },
   "size": "Alien",
+  "slots": {
+   "anomaly": 2,
+   "storage": 4
+  },
+  "sockets": {
+   "Internal": 1
+  },
   "techs": [
    "t_alien_faction_npc",
    "t_alien_producer"
@@ -5330,6 +6202,13 @@ window.DESYNCED_DATA = [
    "seconds": 10.0
   },
   "size": "Large",
+  "slots": {
+   "storage": 1
+  },
+  "sockets": {
+   "Internal": 2,
+   "Large": 1
+  },
   "techs": [
    "t_structures2"
   ]
@@ -5353,6 +6232,13 @@ window.DESYNCED_DATA = [
    "seconds": 9.0
   },
   "size": "Medium",
+  "slots": {
+   "storage": 2
+  },
+  "sockets": {
+   "Internal": 2,
+   "Medium": 1
+  },
   "techs": [
    "t_robotics10"
   ]
@@ -5376,6 +6262,13 @@ window.DESYNCED_DATA = [
    "seconds": 7.0
   },
   "size": "Small",
+  "slots": {
+   "storage": 4
+  },
+  "sockets": {
+   "Internal": 2,
+   "Small": 1
+  },
   "techs": [
    "t_robot_tech_basic",
    "t_robots_ai"
@@ -5400,6 +6293,13 @@ window.DESYNCED_DATA = [
    "seconds": 9.0
   },
   "size": "Small",
+  "slots": {
+   "storage": 2
+  },
+  "sockets": {
+   "Internal": 2,
+   "Small": 2
+  },
   "techs": [
    "t_structures1"
   ]
@@ -5424,6 +6324,13 @@ window.DESYNCED_DATA = [
    "seconds": 14.0
   },
   "size": "Medium",
+  "slots": {
+   "storage": 24
+  },
+  "sockets": {
+   "Internal": 2,
+   "Medium": 1
+  },
   "techs": [
    "t_storage3"
   ]
@@ -5448,6 +6355,13 @@ window.DESYNCED_DATA = [
    "seconds": 10.0
   },
   "size": "Medium",
+  "slots": {
+   "storage": 4
+  },
+  "sockets": {
+   "Internal": 3,
+   "Medium": 1
+  },
   "techs": [
    "t_robot_tech_basic",
    "t_robots_ai"
@@ -5473,6 +6387,14 @@ window.DESYNCED_DATA = [
    "seconds": 14.0
   },
   "size": "Large",
+  "slots": {
+   "storage": 4
+  },
+  "sockets": {
+   "Internal": 2,
+   "Large": 1,
+   "Medium": 1
+  },
   "techs": [
    "t_structures4"
   ]
@@ -5497,6 +6419,14 @@ window.DESYNCED_DATA = [
    "seconds": 12.0
   },
   "size": "Medium",
+  "slots": {
+   "storage": 4
+  },
+  "sockets": {
+   "Internal": 2,
+   "Medium": 1,
+   "Small": 1
+  },
   "techs": [
    "t_structures1"
   ]
@@ -5520,6 +6450,13 @@ window.DESYNCED_DATA = [
    "seconds": 14.0
   },
   "size": "Medium",
+  "slots": {
+   "storage": 4
+  },
+  "sockets": {
+   "Internal": 4,
+   "Medium": 2
+  },
   "techs": [
    "t_robotics10"
   ]
@@ -5543,6 +6480,13 @@ window.DESYNCED_DATA = [
    "seconds": 16.0
   },
   "size": "Medium",
+  "slots": {
+   "storage": 8
+  },
+  "sockets": {
+   "Internal": 4,
+   "Medium": 2
+  },
   "techs": [
    "t_structures2"
   ]
@@ -5566,6 +6510,14 @@ window.DESYNCED_DATA = [
    "seconds": 16.0
   },
   "size": "Medium",
+  "slots": {
+   "storage": 8
+  },
+  "sockets": {
+   "Internal": 2,
+   "Medium": 1,
+   "Small": 2
+  },
   "techs": [
    "t_structures2"
   ]
@@ -5590,6 +6542,14 @@ window.DESYNCED_DATA = [
    "seconds": 24.0
   },
   "size": "Medium",
+  "slots": {
+   "storage": 12
+  },
+  "sockets": {
+   "Internal": 3,
+   "Medium": 1,
+   "Small": 3
+  },
   "techs": [
    "t_structures5"
   ]
@@ -5613,6 +6573,13 @@ window.DESYNCED_DATA = [
    "seconds": 16.0
   },
   "size": "Medium",
+  "slots": {
+   "storage": 8
+  },
+  "sockets": {
+   "Internal": 2,
+   "Medium": 2
+  },
   "techs": [
    "t_robotics0"
   ]
@@ -5637,6 +6604,14 @@ window.DESYNCED_DATA = [
    "seconds": 18.0
   },
   "size": "Large",
+  "slots": {
+   "storage": 12
+  },
+  "sockets": {
+   "Internal": 3,
+   "Large": 1,
+   "Medium": 2
+  },
   "techs": [
    "t_structures4"
   ]
@@ -5661,6 +6636,14 @@ window.DESYNCED_DATA = [
    "seconds": 24.0
   },
   "size": "Large",
+  "slots": {
+   "storage": 16
+  },
+  "sockets": {
+   "Internal": 3,
+   "Large": 1,
+   "Medium": 2
+  },
   "techs": [
    "t_robotics3"
   ]
@@ -5685,6 +6668,14 @@ window.DESYNCED_DATA = [
    "seconds": 30.0
   },
   "size": "Large",
+  "slots": {
+   "storage": 12
+  },
+  "sockets": {
+   "Internal": 3,
+   "Large": 1,
+   "Medium": 2
+  },
   "techs": [
    "t_structures5"
   ]
@@ -5708,6 +6699,13 @@ window.DESYNCED_DATA = [
    "seconds": 18.0
   },
   "size": "Medium",
+  "slots": {
+   "storage": 6
+  },
+  "sockets": {
+   "Internal": 3,
+   "Medium": 3
+  },
   "techs": [
    "t_structures4"
   ]
@@ -5735,6 +6733,14 @@ window.DESYNCED_DATA = [
    "seconds": 24.0
   },
   "size": "Medium",
+  "slots": {
+   "storage": 8
+  },
+  "sockets": {
+   "Internal": 3,
+   "Medium": 2,
+   "Small": 2
+  },
   "techs": [
    "t_structures4"
   ]
@@ -5763,6 +6769,14 @@ window.DESYNCED_DATA = [
    "seconds": 50.0
   },
   "size": "Large",
+  "slots": {
+   "storage": 12
+  },
+  "sockets": {
+   "Internal": 4,
+   "Large": 1,
+   "Medium": 3
+  },
   "techs": [
    "t_robotics3"
   ]
@@ -5793,6 +6807,12 @@ window.DESYNCED_DATA = [
    "seconds": 16.0
   },
   "size": "Human",
+  "slots": {
+   "storage": 2
+  },
+  "sockets": {
+   "Internal": 1
+  },
   "techs": [
    "t_human_defense1",
    "t_human_faction_npc",
@@ -5821,6 +6841,12 @@ window.DESYNCED_DATA = [
    }
   },
   "size": "Unit",
+  "slots": {
+   "storage": 2
+  },
+  "sockets": {
+   "Internal": 1
+  },
   "techs": [
    "t_human_defense2",
    "t_human_faction_npc",
@@ -5853,6 +6879,13 @@ window.DESYNCED_DATA = [
    }
   },
   "size": "Unit",
+  "slots": {
+   "storage": 8
+  },
+  "sockets": {
+   "Internal": 2,
+   "Medium": 2
+  },
   "techs": [
    "t_robotics4"
   ]
@@ -5881,6 +6914,12 @@ window.DESYNCED_DATA = [
    "seconds": 48.0
   },
   "size": "Human",
+  "slots": {
+   "storage": 16
+  },
+  "sockets": {
+   "Internal": 2
+  },
   "techs": [
    "t_human_faction_npc",
    "t_human_industry3"
@@ -5911,6 +6950,13 @@ window.DESYNCED_DATA = [
    "seconds": 50.0
   },
   "size": "Alien",
+  "slots": {
+   "anomaly": 1,
+   "storage": 3
+  },
+  "sockets": {
+   "Internal": 1
+  },
   "techs": [
    "t_alien_command3",
    "t_alien_faction_npc"
@@ -5941,6 +6987,13 @@ window.DESYNCED_DATA = [
    }
   },
   "size": "Unit",
+  "slots": {
+   "storage": 2
+  },
+  "sockets": {
+   "Internal": 2,
+   "Medium": 1
+  },
   "techs": [
    "t_robotics0"
   ]
@@ -5969,6 +7022,13 @@ window.DESYNCED_DATA = [
    }
   },
   "size": "Unit",
+  "slots": {
+   "storage": 2
+  },
+  "sockets": {
+   "Internal": 2,
+   "Small": 1
+  },
   "techs": [
    "t_robotics10"
   ]
@@ -5991,6 +7051,13 @@ window.DESYNCED_DATA = [
    "seconds": 14.0
   },
   "size": "Medium",
+  "slots": {
+   "storage": 1
+  },
+  "sockets": {
+   "Internal": 1,
+   "Medium": 1
+  },
   "techs": [
    "t_structures1"
   ]
@@ -6023,6 +7090,12 @@ window.DESYNCED_DATA = [
    }
   },
   "size": "Drone",
+  "slots": {
+   "storage": 1
+  },
+  "sockets": {
+   "Internal": 2
+  },
   "techs": [
    "t_storage2"
   ]
@@ -6054,6 +7127,13 @@ window.DESYNCED_DATA = [
    }
   },
   "size": "Unit",
+  "slots": {
+   "anomaly": 2,
+   "storage": 5
+  },
+  "sockets": {
+   "Internal": 1
+  },
   "techs": [
    "t_alien_faction_npc",
    "t_alien_producer"
@@ -6084,6 +7164,9 @@ window.DESYNCED_DATA = [
    }
   },
   "size": "Drone",
+  "slots": {
+   "storage": 1
+  },
   "techs": [
    "t_storage4"
   ]
@@ -6113,6 +7196,13 @@ window.DESYNCED_DATA = [
    }
   },
   "size": "Unit",
+  "slots": {
+   "storage": 2
+  },
+  "sockets": {
+   "Internal": 4,
+   "Small": 1
+  },
   "techs": [
    "t_robotics3"
   ]
@@ -6141,6 +7231,12 @@ window.DESYNCED_DATA = [
    "seconds": 24.0
   },
   "size": "Human",
+  "slots": {
+   "storage": 8
+  },
+  "sockets": {
+   "Internal": 2
+  },
   "techs": [
    "t_human_faction_npc",
    "t_human_industry2"
@@ -6173,6 +7269,12 @@ window.DESYNCED_DATA = [
    }
   },
   "size": "Drone",
+  "slots": {
+   "storage": 2
+  },
+  "sockets": {
+   "Internal": 1
+  },
   "techs": [
    "t_shuttles"
   ]
@@ -6200,6 +7302,13 @@ window.DESYNCED_DATA = [
    "seconds": 40.0
   },
   "size": "Alien",
+  "slots": {
+   "anomaly": 2,
+   "storage": 5
+  },
+  "sockets": {
+   "Internal": 1
+  },
   "techs": [
    "t_alien_extractor",
    "t_alien_faction_npc"
@@ -6302,6 +7411,12 @@ window.DESYNCED_DATA = [
    }
   },
   "size": "Unit",
+  "slots": {
+   "storage": 8
+  },
+  "sockets": {
+   "Internal": 4
+  },
   "techs": [
    "t_human_faction_npc",
    "t_human_industry2"
@@ -6329,6 +7444,12 @@ window.DESYNCED_DATA = [
    "seconds": 120.0
   },
   "size": "Special",
+  "slots": {
+   "storage": 4
+  },
+  "sockets": {
+   "Internal": 2
+  },
   "techs": [
    "t_fusion_generator"
   ]
@@ -6381,7 +7502,13 @@ window.DESYNCED_DATA = [
     "c_virus_decomposer": 9.0
    }
   },
-  "size": "Virus"
+  "size": "Virus",
+  "slots": {
+   "storage": 1
+  },
+  "sockets": {
+   "Internal": 2
+  }
  },
  {
   "category": "other",
@@ -6431,6 +7558,13 @@ window.DESYNCED_DATA = [
    }
   },
   "size": "Unit",
+  "slots": {
+   "storage": 4
+  },
+  "sockets": {
+   "Internal": 3,
+   "Medium": 1
+  },
   "techs": [
    "t_robotics2"
   ]
@@ -6461,6 +7595,13 @@ window.DESYNCED_DATA = [
    "seconds": 80.0
   },
   "size": "Alien",
+  "slots": {
+   "anomaly": 3,
+   "storage": 8
+  },
+  "sockets": {
+   "Internal": 2
+  },
   "techs": [
    "t_alien_command3",
    "t_alien_faction_npc"
@@ -6493,6 +7634,13 @@ window.DESYNCED_DATA = [
    "seconds": 24.0
   },
   "size": "Human",
+  "slots": {
+   "storage": 2
+  },
+  "sockets": {
+   "Internal": 1,
+   "Medium": 1
+  },
   "techs": [
    "t_human_defense2",
    "t_human_faction_npc"
@@ -6525,6 +7673,13 @@ window.DESYNCED_DATA = [
    }
   },
   "size": "Unit",
+  "slots": {
+   "anomaly": 1,
+   "storage": 2
+  },
+  "sockets": {
+   "Internal": 1
+  },
   "techs": [
    "t_alien_energetics3",
    "t_alien_faction_npc"
@@ -6578,6 +7733,14 @@ window.DESYNCED_DATA = [
    }
   },
   "size": "Unit",
+  "slots": {
+   "storage": 4
+  },
+  "sockets": {
+   "Internal": 3,
+   "Medium": 1,
+   "Small": 1
+  },
   "techs": [
    "t_robotics2"
   ]
@@ -6630,7 +7793,10 @@ window.DESYNCED_DATA = [
     "c_human_factory": 30.0
    }
   },
-  "size": "Unit"
+  "size": "Unit",
+  "slots": {
+   "storage": 2
+  }
  },
  {
   "builtin": [
@@ -6646,7 +7812,14 @@ window.DESYNCED_DATA = [
   "name": "Human Tank",
   "race": "human",
   "recipe": null,
-  "size": "Unit"
+  "size": "Unit",
+  "slots": {
+   "storage": 2
+  },
+  "sockets": {
+   "Internal": 1,
+   "Medium": 1
+  }
  },
  {
   "builtin": [
@@ -6674,6 +7847,14 @@ window.DESYNCED_DATA = [
    }
   },
   "size": "Unit",
+  "slots": {
+   "anomaly": 1,
+   "storage": 2
+  },
+  "sockets": {
+   "Internal": 2,
+   "Small": 1
+  },
   "techs": [
    "t_anomaly_heart"
   ]
@@ -6705,6 +7886,13 @@ window.DESYNCED_DATA = [
    }
   },
   "size": "Unit",
+  "slots": {
+   "anomaly": 1,
+   "storage": 3
+  },
+  "sockets": {
+   "Internal": 2
+  },
   "techs": [
    "t_anomaly_heart"
   ]
@@ -6736,6 +7924,12 @@ window.DESYNCED_DATA = [
    }
   },
   "size": "Unit",
+  "slots": {
+   "storage": 2
+  },
+  "sockets": {
+   "Internal": 2
+  },
   "techs": [
    "t_human_defense1",
    "t_human_faction_npc"
@@ -6767,6 +7961,12 @@ window.DESYNCED_DATA = [
    }
   },
   "size": "Unit",
+  "slots": {
+   "storage": 8
+  },
+  "sockets": {
+   "Internal": 2
+  },
   "techs": [
    "t_human_faction_npc",
    "t_human_industry3"
@@ -6794,6 +7994,12 @@ window.DESYNCED_DATA = [
    "seconds": 3.0
   },
   "size": "Other",
+  "slots": {
+   "storage": 2
+  },
+  "sockets": {
+   "Internal": 3
+  },
   "techs": [
    "t_power11"
   ]
@@ -6823,6 +8029,14 @@ window.DESYNCED_DATA = [
    "seconds": 16.0
   },
   "size": "Hive",
+  "slots": {
+   "bughole": 27,
+   "storage": 8,
+   "virus": 10
+  },
+  "sockets": {
+   "Internal": 1
+  },
   "techs": [
    "t_robots_virus_bug_attacks"
   ]
@@ -6852,6 +8066,13 @@ window.DESYNCED_DATA = [
    }
   },
   "size": "Unit",
+  "slots": {
+   "storage": 2
+  },
+  "sockets": {
+   "Internal": 2,
+   "Large": 1
+  },
   "techs": [
    "t_human_defense3",
    "t_human_faction_npc"
@@ -6882,6 +8103,13 @@ window.DESYNCED_DATA = [
    }
   },
   "size": "Unit",
+  "slots": {
+   "storage": 2
+  },
+  "sockets": {
+   "Internal": 1,
+   "Small": 1
+  },
   "techs": [
    "t_human_faction_npc",
    "t_human_industry1"
@@ -6934,6 +8162,12 @@ window.DESYNCED_DATA = [
    }
   },
   "size": "Virus",
+  "slots": {
+   "storage": 1
+  },
+  "sockets": {
+   "Internal": 2
+  },
   "techs": [
    "t_robots_virus_bug_attacks"
   ]
@@ -6963,6 +8197,13 @@ window.DESYNCED_DATA = [
    }
   },
   "size": "Unit",
+  "slots": {
+   "storage": 4
+  },
+  "sockets": {
+   "Internal": 4,
+   "Medium": 1
+  },
   "techs": [
    "t_robotics3"
   ]
@@ -6995,6 +8236,12 @@ window.DESYNCED_DATA = [
    }
   },
   "size": "Drone",
+  "slots": {
+   "storage": 1
+  },
+  "sockets": {
+   "Internal": 2
+  },
   "techs": [
    "t_adv_drones"
   ]
@@ -7025,6 +8272,12 @@ window.DESYNCED_DATA = [
    }
   },
   "size": "Unit",
+  "slots": {
+   "storage": 3
+  },
+  "sockets": {
+   "Internal": 1
+  },
   "techs": [
    "t_human_faction_npc",
    "t_human_industry1"
@@ -7056,6 +8309,13 @@ window.DESYNCED_DATA = [
    "seconds": 80.0
   },
   "size": "Alien",
+  "slots": {
+   "anomaly": 1,
+   "storage": 6
+  },
+  "sockets": {
+   "Internal": 1
+  },
   "techs": [
    "t_alien_energetics3",
    "t_alien_faction_npc"
@@ -7085,6 +8345,12 @@ window.DESYNCED_DATA = [
    }
   },
   "size": "Virus",
+  "slots": {
+   "storage": 1
+  },
+  "sockets": {
+   "Internal": 2
+  },
   "techs": [
    "t_robots_virus_bug_attacks"
   ]
@@ -7117,6 +8383,14 @@ window.DESYNCED_DATA = [
    }
   },
   "size": "Unit",
+  "slots": {
+   "anomaly": 2,
+   "storage": 4
+  },
+  "sockets": {
+   "Internal": 4,
+   "Small": 1
+  },
   "techs": [
    "t_robotics4"
   ]
@@ -7149,6 +8423,14 @@ window.DESYNCED_DATA = [
    }
   },
   "size": "Unit",
+  "slots": {
+   "anomaly": 2,
+   "storage": 4
+  },
+  "sockets": {
+   "Internal": 4,
+   "Small": 1
+  },
   "techs": [
    "t_robotics4"
   ]
@@ -7179,6 +8461,14 @@ window.DESYNCED_DATA = [
    "seconds": 50.0
   },
   "size": "Human",
+  "slots": {
+   "anomaly": 3,
+   "storage": 4,
+   "virus": 4
+  },
+  "sockets": {
+   "Internal": 2
+  },
   "techs": [
    "t_human_comm2",
    "t_human_faction_npc"
@@ -7207,6 +8497,13 @@ window.DESYNCED_DATA = [
    "seconds": 16.0
   },
   "size": "Alien",
+  "slots": {
+   "anomaly": 1,
+   "storage": 5
+  },
+  "sockets": {
+   "Internal": 1
+  },
   "techs": [
    "t_alien_faction_npc",
    "t_alien_feeder",
@@ -7234,6 +8531,10 @@ window.DESYNCED_DATA = [
    }
   },
   "size": "Drone",
+  "slots": {
+   "anomaly": 2,
+   "storage": 2
+  },
   "techs": [
    "t_alien_faction_npc",
    "t_alien_production3"
@@ -7264,6 +8565,13 @@ window.DESYNCED_DATA = [
    "seconds": 40.0
   },
   "size": "Alien",
+  "slots": {
+   "anomaly": 1,
+   "storage": 4
+  },
+  "sockets": {
+   "Internal": 1
+  },
   "techs": [
    "t_alien_command2",
    "t_alien_faction_npc"
@@ -7295,6 +8603,13 @@ window.DESYNCED_DATA = [
    }
   },
   "size": "Unit",
+  "slots": {
+   "anomaly": 1,
+   "storage": 2
+  },
+  "sockets": {
+   "Internal": 1
+  },
   "techs": [
    "t_alien_energetics2",
    "t_alien_faction_npc"
@@ -7326,6 +8641,14 @@ window.DESYNCED_DATA = [
    }
   },
   "size": "Unit",
+  "slots": {
+   "anomaly": 1,
+   "storage": 2
+  },
+  "sockets": {
+   "Internal": 1,
+   "Medium": 1
+  },
   "techs": [
    "t_alien_energetics2",
    "t_alien_faction_npc"
@@ -7353,6 +8676,15 @@ window.DESYNCED_DATA = [
    "seconds": 100.0
   },
   "size": "Special",
+  "slots": {
+   "anomaly": 10,
+   "gas": 2,
+   "storage": 4,
+   "virus": 2
+  },
+  "sockets": {
+   "Internal": 2
+  },
   "techs": [
    "t_particle_forge"
   ]
@@ -7429,6 +8761,13 @@ window.DESYNCED_DATA = [
    "seconds": 30.0
   },
   "size": "Alien",
+  "slots": {
+   "anomaly": 2,
+   "storage": 4
+  },
+  "sockets": {
+   "Internal": 1
+  },
   "techs": [
    "t_alien_faction_npc",
    "t_alien_feeder"
@@ -7484,6 +8823,12 @@ window.DESYNCED_DATA = [
    "seconds": 24.0
   },
   "size": "Human",
+  "slots": {
+   "storage": 4
+  },
+  "sockets": {
+   "Internal": 1
+  },
   "techs": [
    "t_human_defense3",
    "t_human_faction_npc"
@@ -7538,6 +8883,13 @@ window.DESYNCED_DATA = [
    "seconds": 16.0
   },
   "size": "Alien",
+  "slots": {
+   "anomaly": 2,
+   "storage": 4
+  },
+  "sockets": {
+   "Internal": 1
+  },
   "techs": [
    "t_alien_faction_npc",
    "t_alien_feeder"
@@ -7570,6 +8922,12 @@ window.DESYNCED_DATA = [
    }
   },
   "size": "Virus",
+  "slots": {
+   "storage": 8
+  },
+  "sockets": {
+   "Internal": 2
+  },
   "techs": [
    "t_robots_virus_bug_attacks"
   ]
@@ -7598,6 +8956,12 @@ window.DESYNCED_DATA = [
    "seconds": 60.0
   },
   "size": "Special",
+  "slots": {
+   "storage": 4
+  },
+  "sockets": {
+   "Internal": 4
+  },
   "techs": [
    "t_research1"
   ]
@@ -7648,6 +9012,12 @@ window.DESYNCED_DATA = [
    "seconds": 20.0
   },
   "size": "Human",
+  "slots": {
+   "storage": 8
+  },
+  "sockets": {
+   "Internal": 2
+  },
   "techs": [
    "t_human_faction_npc",
    "t_human_industry1"
@@ -7678,6 +9048,14 @@ window.DESYNCED_DATA = [
    "seconds": 36.0
   },
   "size": "Alien",
+  "slots": {
+   "anomaly": 1,
+   "garage": 2,
+   "storage": 5
+  },
+  "sockets": {
+   "Internal": 1
+  },
   "techs": [
    "t_alien_faction_npc",
    "t_alien_production2"
@@ -7708,6 +9086,13 @@ window.DESYNCED_DATA = [
    }
   },
   "size": "Unit",
+  "slots": {
+   "storage": 8
+  },
+  "sockets": {
+   "Internal": 2,
+   "Large": 1
+  },
   "techs": [
    "t_research2"
   ]
@@ -7738,6 +9123,12 @@ window.DESYNCED_DATA = [
    }
   },
   "size": "Unit",
+  "slots": {
+   "storage": 5
+  },
+  "sockets": {
+   "Internal": 4
+  },
   "techs": [
    "t_human_defense2",
    "t_human_faction_npc",
@@ -7766,6 +9157,9 @@ window.DESYNCED_DATA = [
    }
   },
   "size": "Unit",
+  "slots": {
+   "storage": 1
+  },
   "techs": [
    "t_robot_tech_basic",
    "t_robots_ai"
@@ -7796,6 +9190,13 @@ window.DESYNCED_DATA = [
    }
   },
   "size": "Drone",
+  "slots": {
+   "storage": 5
+  },
+  "sockets": {
+   "Internal": 2,
+   "Small": 1
+  },
   "techs": [
    "t_satellites"
   ]
@@ -7824,7 +9225,13 @@ window.DESYNCED_DATA = [
     "c_virus_decomposer": 9.0
    }
   },
-  "size": "Virus"
+  "size": "Virus",
+  "slots": {
+   "storage": 1
+  },
+  "sockets": {
+   "Internal": 2
+  }
  },
  {
   "builtin": [
@@ -7849,6 +9256,12 @@ window.DESYNCED_DATA = [
    "seconds": 18.0
   },
   "size": "Human",
+  "slots": {
+   "storage": 8
+  },
+  "sockets": {
+   "Internal": 2
+  },
   "techs": [
    "t_human_comm1",
    "t_human_faction_npc",
@@ -7880,6 +9293,13 @@ window.DESYNCED_DATA = [
    }
   },
   "size": "Unit",
+  "slots": {
+   "storage": 4
+  },
+  "sockets": {
+   "Internal": 3,
+   "Small": 1
+  },
   "techs": [
    "t_robotics3"
   ]
@@ -7898,7 +9318,13 @@ window.DESYNCED_DATA = [
   "name": "Scyther",
   "race": "virus",
   "recipe": null,
-  "size": "Virus"
+  "size": "Virus",
+  "slots": {
+   "storage": 1
+  },
+  "sockets": {
+   "Internal": 2
+  }
  },
  {
   "builtin": [
@@ -7926,6 +9352,13 @@ window.DESYNCED_DATA = [
    "seconds": 12.0
   },
   "size": "Alien",
+  "slots": {
+   "anomaly": 1,
+   "storage": 1
+  },
+  "sockets": {
+   "Internal": 1
+  },
   "techs": [
    "t_alien_command2",
    "t_alien_faction_npc"
@@ -7960,6 +9393,13 @@ window.DESYNCED_DATA = [
    }
   },
   "size": "Unit",
+  "slots": {
+   "anomaly": 1,
+   "storage": 2
+  },
+  "sockets": {
+   "Internal": 1
+  },
   "techs": [
    "t_alien_energetics2",
    "t_alien_faction_npc"
@@ -7979,7 +9419,13 @@ window.DESYNCED_DATA = [
   "name": "Shield Worm",
   "race": "virus",
   "recipe": null,
-  "size": "Virus"
+  "size": "Virus",
+  "slots": {
+   "storage": 1
+  },
+  "sockets": {
+   "Internal": 2
+  }
  },
  {
   "category": "bot",
@@ -8003,6 +9449,12 @@ window.DESYNCED_DATA = [
    }
   },
   "size": "Unit",
+  "slots": {
+   "storage": 3
+  },
+  "sockets": {
+   "Internal": 1
+  },
   "techs": [
    "t_human_comm3",
    "t_human_faction_npc"
@@ -8034,6 +9486,12 @@ window.DESYNCED_DATA = [
    }
   },
   "size": "Unit",
+  "slots": {
+   "storage": 1
+  },
+  "sockets": {
+   "Internal": 1
+  },
   "techs": [
    "t_shuttles"
   ]
@@ -8064,6 +9522,14 @@ window.DESYNCED_DATA = [
    }
   },
   "size": "Unit",
+  "slots": {
+   "anomaly": 1,
+   "storage": 2
+  },
+  "sockets": {
+   "Internal": 1,
+   "Small": 1
+  },
   "techs": [
    "t_exoskeletons"
   ]
@@ -8094,6 +9560,13 @@ window.DESYNCED_DATA = [
    }
   },
   "size": "Drone",
+  "slots": {
+   "storage": 3
+  },
+  "sockets": {
+   "Internal": 2,
+   "Small": 1
+  },
   "techs": [
    "t_human_comm3"
   ]
@@ -8122,6 +9595,13 @@ window.DESYNCED_DATA = [
    "seconds": 40.0
   },
   "size": "Alien",
+  "slots": {
+   "anomaly": 4,
+   "storage": 6
+  },
+  "sockets": {
+   "Internal": 1
+  },
   "techs": [
    "t_alien_faction_npc",
    "t_alien_producer"
@@ -8153,6 +9633,12 @@ window.DESYNCED_DATA = [
    "seconds": 40.0
   },
   "size": "Human",
+  "slots": {
+   "storage": 16
+  },
+  "sockets": {
+   "Internal": 2
+  },
   "techs": [
    "t_human_comm3",
    "t_human_faction_npc"
@@ -8177,6 +9663,12 @@ window.DESYNCED_DATA = [
    "seconds": 15.0
   },
   "size": "Small",
+  "slots": {
+   "storage": 16
+  },
+  "sockets": {
+   "Internal": 2
+  },
   "techs": [
    "t_storage4"
   ]
@@ -8200,6 +9692,12 @@ window.DESYNCED_DATA = [
    "seconds": 16.0
   },
   "size": "Small",
+  "slots": {
+   "storage": 24
+  },
+  "sockets": {
+   "Internal": 2
+  },
   "techs": [
    "t_storage2"
   ]
@@ -8223,6 +9721,12 @@ window.DESYNCED_DATA = [
    "seconds": 11.0
   },
   "size": "Small",
+  "slots": {
+   "storage": 8
+  },
+  "sockets": {
+   "Internal": 2
+  },
   "techs": [
    "t_robot_tech_basic",
    "t_robots_ai"
@@ -8252,6 +9756,13 @@ window.DESYNCED_DATA = [
    "seconds": 40.0
   },
   "size": "Alien",
+  "slots": {
+   "anomaly": 4,
+   "storage": 14
+  },
+  "sockets": {
+   "Internal": 1
+  },
   "techs": [
    "t_alien_faction_npc",
    "t_alien_production2"
@@ -8281,6 +9792,16 @@ window.DESYNCED_DATA = [
    "seconds": 40.0
   },
   "size": "Alien",
+  "slots": {
+   "anomaly": 1,
+   "gas": 1,
+   "storage": 5,
+   "virus": 1
+  },
+  "sockets": {
+   "Internal": 4,
+   "Large": 1
+  },
   "techs": [
    "t_alien_command2",
    "t_alien_faction_npc"
@@ -8311,6 +9832,13 @@ window.DESYNCED_DATA = [
    }
   },
   "size": "Unit",
+  "slots": {
+   "storage": 2
+  },
+  "sockets": {
+   "Internal": 1,
+   "Medium": 1
+  },
   "techs": [
    "t_human_defense2",
    "t_human_faction_npc"
@@ -8341,6 +9869,13 @@ window.DESYNCED_DATA = [
    "seconds": 60.0
   },
   "size": "Alien",
+  "slots": {
+   "anomaly": 1,
+   "storage": 6
+  },
+  "sockets": {
+   "Internal": 1
+  },
   "techs": [
    "t_alien_faction_npc",
    "t_alien_production3"
@@ -8371,6 +9906,12 @@ window.DESYNCED_DATA = [
    }
   },
   "size": "Drone",
+  "slots": {
+   "storage": 1
+  },
+  "sockets": {
+   "Internal": 2
+  },
   "techs": [
    "t_adv_drones"
   ]
@@ -8400,6 +9941,12 @@ window.DESYNCED_DATA = [
    }
   },
   "size": "Unit",
+  "slots": {
+   "storage": 12
+  },
+  "sockets": {
+   "Internal": 3
+  },
   "techs": [
    "t_robotics2"
   ]
@@ -8429,7 +9976,13 @@ window.DESYNCED_DATA = [
     "c_virus_decomposer": 9.0
    }
   },
-  "size": "Virus"
+  "size": "Virus",
+  "slots": {
+   "storage": 1
+  },
+  "sockets": {
+   "Internal": 2
+  }
  },
  {
   "builtin": [
@@ -8446,7 +9999,13 @@ window.DESYNCED_DATA = [
   "name": "Trilopew",
   "race": "virus",
   "recipe": null,
-  "size": "Virus"
+  "size": "Virus",
+  "slots": {
+   "storage": 1
+  },
+  "sockets": {
+   "Internal": 2
+  }
  },
  {
   "builtin": [
@@ -8473,6 +10032,13 @@ window.DESYNCED_DATA = [
    }
   },
   "size": "Unit",
+  "slots": {
+   "storage": 4
+  },
+  "sockets": {
+   "Internal": 2,
+   "Small": 2
+  },
   "techs": [
    "t_robotics0"
   ]
@@ -8501,6 +10067,12 @@ window.DESYNCED_DATA = [
    "seconds": 36.0
   },
   "size": "Human",
+  "slots": {
+   "storage": 8
+  },
+  "sockets": {
+   "Internal": 2
+  },
   "techs": [
    "t_human_defense2",
    "t_human_faction_npc"
@@ -8576,6 +10148,12 @@ window.DESYNCED_DATA = [
    "seconds": 30.0
   },
   "size": "Human",
+  "slots": {
+   "storage": 64
+  },
+  "sockets": {
+   "Internal": 1
+  },
   "techs": [
    "t_human_faction_npc",
    "t_human_industry1"
@@ -8605,7 +10183,13 @@ window.DESYNCED_DATA = [
     "c_virus_decomposer": 9.0
    }
   },
-  "size": "Virus"
+  "size": "Virus",
+  "slots": {
+   "storage": 1
+  },
+  "sockets": {
+   "Internal": 2
+  }
  },
  {
   "category": "other",
@@ -8656,6 +10240,13 @@ window.DESYNCED_DATA = [
    }
   },
   "size": "Unit",
+  "slots": {
+   "storage": 1
+  },
+  "sockets": {
+   "Internal": 2,
+   "Small": 1
+  },
   "techs": [
    "t_robot_tech_basic",
    "t_robots_ai"

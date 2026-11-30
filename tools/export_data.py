@@ -115,6 +115,18 @@ def main():
             builtin = {str(c[1]) for _, c in (tbl(obj["components"]) or {}).items() if tbl(c) and c[1]}
             if builtin:
                 e["builtin"] = sorted(builtin)
+            # component sockets come from the frame's visual: {name, size} with size Small/Medium/Large/Internal
+            visual = data["visuals"][obj["visual"]] if obj["visual"] else None
+            sockets = {}
+            for _, s in ((tbl(visual["sockets"]) if visual else None) or {}).items():
+                if tbl(s) and s[2]:
+                    sockets[str(s[2])] = sockets.get(str(s[2]), 0) + 1
+            if sockets:
+                e["sockets"] = sockets
+            # inventory slots: storage, plus special ones (anomaly, gas, virus, garage, bughole)
+            slots = {str(k): int(v) for k, v in (tbl(obj["slots"]) or {}).items() if v}
+            if slots:
+                e["slots"] = slots
         entries[obj_id] = e
 
     for item_id, item in data["items"].items():
@@ -161,13 +173,16 @@ def main():
                  | {c["item"] for c in resim_charges}
                  | {x["requires"] for x in resim_upgrades + resim_charges if x["requires"]})
 
+    # built-in components of frames (e.g. Integrated Capacitor) need a name + icon too
+    builtin_ids = {c for e in entries.values() for c in e.get("builtin", [])}
+
     # Make sure producers/inputs that aren't in the list still resolve to a name+icon
     for src in ("components", "frames", "items"):
         for obj_id, obj in data[src].items():
             obj_id = str(obj_id)
             if obj_id in entries:
                 continue
-            referenced = obj_id in resim_ids or any(
+            referenced = obj_id in resim_ids or obj_id in builtin_ids or any(
                 e["recipe"] and (obj_id in e["recipe"]["inputs"] or obj_id in e["recipe"].get("producers", {}))
                 for e in entries.values()
             ) or any(obj_id in e.get("mining", {}) for e in entries.values())
