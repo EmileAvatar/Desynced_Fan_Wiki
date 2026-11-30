@@ -60,6 +60,24 @@ window.DESYNCED_DATA = [
   },
   "size": "Medium",
   "stack": 1,
+  "stats": [
+   [
+    "Range",
+    "5"
+   ],
+   [
+    "Repair/sec",
+    "3"
+   ],
+   [
+    "Charge Time",
+    "1s"
+   ],
+   [
+    "Power Usage",
+    "75"
+   ]
+  ],
   "techs": [
    "t_defense2"
   ]
@@ -99,6 +117,12 @@ window.DESYNCED_DATA = [
   },
   "size": "Large",
   "stack": 1,
+  "stats": [
+   [
+    "Power Usage",
+    "2000"
+   ]
+  ],
   "techs": [
    "t_energy_manipulation"
   ]
@@ -127,6 +151,12 @@ window.DESYNCED_DATA = [
   },
   "size": "Large",
   "stack": 1,
+  "stats": [
+   [
+    "Power Usage",
+    "1750"
+   ]
+  ],
   "techs": [
    "t_structures4"
   ]
@@ -155,6 +185,12 @@ window.DESYNCED_DATA = [
   },
   "size": "Medium",
   "stack": 1,
+  "stats": [
+   [
+    "Power Usage",
+    "2000"
+   ]
+  ],
   "techs": [
    "t_structures5"
   ]
@@ -222,6 +258,12 @@ window.DESYNCED_DATA = [
   },
   "size": "Large",
   "stack": 1,
+  "stats": [
+   [
+    "Power Usage",
+    "2500"
+   ]
+  ],
   "techs": [
    "t_energy_form"
   ]
@@ -236,7 +278,13 @@ window.DESYNCED_DATA = [
   "race": "alien",
   "recipe": null,
   "size": "Hidden",
-  "stack": 1
+  "stack": 1,
+  "stats": [
+   [
+    "Range",
+    "20"
+   ]
+  ]
  },
  {
   "category": "Internal",
@@ -260,7 +308,29 @@ window.DESYNCED_DATA = [
   "race": "alien",
   "recipe": null,
   "size": "Hidden",
-  "stack": 1
+  "stack": 1,
+  "stats": [
+   [
+    "Range",
+    "12"
+   ],
+   [
+    "Charge Time",
+    "4s"
+   ],
+   [
+    "Power Storage",
+    "100000"
+   ],
+   [
+    "Drain Rate",
+    "2500"
+   ],
+   [
+    "Consumed",
+    "Plasma Crystal"
+   ]
+  ]
  },
  {
   "category": "Internal",
@@ -284,6 +354,12 @@ window.DESYNCED_DATA = [
   },
   "size": "Internal",
   "stack": 1,
+  "stats": [
+   [
+    "Power Usage",
+    "500"
+   ]
+  ],
   "techs": [
    "t_anomaly_technology"
   ]
@@ -310,6 +386,16 @@ window.DESYNCED_DATA = [
   },
   "size": "Internal",
   "stack": 1,
+  "stats": [
+   [
+    "Charge Time",
+    "6s"
+   ],
+   [
+    "Power Usage",
+    "250"
+   ]
+  ],
   "techs": [
    "t_energy_form"
   ]
@@ -365,6 +451,12 @@ window.DESYNCED_DATA = [
   },
   "size": "Medium",
   "stack": 1,
+  "stats": [
+   [
+    "Power Usage",
+    "50"
+   ]
+  ],
   "techs": [
    "t_robot_tech_basic",
    "t_robots_ai"
@@ -381,7 +473,25 @@ window.DESYNCED_DATA = [
   "race": "alien",
   "recipe": null,
   "size": "Hidden",
-  "stack": 1
+  "stack": 1,
+  "stats": [
+   [
+    "Range",
+    "3"
+   ],
+   [
+    "Repair/sec",
+    "8"
+   ],
+   [
+    "Charge Time",
+    "1s"
+   ],
+   [
+    "Power Usage",
+    "25"
+   ]
+  ]
  },
  {
   "category": "hidden",
@@ -394,7 +504,25 @@ window.DESYNCED_DATA = [
   "race": "human",
   "recipe": null,
   "size": "Hidden",
-  "stack": 1
+  "stack": 1,
+  "stats": [
+   [
+    "Range",
+    "1"
+   ],
+   [
+    "Repair/sec",
+    "2"
+   ],
+   [
+    "Charge Time",
+    "1s"
+   ],
+   [
+    "Power Usage",
+    "25"
+   ]
+  ]
  },
  {
   "category": "hidden",
@@ -407,7 +535,41 @@ window.DESYNCED_DATA = [
   "race": "human",
   "recipe": null,
   "size": "Hidden",
-  "stack": 1
+  "stack": 1,
+  "stats": [
+   [
+    "Range",
+    "6"
+   ],
+   [
+    "DPS",
+    "60"
+   ],
+   [
+    "Damage Type",
+    "Physical"
+   ],
+   [
+    "Charge Time",
+    "0.2s"
+   ],
+   [
+    "Damage",
+    "12"
+   ],
+   [
+    "Attack Pattern",
+    "Single Target"
+   ],
+   [
+    "Move and Fire",
+    "Yes"
+   ],
+   [
+    "Power Usage",
+    "100"
+   ]
+  ]
  },
  {
   "category": "Internal",
@@ -456,7 +618,37 @@ window.DESYNCED_DATA = [
   "race": "virus",
   "recipe": null,
   "size": "Hidden",
-  "stack": 1
+  "stack": 1,
+  "stats": [
+   [
+    "Range",
+    "1"
+   ],
+   [
+    "DPS",
+    "35"
+   ],
+   [
+    "Damage Type",
+    "Physical"
+   ],
+   [
+    "Charge Time",
+    "1.4s"
+   ],
+   [
+    "Damage",
+    "49"
+   ],
+   [
+    "Attack Pattern",
+    "Single Target"
+   ],
+   [
+    "Move and Fire",
+    "Yes"
+   ]
+  ]
  },
  {
   "category": "Internal",
@@ -569,6 +761,24 @@ window.DESYNCED_DATA = [
   },
   "size": "Medium",
   "stack": 1,
+  "stats": [
+   [
+    "Charge Time",
+    "4s"
+   ],
+   [
+    "Power Storage",
+    "20000"
+   ],
+   [
+    "Drain Rate",
+    "500"
+   ],
+   [
+    "Consumed",
+    "Blight Crystal Chunk"
+   ]
+  ],
   "techs": [
    "t_blight_power"
   ]
@@ -596,6 +806,12 @@ window.DESYNCED_DATA = [
   },
   "size": "Small",
   "stack": 1,
+  "stats": [
+   [
+    "Power Usage",
+    "50"
+   ]
+  ],
   "techs": [
    "t_robots_blight_discovery"
   ]
@@ -623,6 +839,16 @@ window.DESYNCED_DATA = [
   },
   "size": "Medium",
   "stack": 1,
+  "stats": [
+   [
+    "Range",
+    "2"
+   ],
+   [
+    "Power Usage",
+    "500"
+   ]
+  ],
   "techs": [
    "t_blight_conversion"
   ]
@@ -675,6 +901,28 @@ window.DESYNCED_DATA = [
   },
   "size": "Large",
   "stack": 1,
+  "stats": [
+   [
+    "Range",
+    "6"
+   ],
+   [
+    "Charge Time",
+    "4s"
+   ],
+   [
+    "Power Storage",
+    "50000"
+   ],
+   [
+    "Drain Rate",
+    "1250"
+   ],
+   [
+    "Consumed",
+    "Blight Plasma"
+   ]
+  ],
   "techs": [
    "t_energy_manipulation"
   ]
@@ -705,6 +953,12 @@ window.DESYNCED_DATA = [
   },
   "size": "Internal",
   "stack": 1,
+  "stats": [
+   [
+    "Power Usage",
+    "500"
+   ]
+  ],
   "techs": [
    "t_blight_conversion"
   ]
@@ -731,6 +985,52 @@ window.DESYNCED_DATA = [
   },
   "size": "Small",
   "stack": 1,
+  "stats": [
+   [
+    "Range",
+    "7"
+   ],
+   [
+    "DPS",
+    "35"
+   ],
+   [
+    "Damage Type",
+    "Plasma"
+   ],
+   [
+    "Charge Time",
+    "1.2s"
+   ],
+   [
+    "Damage",
+    "42"
+   ],
+   [
+    "Attack Pattern",
+    "Single Target"
+   ],
+   [
+    "Effect",
+    "Damage over Time"
+   ],
+   [
+    "Move and Fire",
+    "Yes"
+   ],
+   [
+    "Power Usage",
+    "50"
+   ],
+   [
+    "DoT Damage",
+    "20"
+   ],
+   [
+    "DoT Duration",
+    "3s"
+   ]
+  ],
   "techs": [
    "t_blight_plasma"
   ]
@@ -792,6 +1092,20 @@ window.DESYNCED_DATA = [
   },
   "size": "Internal",
   "stack": 1,
+  "stats": [
+   [
+    "Power Storage",
+    "4000"
+   ],
+   [
+    "Drain Rate",
+    "100"
+   ],
+   [
+    "Charge Rate",
+    "800"
+   ]
+  ],
   "techs": [
    "t_power10"
   ]
@@ -879,6 +1193,52 @@ window.DESYNCED_DATA = [
   },
   "size": "Medium",
   "stack": 1,
+  "stats": [
+   [
+    "Range",
+    "5"
+   ],
+   [
+    "DPS",
+    "0"
+   ],
+   [
+    "Damage Type",
+    "Energy"
+   ],
+   [
+    "Blast Radius",
+    "2"
+   ],
+   [
+    "Charge Time",
+    "5s"
+   ],
+   [
+    "Damage",
+    "2"
+   ],
+   [
+    "Attack Pattern",
+    "Blast"
+   ],
+   [
+    "Effect",
+    "BitLock"
+   ],
+   [
+    "Move and Fire",
+    "Yes"
+   ],
+   [
+    "Power Usage",
+    "25"
+   ],
+   [
+    "BitLock Duration",
+    "5s"
+   ]
+  ],
   "techs": [
    "t_robots_virus_cryto"
   ]
@@ -904,6 +1264,24 @@ window.DESYNCED_DATA = [
   },
   "size": "Small",
   "stack": 1,
+  "stats": [
+   [
+    "Charge Time",
+    "4s"
+   ],
+   [
+    "Power Storage",
+    "6000"
+   ],
+   [
+    "Drain Rate",
+    "150"
+   ],
+   [
+    "Consumed",
+    "Crystal Chunk"
+   ]
+  ],
   "techs": [
    "t_power0"
   ]
@@ -968,6 +1346,12 @@ window.DESYNCED_DATA = [
   },
   "size": "Large",
   "stack": 1,
+  "stats": [
+   [
+    "Power Usage",
+    "1000"
+   ]
+  ],
   "techs": [
    "t_research2"
   ]
@@ -1018,6 +1402,20 @@ window.DESYNCED_DATA = [
   },
   "size": "Small",
   "stack": 1,
+  "stats": [
+   [
+    "Range",
+    "5"
+   ],
+   [
+    "Charge Time",
+    "2s"
+   ],
+   [
+    "Power Usage",
+    "500"
+   ]
+  ],
   "techs": [
    "t_robot_tech_basic",
    "t_robots_ai"
@@ -1034,7 +1432,41 @@ window.DESYNCED_DATA = [
   "race": "human",
   "recipe": null,
   "size": "Hidden",
-  "stack": 1
+  "stack": 1,
+  "stats": [
+   [
+    "Range",
+    "7"
+   ],
+   [
+    "DPS",
+    "60"
+   ],
+   [
+    "Damage Type",
+    "Energy"
+   ],
+   [
+    "Charge Time",
+    "1.2s"
+   ],
+   [
+    "Damage",
+    "72"
+   ],
+   [
+    "Attack Pattern",
+    "Single Target"
+   ],
+   [
+    "Move and Fire",
+    "Yes"
+   ],
+   [
+    "Power Usage",
+    "50"
+   ]
+  ]
  },
  {
   "category": "Internal",
@@ -1084,7 +1516,21 @@ window.DESYNCED_DATA = [
   "race": "alien",
   "recipe": null,
   "size": "Hidden",
-  "stack": 1
+  "stack": 1,
+  "stats": [
+   [
+    "Range",
+    "5"
+   ],
+   [
+    "Charge Time",
+    "4s"
+   ],
+   [
+    "Power Usage",
+    "25"
+   ]
+  ]
  },
  {
   "category": "Small",
@@ -1109,6 +1555,44 @@ window.DESYNCED_DATA = [
   },
   "size": "Small",
   "stack": 1,
+  "stats": [
+   [
+    "Range",
+    "8"
+   ],
+   [
+    "DPS",
+    "30"
+   ],
+   [
+    "Damage Type",
+    "Energy"
+   ],
+   [
+    "Charge Time",
+    "1s"
+   ],
+   [
+    "Damage",
+    "30"
+   ],
+   [
+    "Attack Pattern",
+    "Single Target"
+   ],
+   [
+    "Effect",
+    "Power Drain"
+   ],
+   [
+    "Move and Fire",
+    "Yes"
+   ],
+   [
+    "Power Usage",
+    "25"
+   ]
+  ],
   "techs": [
    "t_obsidian_maniputalion"
   ]
@@ -1150,6 +1634,12 @@ window.DESYNCED_DATA = [
   },
   "size": "Medium",
   "stack": 1,
+  "stats": [
+   [
+    "Power Usage",
+    "25"
+   ]
+  ],
   "techs": [
    "t_adv_drones"
   ]
@@ -1176,6 +1666,12 @@ window.DESYNCED_DATA = [
   },
   "size": "Small",
   "stack": 1,
+  "stats": [
+   [
+    "Power Usage",
+    "25"
+   ]
+  ],
   "techs": [
    "t_storage4"
   ]
@@ -1203,7 +1699,13 @@ window.DESYNCED_DATA = [
   "race": "human",
   "recipe": null,
   "size": "Hidden",
-  "stack": 1
+  "stack": 1,
+  "stats": [
+   [
+    "Power Usage",
+    "50"
+   ]
+  ]
  },
  {
   "category": "hidden",
@@ -1240,6 +1742,12 @@ window.DESYNCED_DATA = [
   },
   "size": "Small",
   "stack": 1,
+  "stats": [
+   [
+    "Power Usage",
+    "25"
+   ]
+  ],
   "techs": [
    "t_robot_tech_basic",
    "t_robots_ai"
@@ -1268,6 +1776,12 @@ window.DESYNCED_DATA = [
   },
   "size": "Large",
   "stack": 1,
+  "stats": [
+   [
+    "Power Usage",
+    "25"
+   ]
+  ],
   "techs": [
    "t_resim_tech"
   ]
@@ -1283,7 +1797,53 @@ window.DESYNCED_DATA = [
   "race": "alien",
   "recipe": null,
   "size": "Hidden",
-  "stack": 1
+  "stack": 1,
+  "stats": [
+   [
+    "Range",
+    "8"
+   ],
+   [
+    "DPS",
+    "120"
+   ],
+   [
+    "Damage Type",
+    "Plasma"
+   ],
+   [
+    "Charge Time",
+    "1.2s"
+   ],
+   [
+    "Damage",
+    "144"
+   ],
+   [
+    "Attack Pattern",
+    "Single Target"
+   ],
+   [
+    "Effect",
+    "Damage over Time"
+   ],
+   [
+    "Move and Fire",
+    "Yes"
+   ],
+   [
+    "Power Usage",
+    "325"
+   ],
+   [
+    "DoT Damage",
+    "10"
+   ],
+   [
+    "DoT Duration",
+    "3s"
+   ]
+  ]
  },
  {
   "category": "hidden",
@@ -1296,7 +1856,33 @@ window.DESYNCED_DATA = [
   "race": "robot",
   "recipe": null,
   "size": "Hidden",
-  "stack": 1
+  "stack": 1,
+  "stats": [
+   [
+    "Range",
+    "25"
+   ],
+   [
+    "Charge Time",
+    "4s"
+   ],
+   [
+    "Power Production",
+    "50000"
+   ],
+   [
+    "Power Storage",
+    "1000000"
+   ],
+   [
+    "Drain Rate",
+    "500000"
+   ],
+   [
+    "Consumed",
+    "Anomaly Particle"
+   ]
+  ]
  },
  {
   "category": "hidden",
@@ -1309,7 +1895,33 @@ window.DESYNCED_DATA = [
   "race": "human",
   "recipe": null,
   "size": "Hidden",
-  "stack": 1
+  "stack": 1,
+  "stats": [
+   [
+    "Range",
+    "20"
+   ],
+   [
+    "Charge Time",
+    "4s"
+   ],
+   [
+    "Power Production",
+    "50"
+   ],
+   [
+    "Power Storage",
+    "600000"
+   ],
+   [
+    "Drain Rate",
+    "50000"
+   ],
+   [
+    "Consumed",
+    "Enriched Reactor Fuel Rods"
+   ]
+  ]
  },
  {
   "category": "Internal",
@@ -1345,7 +1957,45 @@ window.DESYNCED_DATA = [
   "race": "virus",
   "recipe": null,
   "size": "Hidden",
-  "stack": 1
+  "stack": 1,
+  "stats": [
+   [
+    "Range",
+    "1"
+   ],
+   [
+    "DPS",
+    "12"
+   ],
+   [
+    "Damage Type",
+    "Energy"
+   ],
+   [
+    "Charge Time",
+    "0.6s"
+   ],
+   [
+    "Damage",
+    "7"
+   ],
+   [
+    "Attack Pattern",
+    "Single Target"
+   ],
+   [
+    "Effect",
+    "BitLock"
+   ],
+   [
+    "Move and Fire",
+    "No"
+   ],
+   [
+    "BitLock Duration",
+    "5s"
+   ]
+  ]
  },
  {
   "category": "hidden",
@@ -1383,6 +2033,20 @@ window.DESYNCED_DATA = [
   },
   "size": "Small",
   "stack": 1,
+  "stats": [
+   [
+    "Range",
+    "2"
+   ],
+   [
+    "Charge Time",
+    "30s"
+   ],
+   [
+    "Power Usage",
+    "5"
+   ]
+  ],
   "techs": [
    "t_hacking_tool"
   ]
@@ -1409,6 +2073,48 @@ window.DESYNCED_DATA = [
   },
   "size": "Large",
   "stack": 1,
+  "stats": [
+   [
+    "Range",
+    "20"
+   ],
+   [
+    "Min. Range",
+    "4"
+   ],
+   [
+    "DPS",
+    "45"
+   ],
+   [
+    "Damage Type",
+    "Physical"
+   ],
+   [
+    "Blast Radius",
+    "2"
+   ],
+   [
+    "Charge Time",
+    "3.6s"
+   ],
+   [
+    "Damage",
+    "162"
+   ],
+   [
+    "Attack Pattern",
+    "Blast"
+   ],
+   [
+    "Move and Fire",
+    "No"
+   ],
+   [
+    "Power Usage",
+    "250"
+   ]
+  ],
   "techs": [
    "t_human_defense3",
    "t_human_faction_npc"
@@ -1424,7 +2130,21 @@ window.DESYNCED_DATA = [
   "race": "robot",
   "recipe": null,
   "size": "Hidden",
-  "stack": 1
+  "stack": 1,
+  "stats": [
+   [
+    "Power Storage",
+    "10000"
+   ],
+   [
+    "Drain Rate",
+    "250"
+   ],
+   [
+    "Charge Rate",
+    "2000"
+   ]
+  ]
  },
  {
   "category": "hidden",
@@ -1437,7 +2157,13 @@ window.DESYNCED_DATA = [
   "race": "virus",
   "recipe": null,
   "size": "Hidden",
-  "stack": 1
+  "stack": 1,
+  "stats": [
+   [
+    "Power Usage",
+    "750"
+   ]
+  ]
  },
  {
   "category": "Internal",
@@ -1475,6 +2201,12 @@ window.DESYNCED_DATA = [
   },
   "size": "Large",
   "stack": 1,
+  "stats": [
+   [
+    "Power Usage",
+    "2000"
+   ]
+  ],
   "techs": [
    "t_power_cores"
   ]
@@ -1529,6 +2261,52 @@ window.DESYNCED_DATA = [
   },
   "size": "Medium",
   "stack": 1,
+  "stats": [
+   [
+    "Range",
+    "15"
+   ],
+   [
+    "DPS",
+    "100"
+   ],
+   [
+    "Damage Type",
+    "Plasma"
+   ],
+   [
+    "Charge Time",
+    "3s"
+   ],
+   [
+    "Damage",
+    "300"
+   ],
+   [
+    "Attack Pattern",
+    "Beam"
+   ],
+   [
+    "Effect",
+    "Damage over Time"
+   ],
+   [
+    "Move and Fire",
+    "No"
+   ],
+   [
+    "Power Usage",
+    "500"
+   ],
+   [
+    "DoT Damage",
+    "10"
+   ],
+   [
+    "DoT Duration",
+    "3s"
+   ]
+  ],
   "techs": [
    "t_energy_manipulation"
   ]
@@ -1557,6 +2335,12 @@ window.DESYNCED_DATA = [
   },
   "size": "Large",
   "stack": 1,
+  "stats": [
+   [
+    "Power Usage",
+    "1000"
+   ]
+  ],
   "techs": [
    "t_humanproduction"
   ]
@@ -1598,7 +2382,21 @@ window.DESYNCED_DATA = [
   "race": "robot",
   "recipe": null,
   "size": "Hidden",
-  "stack": 1
+  "stack": 1,
+  "stats": [
+   [
+    "Power Storage",
+    "4000"
+   ],
+   [
+    "Drain Rate",
+    "100"
+   ],
+   [
+    "Charge Rate",
+    "800"
+   ]
+  ]
  },
  {
   "category": "hidden",
@@ -1611,7 +2409,17 @@ window.DESYNCED_DATA = [
   "race": "robot",
   "recipe": null,
   "size": "Hidden",
-  "stack": 1
+  "stack": 1,
+  "stats": [
+   [
+    "Range",
+    "8"
+   ],
+   [
+    "Power Production",
+    "200"
+   ]
+  ]
  },
  {
   "category": "hidden",
@@ -1623,7 +2431,25 @@ window.DESYNCED_DATA = [
   "race": "human",
   "recipe": null,
   "size": "Hidden",
-  "stack": 1
+  "stack": 1,
+  "stats": [
+   [
+    "Charge Time",
+    "4s"
+   ],
+   [
+    "Power Storage",
+    "150000"
+   ],
+   [
+    "Drain Rate",
+    "10000"
+   ],
+   [
+    "Consumed",
+    "Reactor Fuel Rods"
+   ]
+  ]
  },
  {
   "category": "hidden",
@@ -1636,7 +2462,17 @@ window.DESYNCED_DATA = [
   "race": "robot",
   "recipe": null,
   "size": "Hidden",
-  "stack": 1
+  "stack": 1,
+  "stats": [
+   [
+    "Range",
+    "12"
+   ],
+   [
+    "Power Production",
+    "1000"
+   ]
+  ]
  },
  {
   "category": "hidden",
@@ -1648,7 +2484,13 @@ window.DESYNCED_DATA = [
   "race": "human",
   "recipe": null,
   "size": "Hidden",
-  "stack": 1
+  "stack": 1,
+  "stats": [
+   [
+    "Range",
+    "6"
+   ]
+  ]
  },
  {
   "category": "hidden",
@@ -1661,7 +2503,53 @@ window.DESYNCED_DATA = [
   "race": "alien",
   "recipe": null,
   "size": "Hidden",
-  "stack": 1
+  "stack": 1,
+  "stats": [
+   [
+    "Range",
+    "7"
+   ],
+   [
+    "DPS",
+    "75"
+   ],
+   [
+    "Damage Type",
+    "Plasma"
+   ],
+   [
+    "Charge Time",
+    "0.4s"
+   ],
+   [
+    "Damage",
+    "30"
+   ],
+   [
+    "Attack Pattern",
+    "Single Target"
+   ],
+   [
+    "Effect",
+    "Damage over Time"
+   ],
+   [
+    "Move and Fire",
+    "Yes"
+   ],
+   [
+    "Power Usage",
+    "150"
+   ],
+   [
+    "DoT Damage",
+    "10"
+   ],
+   [
+    "DoT Duration",
+    "3s"
+   ]
+  ]
  },
  {
   "category": "hidden",
@@ -1674,7 +2562,17 @@ window.DESYNCED_DATA = [
   "race": "alien",
   "recipe": null,
   "size": "Hidden",
-  "stack": 1
+  "stack": 1,
+  "stats": [
+   [
+    "Range",
+    "10"
+   ],
+   [
+    "Power Usage",
+    "1000"
+   ]
+  ]
  },
  {
   "category": "Internal",
@@ -1699,7 +2597,17 @@ window.DESYNCED_DATA = [
   "race": "human",
   "recipe": null,
   "size": "Hidden",
-  "stack": 1
+  "stack": 1,
+  "stats": [
+   [
+    "Charge Time",
+    "6s"
+   ],
+   [
+    "Power Usage",
+    "50"
+   ]
+  ]
  },
  {
   "category": "Small",
@@ -1724,6 +2632,16 @@ window.DESYNCED_DATA = [
   },
   "size": "Small",
   "stack": 1,
+  "stats": [
+   [
+    "Charge Time",
+    "6s"
+   ],
+   [
+    "Power Usage",
+    "50"
+   ]
+  ],
   "techs": [
    "t_defense2"
   ]
@@ -1816,6 +2734,12 @@ window.DESYNCED_DATA = [
   },
   "size": "Internal",
   "stack": 1,
+  "stats": [
+   [
+    "Power Usage",
+    "25"
+   ]
+  ],
   "techs": [
    "t_storage2"
   ]
@@ -1994,6 +2918,52 @@ window.DESYNCED_DATA = [
   },
   "size": "Medium",
   "stack": 1,
+  "stats": [
+   [
+    "Range",
+    "12"
+   ],
+   [
+    "DPS",
+    "90"
+   ],
+   [
+    "Damage Type",
+    "Plasma"
+   ],
+   [
+    "Charge Time",
+    "0.8s"
+   ],
+   [
+    "Damage",
+    "72"
+   ],
+   [
+    "Attack Pattern",
+    "Beam"
+   ],
+   [
+    "Effect",
+    "Damage over Time"
+   ],
+   [
+    "Move and Fire",
+    "Yes"
+   ],
+   [
+    "Power Usage",
+    "350"
+   ],
+   [
+    "DoT Damage",
+    "10"
+   ],
+   [
+    "DoT Duration",
+    "3s"
+   ]
+  ],
   "techs": [
    "t_alien_energetics2",
    "t_alien_faction_npc"
@@ -2033,6 +3003,12 @@ window.DESYNCED_DATA = [
   },
   "size": "Medium",
   "stack": 1,
+  "stats": [
+   [
+    "Range",
+    "3"
+   ]
+  ],
   "techs": [
    "t_storage2"
   ]
@@ -2047,7 +3023,13 @@ window.DESYNCED_DATA = [
   "race": "robot",
   "recipe": null,
   "size": "Hidden",
-  "stack": 1
+  "stack": 1,
+  "stats": [
+   [
+    "Range",
+    "1"
+   ]
+  ]
  },
  {
   "category": "hidden",
@@ -2059,7 +3041,13 @@ window.DESYNCED_DATA = [
   "race": "robot",
   "recipe": null,
   "size": "Hidden",
-  "stack": 1
+  "stack": 1,
+  "stats": [
+   [
+    "Range",
+    "2"
+   ]
+  ]
  },
  {
   "category": "hidden",
@@ -2071,7 +3059,13 @@ window.DESYNCED_DATA = [
   "race": "human",
   "recipe": null,
   "size": "Hidden",
-  "stack": 1
+  "stack": 1,
+  "stats": [
+   [
+    "Range",
+    "3"
+   ]
+  ]
  },
  {
   "category": "hidden",
@@ -2084,7 +3078,13 @@ window.DESYNCED_DATA = [
   "race": "robot",
   "recipe": null,
   "size": "Hidden",
-  "stack": 1
+  "stack": 1,
+  "stats": [
+   [
+    "Power Usage",
+    "2000"
+   ]
+  ]
  },
  {
   "category": "Large",
@@ -2110,6 +3110,12 @@ window.DESYNCED_DATA = [
   },
   "size": "Large",
   "stack": 1,
+  "stats": [
+   [
+    "Power Usage",
+    "25"
+   ]
+  ],
   "techs": [
    "t_shuttles"
   ]
@@ -2137,6 +3143,20 @@ window.DESYNCED_DATA = [
   },
   "size": "Large",
   "stack": 1,
+  "stats": [
+   [
+    "Power Storage",
+    "1000000"
+   ],
+   [
+    "Drain Rate",
+    "5000"
+   ],
+   [
+    "Charge Rate",
+    "5000"
+   ]
+  ],
   "techs": [
    "t_power_units"
   ]
@@ -2188,6 +3208,12 @@ window.DESYNCED_DATA = [
   },
   "size": "Large",
   "stack": 1,
+  "stats": [
+   [
+    "Power Usage",
+    "10"
+   ]
+  ],
   "techs": [
    "t_research2"
   ]
@@ -2239,6 +3265,12 @@ window.DESYNCED_DATA = [
   },
   "size": "Large",
   "stack": 1,
+  "stats": [
+   [
+    "Range",
+    "20"
+   ]
+  ],
   "techs": [
    "t_power_units"
   ]
@@ -2265,6 +3297,12 @@ window.DESYNCED_DATA = [
   },
   "size": "Large",
   "stack": 1,
+  "stats": [
+   [
+    "Bandwidth",
+    "500"
+   ]
+  ],
   "techs": [
    "t_storage3"
   ]
@@ -2371,6 +3409,12 @@ window.DESYNCED_DATA = [
   },
   "size": "Medium",
   "stack": 1,
+  "stats": [
+   [
+    "Power Usage",
+    "100"
+   ]
+  ],
   "techs": [
    "t_extractor"
   ]
@@ -2398,6 +3442,12 @@ window.DESYNCED_DATA = [
   },
   "size": "Small",
   "stack": 1,
+  "stats": [
+   [
+    "Power Usage",
+    "15"
+   ]
+  ],
   "techs": [
    "t_robotics4"
   ]
@@ -2426,6 +3476,40 @@ window.DESYNCED_DATA = [
   },
   "size": "Medium",
   "stack": 1,
+  "stats": [
+   [
+    "Range",
+    "7"
+   ],
+   [
+    "DPS",
+    "107"
+   ],
+   [
+    "Damage Type",
+    "Energy"
+   ],
+   [
+    "Charge Time",
+    "1.2s"
+   ],
+   [
+    "Damage",
+    "128"
+   ],
+   [
+    "Attack Pattern",
+    "Single Target"
+   ],
+   [
+    "Move and Fire",
+    "Yes"
+   ],
+   [
+    "Power Usage",
+    "100"
+   ]
+  ],
   "techs": [
    "t_robotics3"
   ]
@@ -2441,7 +3525,13 @@ window.DESYNCED_DATA = [
   "race": "robot",
   "recipe": null,
   "size": "Hidden",
-  "stack": 1
+  "stack": 1,
+  "stats": [
+   [
+    "Power Usage",
+    "100"
+   ]
+  ]
  },
  {
   "category": "hidden",
@@ -2454,7 +3544,13 @@ window.DESYNCED_DATA = [
   "race": "human",
   "recipe": null,
   "size": "Hidden",
-  "stack": 1
+  "stack": 1,
+  "stats": [
+   [
+    "Power Usage",
+    "100"
+   ]
+  ]
  },
  {
   "category": "Small",
@@ -2477,6 +3573,12 @@ window.DESYNCED_DATA = [
   },
   "size": "Small",
   "stack": 1,
+  "stats": [
+   [
+    "Range",
+    "5"
+   ]
+  ],
   "techs": [
    "t_power0"
   ]
@@ -2502,6 +3604,12 @@ window.DESYNCED_DATA = [
   },
   "size": "Small",
   "stack": 1,
+  "stats": [
+   [
+    "Range",
+    "5"
+   ]
+  ],
   "techs": [
    "t_power0"
   ]
@@ -2528,6 +3636,12 @@ window.DESYNCED_DATA = [
   },
   "size": "Large",
   "stack": 1,
+  "stats": [
+   [
+    "Range",
+    "5"
+   ]
+  ],
   "techs": [
    "t_power21"
   ]
@@ -2556,6 +3670,20 @@ window.DESYNCED_DATA = [
   },
   "size": "Medium",
   "stack": 1,
+  "stats": [
+   [
+    "Range",
+    "50"
+   ],
+   [
+    "Charge Time",
+    "2s"
+   ],
+   [
+    "Power Usage",
+    "5"
+   ]
+  ],
   "techs": [
    "t_ldframe"
   ]
@@ -2570,7 +3698,37 @@ window.DESYNCED_DATA = [
   "race": "virus",
   "recipe": null,
   "size": "Hidden",
-  "stack": 1
+  "stack": 1,
+  "stats": [
+   [
+    "Range",
+    "4"
+   ],
+   [
+    "DPS",
+    "25"
+   ],
+   [
+    "Damage Type",
+    "Physical"
+   ],
+   [
+    "Charge Time",
+    "1.4s"
+   ],
+   [
+    "Damage",
+    "35"
+   ],
+   [
+    "Attack Pattern",
+    "Single Target"
+   ],
+   [
+    "Move and Fire",
+    "No"
+   ]
+  ]
  },
  {
   "category": "hidden",
@@ -2607,6 +3765,20 @@ window.DESYNCED_DATA = [
   },
   "size": "Medium",
   "stack": 1,
+  "stats": [
+   [
+    "Power Storage",
+    "100000"
+   ],
+   [
+    "Drain Rate",
+    "500"
+   ],
+   [
+    "Charge Rate",
+    "500"
+   ]
+  ],
   "techs": [
    "t_power2"
   ]
@@ -2633,6 +3805,20 @@ window.DESYNCED_DATA = [
   },
   "size": "Medium",
   "stack": 1,
+  "stats": [
+   [
+    "Power Storage",
+    "50000"
+   ],
+   [
+    "Drain Rate",
+    "1250"
+   ],
+   [
+    "Charge Rate",
+    "10000"
+   ]
+  ],
   "techs": [
    "t_power1"
   ]
@@ -2684,6 +3870,12 @@ window.DESYNCED_DATA = [
   },
   "size": "Medium",
   "stack": 1,
+  "stats": [
+   [
+    "Power Usage",
+    "10"
+   ]
+  ],
   "techs": [
    "t_defense2"
   ]
@@ -2786,6 +3978,52 @@ window.DESYNCED_DATA = [
   },
   "size": "Small",
   "stack": 1,
+  "stats": [
+   [
+    "Range",
+    "1"
+   ],
+   [
+    "DPS",
+    "40"
+   ],
+   [
+    "Damage Type",
+    "Energy"
+   ],
+   [
+    "Targeting",
+    "Ground Only"
+   ],
+   [
+    "Charge Time",
+    "1.6s"
+   ],
+   [
+    "Damage",
+    "64"
+   ],
+   [
+    "Attack Pattern",
+    "Pulse"
+   ],
+   [
+    "Effect",
+    "Shield Recharge"
+   ],
+   [
+    "Move and Fire",
+    "Yes"
+   ],
+   [
+    "Power Usage",
+    "50"
+   ],
+   [
+    "Shield Recharge",
+    "20"
+   ]
+  ],
   "techs": [
    "t_power10"
   ]
@@ -2801,7 +4039,13 @@ window.DESYNCED_DATA = [
   "race": "alien",
   "recipe": null,
   "size": "Hidden",
-  "stack": 1
+  "stack": 1,
+  "stats": [
+   [
+    "Power Usage",
+    "25"
+   ]
+  ]
  },
  {
   "category": "hidden",
@@ -2814,7 +4058,13 @@ window.DESYNCED_DATA = [
   "race": "human",
   "recipe": null,
   "size": "Hidden",
-  "stack": 1
+  "stack": 1,
+  "stats": [
+   [
+    "Power Usage",
+    "100"
+   ]
+  ]
  },
  {
   "category": "Small",
@@ -2838,6 +4088,12 @@ window.DESYNCED_DATA = [
   },
   "size": "Small",
   "stack": 1,
+  "stats": [
+   [
+    "Power Usage",
+    "15"
+   ]
+  ],
   "techs": [
    "t_robot_tech_basic",
    "t_robots_ai"
@@ -2854,7 +4110,13 @@ window.DESYNCED_DATA = [
   "race": "human",
   "recipe": null,
   "size": "Hidden",
-  "stack": 1
+  "stack": 1,
+  "stats": [
+   [
+    "Power Production",
+    "100"
+   ]
+  ]
  },
  {
   "category": "Large",
@@ -2880,6 +4142,48 @@ window.DESYNCED_DATA = [
   },
   "size": "Large",
   "stack": 1,
+  "stats": [
+   [
+    "Range",
+    "16"
+   ],
+   [
+    "Min. Range",
+    "4"
+   ],
+   [
+    "DPS",
+    "100"
+   ],
+   [
+    "Damage Type",
+    "Physical"
+   ],
+   [
+    "Blast Radius",
+    "2"
+   ],
+   [
+    "Charge Time",
+    "6s"
+   ],
+   [
+    "Damage",
+    "600"
+   ],
+   [
+    "Attack Pattern",
+    "Blast"
+   ],
+   [
+    "Move and Fire",
+    "No"
+   ],
+   [
+    "Power Usage",
+    "250"
+   ]
+  ],
   "techs": [
    "t_power_units"
   ]
@@ -2895,7 +4199,53 @@ window.DESYNCED_DATA = [
   "race": "alien",
   "recipe": null,
   "size": "Hidden",
-  "stack": 1
+  "stack": 1,
+  "stats": [
+   [
+    "Range",
+    "20"
+   ],
+   [
+    "DPS",
+    "180"
+   ],
+   [
+    "Damage Type",
+    "Plasma"
+   ],
+   [
+    "Charge Time",
+    "1.4s"
+   ],
+   [
+    "Damage",
+    "252"
+   ],
+   [
+    "Attack Pattern",
+    "Beam"
+   ],
+   [
+    "Effect",
+    "Damage over Time"
+   ],
+   [
+    "Move and Fire",
+    "Yes"
+   ],
+   [
+    "Power Usage",
+    "750"
+   ],
+   [
+    "DoT Damage",
+    "10"
+   ],
+   [
+    "DoT Duration",
+    "3s"
+   ]
+  ]
  },
  {
   "category": "Large",
@@ -2920,6 +4270,52 @@ window.DESYNCED_DATA = [
   },
   "size": "Large",
   "stack": 1,
+  "stats": [
+   [
+    "Range",
+    "15"
+   ],
+   [
+    "DPS",
+    "121"
+   ],
+   [
+    "Damage Type",
+    "Plasma"
+   ],
+   [
+    "Charge Time",
+    "1.4s"
+   ],
+   [
+    "Damage",
+    "170"
+   ],
+   [
+    "Attack Pattern",
+    "Beam"
+   ],
+   [
+    "Effect",
+    "Damage over Time"
+   ],
+   [
+    "Move and Fire",
+    "Yes"
+   ],
+   [
+    "Power Usage",
+    "500"
+   ],
+   [
+    "DoT Damage",
+    "10"
+   ],
+   [
+    "DoT Duration",
+    "3s"
+   ]
+  ],
   "techs": [
    "t_power21"
   ]
@@ -2934,7 +4330,37 @@ window.DESYNCED_DATA = [
   "race": "virus",
   "recipe": null,
   "size": "Hidden",
-  "stack": 1
+  "stack": 1,
+  "stats": [
+   [
+    "Range",
+    "4"
+   ],
+   [
+    "DPS",
+    "25"
+   ],
+   [
+    "Damage Type",
+    "Physical"
+   ],
+   [
+    "Charge Time",
+    "1.4s"
+   ],
+   [
+    "Damage",
+    "35"
+   ],
+   [
+    "Attack Pattern",
+    "Single Target"
+   ],
+   [
+    "Move and Fire",
+    "No"
+   ]
+  ]
  },
  {
   "category": "Large",
@@ -2959,6 +4385,16 @@ window.DESYNCED_DATA = [
   },
   "size": "Large",
   "stack": 1,
+  "stats": [
+   [
+    "Power Usage",
+    "500"
+   ],
+   [
+    "Uplink Speed",
+    "333%"
+   ]
+  ],
   "techs": [
    "t_anomaly_technology"
   ]
@@ -2987,6 +4423,52 @@ window.DESYNCED_DATA = [
   },
   "size": "Small",
   "stack": 1,
+  "stats": [
+   [
+    "Range",
+    "7"
+   ],
+   [
+    "DPS",
+    "75"
+   ],
+   [
+    "Damage Type",
+    "Plasma"
+   ],
+   [
+    "Charge Time",
+    "0.4s"
+   ],
+   [
+    "Damage",
+    "30"
+   ],
+   [
+    "Attack Pattern",
+    "Single Target"
+   ],
+   [
+    "Effect",
+    "Damage over Time"
+   ],
+   [
+    "Move and Fire",
+    "Yes"
+   ],
+   [
+    "Power Usage",
+    "150"
+   ],
+   [
+    "DoT Damage",
+    "10"
+   ],
+   [
+    "DoT Duration",
+    "3s"
+   ]
+  ],
   "techs": [
    "t_exoskeletons"
   ]
@@ -3013,7 +4495,13 @@ window.DESYNCED_DATA = [
   "race": "alien",
   "recipe": null,
   "size": "Hidden",
-  "stack": 1
+  "stack": 1,
+  "stats": [
+   [
+    "Range",
+    "3"
+   ]
+  ]
  },
  {
   "category": "hidden",
@@ -3025,7 +4513,13 @@ window.DESYNCED_DATA = [
   "race": "alien",
   "recipe": null,
   "size": "Hidden",
-  "stack": 1
+  "stack": 1,
+  "stats": [
+   [
+    "Range",
+    "4"
+   ]
+  ]
  },
  {
   "category": "Medium",
@@ -3050,6 +4544,44 @@ window.DESYNCED_DATA = [
   },
   "size": "Medium",
   "stack": 1,
+  "stats": [
+   [
+    "Range",
+    "5"
+   ],
+   [
+    "DPS",
+    "15"
+   ],
+   [
+    "Damage Type",
+    "Plasma"
+   ],
+   [
+    "Charge Time",
+    "3.2s"
+   ],
+   [
+    "Damage",
+    "48"
+   ],
+   [
+    "Attack Pattern",
+    "Single Target"
+   ],
+   [
+    "Effect",
+    "Phase"
+   ],
+   [
+    "Move and Fire",
+    "Yes"
+   ],
+   [
+    "Power Usage",
+    "125"
+   ]
+  ],
   "techs": [
    "t_teleportation"
   ]
@@ -3091,6 +4623,40 @@ window.DESYNCED_DATA = [
   },
   "size": "Medium",
   "stack": 1,
+  "stats": [
+   [
+    "Range",
+    "8"
+   ],
+   [
+    "DPS",
+    "60"
+   ],
+   [
+    "Damage Type",
+    "Energy"
+   ],
+   [
+    "Charge Time",
+    "2s"
+   ],
+   [
+    "Damage",
+    "120"
+   ],
+   [
+    "Attack Pattern",
+    "Beam"
+   ],
+   [
+    "Move and Fire",
+    "No"
+   ],
+   [
+    "Power Usage",
+    "100"
+   ]
+  ],
   "techs": [
    "t_power2"
   ]
@@ -3119,6 +4685,48 @@ window.DESYNCED_DATA = [
   },
   "size": "Medium",
   "stack": 1,
+  "stats": [
+   [
+    "Range",
+    "10"
+   ],
+   [
+    "Min. Range",
+    "2"
+   ],
+   [
+    "DPS",
+    "45"
+   ],
+   [
+    "Damage Type",
+    "Energy"
+   ],
+   [
+    "Blast Radius",
+    "2"
+   ],
+   [
+    "Charge Time",
+    "4s"
+   ],
+   [
+    "Damage",
+    "180"
+   ],
+   [
+    "Attack Pattern",
+    "Blast"
+   ],
+   [
+    "Move and Fire",
+    "No"
+   ],
+   [
+    "Power Usage",
+    "125"
+   ]
+  ],
   "techs": [
    "t_power12"
   ]
@@ -3134,7 +4742,53 @@ window.DESYNCED_DATA = [
   "race": "alien",
   "recipe": null,
   "size": "Hidden",
-  "stack": 1
+  "stack": 1,
+  "stats": [
+   [
+    "Range",
+    "6"
+   ],
+   [
+    "DPS",
+    "60"
+   ],
+   [
+    "Damage Type",
+    "Plasma"
+   ],
+   [
+    "Blast Radius",
+    "1"
+   ],
+   [
+    "Charge Time",
+    "1.4s"
+   ],
+   [
+    "Damage",
+    "84"
+   ],
+   [
+    "Attack Pattern",
+    "Blast"
+   ],
+   [
+    "Move and Fire",
+    "Yes"
+   ],
+   [
+    "Power Usage",
+    "325"
+   ],
+   [
+    "DoT Damage",
+    "10"
+   ],
+   [
+    "DoT Duration",
+    "3s"
+   ]
+  ]
  },
  {
   "category": "hidden",
@@ -3171,6 +4825,12 @@ window.DESYNCED_DATA = [
   },
   "size": "Large",
   "stack": 1,
+  "stats": [
+   [
+    "Power Usage",
+    "150"
+   ]
+  ],
   "techs": [
    "t_energy_manipulation"
   ]
@@ -3199,6 +4859,60 @@ window.DESYNCED_DATA = [
   },
   "size": "Medium",
   "stack": 1,
+  "stats": [
+   [
+    "Range",
+    "15"
+   ],
+   [
+    "Min. Range",
+    "3"
+   ],
+   [
+    "DPS",
+    "50"
+   ],
+   [
+    "Damage Type",
+    "Plasma"
+   ],
+   [
+    "Blast Radius",
+    "2"
+   ],
+   [
+    "Charge Time",
+    "5s"
+   ],
+   [
+    "Damage",
+    "250"
+   ],
+   [
+    "Attack Pattern",
+    "Blast"
+   ],
+   [
+    "Effect",
+    "Damage over Time"
+   ],
+   [
+    "Move and Fire",
+    "No"
+   ],
+   [
+    "Power Usage",
+    "175"
+   ],
+   [
+    "DoT Damage",
+    "10"
+   ],
+   [
+    "DoT Duration",
+    "3s"
+   ]
+  ],
   "techs": [
    "t_particle_forge"
   ]
@@ -3214,7 +4928,53 @@ window.DESYNCED_DATA = [
   "race": "alien",
   "recipe": null,
   "size": "Hidden",
-  "stack": 1
+  "stack": 1,
+  "stats": [
+   [
+    "Range",
+    "7"
+   ],
+   [
+    "DPS",
+    "50"
+   ],
+   [
+    "Damage Type",
+    "Plasma"
+   ],
+   [
+    "Charge Time",
+    "1.4s"
+   ],
+   [
+    "Damage",
+    "70"
+   ],
+   [
+    "Attack Pattern",
+    "Single Target"
+   ],
+   [
+    "Effect",
+    "Damage over Time"
+   ],
+   [
+    "Move and Fire",
+    "Yes"
+   ],
+   [
+    "Power Usage",
+    "100"
+   ],
+   [
+    "DoT Damage",
+    "10"
+   ],
+   [
+    "DoT Duration",
+    "3s"
+   ]
+  ]
  },
  {
   "category": "Small",
@@ -3240,6 +5000,52 @@ window.DESYNCED_DATA = [
   },
   "size": "Small",
   "stack": 1,
+  "stats": [
+   [
+    "Range",
+    "6"
+   ],
+   [
+    "DPS",
+    "55"
+   ],
+   [
+    "Damage Type",
+    "Plasma"
+   ],
+   [
+    "Charge Time",
+    "0.6s"
+   ],
+   [
+    "Damage",
+    "33"
+   ],
+   [
+    "Attack Pattern",
+    "Single Target"
+   ],
+   [
+    "Effect",
+    "Damage over Time"
+   ],
+   [
+    "Move and Fire",
+    "Yes"
+   ],
+   [
+    "Power Usage",
+    "75"
+   ],
+   [
+    "DoT Damage",
+    "30"
+   ],
+   [
+    "DoT Duration",
+    "3s"
+   ]
+  ],
   "techs": [
    "t_blight_magnifier"
   ]
@@ -3265,6 +5071,24 @@ window.DESYNCED_DATA = [
   },
   "size": "Internal",
   "stack": 1,
+  "stats": [
+   [
+    "Charge Time",
+    "4s"
+   ],
+   [
+    "Power Storage",
+    "150000"
+   ],
+   [
+    "Drain Rate",
+    "10000"
+   ],
+   [
+    "Consumed",
+    "Reactor Fuel Rods"
+   ]
+  ],
   "techs": [
    "t_human_faction_npc",
    "t_human_industry2",
@@ -3292,6 +5116,12 @@ window.DESYNCED_DATA = [
   },
   "size": "Internal",
   "stack": 1,
+  "stats": [
+   [
+    "Range",
+    "3"
+   ]
+  ],
   "techs": [
    "t_power0"
   ]
@@ -3318,6 +5148,20 @@ window.DESYNCED_DATA = [
   },
   "size": "Internal",
   "stack": 1,
+  "stats": [
+   [
+    "Range",
+    "30"
+   ],
+   [
+    "Charge Time",
+    "0.4s"
+   ],
+   [
+    "Power Usage",
+    "5"
+   ]
+  ],
   "techs": [
    "t_signals1"
   ]
@@ -3369,6 +5213,12 @@ window.DESYNCED_DATA = [
   },
   "size": "Internal",
   "stack": 1,
+  "stats": [
+   [
+    "Range",
+    "1"
+   ]
+  ],
   "techs": [
    "t_signals3"
   ]
@@ -3397,6 +5247,16 @@ window.DESYNCED_DATA = [
   },
   "size": "Internal",
   "stack": 1,
+  "stats": [
+   [
+    "Range",
+    "10"
+   ],
+   [
+    "Power Production",
+    "500"
+   ]
+  ],
   "techs": [
    "t_storage3"
   ]
@@ -3424,6 +5284,16 @@ window.DESYNCED_DATA = [
   },
   "size": "Large",
   "stack": 1,
+  "stats": [
+   [
+    "Range",
+    "15"
+   ],
+   [
+    "Power Production",
+    "2000"
+   ]
+  ],
   "techs": [
    "t_power5"
   ]
@@ -3450,6 +5320,12 @@ window.DESYNCED_DATA = [
   },
   "size": "Medium",
   "stack": 1,
+  "stats": [
+   [
+    "Range",
+    "15"
+   ]
+  ],
   "techs": [
    "t_power1"
   ]
@@ -3464,7 +5340,13 @@ window.DESYNCED_DATA = [
   "race": "human",
   "recipe": null,
   "size": "Hidden",
-  "stack": 1
+  "stack": 1,
+  "stats": [
+   [
+    "Bandwidth",
+    "500"
+   ]
+  ]
  },
  {
   "category": "Medium",
@@ -3488,6 +5370,12 @@ window.DESYNCED_DATA = [
   },
   "size": "Medium",
   "stack": 1,
+  "stats": [
+   [
+    "Bandwidth",
+    "100"
+   ]
+  ],
   "techs": [
    "t_power11"
   ]
@@ -3516,6 +5404,16 @@ window.DESYNCED_DATA = [
   },
   "size": "Small",
   "stack": 1,
+  "stats": [
+   [
+    "Range",
+    "5"
+   ],
+   [
+    "Power Production",
+    "1000"
+   ]
+  ],
   "techs": [
    "t_power_units"
   ]
@@ -3543,7 +5441,13 @@ window.DESYNCED_DATA = [
   "race": "alien",
   "recipe": null,
   "size": "Hidden",
-  "stack": 1
+  "stack": 1,
+  "stats": [
+   [
+    "Power Usage",
+    "25"
+   ]
+  ]
  },
  {
   "category": "hidden",
@@ -3556,7 +5460,13 @@ window.DESYNCED_DATA = [
   "race": "alien",
   "recipe": null,
   "size": "Hidden",
-  "stack": 1
+  "stack": 1,
+  "stats": [
+   [
+    "Power Usage",
+    "25"
+   ]
+  ]
  },
  {
   "category": "hidden",
@@ -3569,7 +5479,13 @@ window.DESYNCED_DATA = [
   "race": "alien",
   "recipe": null,
   "size": "Hidden",
-  "stack": 1
+  "stack": 1,
+  "stats": [
+   [
+    "Power Usage",
+    "150"
+   ]
+  ]
  },
  {
   "category": "hidden",
@@ -3582,7 +5498,13 @@ window.DESYNCED_DATA = [
   "race": "alien",
   "recipe": null,
   "size": "Hidden",
-  "stack": 1
+  "stack": 1,
+  "stats": [
+   [
+    "Power Usage",
+    "25"
+   ]
+  ]
  },
  {
   "category": "hidden",
@@ -3595,7 +5517,13 @@ window.DESYNCED_DATA = [
   "race": "human",
   "recipe": null,
   "size": "Hidden",
-  "stack": 1
+  "stack": 1,
+  "stats": [
+   [
+    "Power Usage",
+    "500"
+   ]
+  ]
  },
  {
   "category": "hidden",
@@ -3608,7 +5536,13 @@ window.DESYNCED_DATA = [
   "race": "human",
   "recipe": null,
   "size": "Hidden",
-  "stack": 1
+  "stack": 1,
+  "stats": [
+   [
+    "Power Usage",
+    "5000"
+   ]
+  ]
  },
  {
   "category": "hidden",
@@ -3621,7 +5555,13 @@ window.DESYNCED_DATA = [
   "race": "human",
   "recipe": null,
   "size": "Hidden",
-  "stack": 1
+  "stack": 1,
+  "stats": [
+   [
+    "Power Usage",
+    "500"
+   ]
+  ]
  },
  {
   "category": "hidden",
@@ -3634,7 +5574,13 @@ window.DESYNCED_DATA = [
   "race": "human",
   "recipe": null,
   "size": "Hidden",
-  "stack": 1
+  "stack": 1,
+  "stats": [
+   [
+    "Power Usage",
+    "10000"
+   ]
+  ]
  },
  {
   "category": "hidden",
@@ -3659,7 +5605,13 @@ window.DESYNCED_DATA = [
   "race": "human",
   "recipe": null,
   "size": "Hidden",
-  "stack": 1
+  "stack": 1,
+  "stats": [
+   [
+    "Power Usage",
+    "3000"
+   ]
+  ]
  },
  {
   "category": "hidden",
@@ -3672,7 +5624,13 @@ window.DESYNCED_DATA = [
   "race": "human",
   "recipe": null,
   "size": "Hidden",
-  "stack": 1
+  "stack": 1,
+  "stats": [
+   [
+    "Power Usage",
+    "5000"
+   ]
+  ]
  },
  {
   "category": "hidden",
@@ -3685,7 +5643,13 @@ window.DESYNCED_DATA = [
   "race": "human",
   "recipe": null,
   "size": "Hidden",
-  "stack": 1
+  "stack": 1,
+  "stats": [
+   [
+    "Power Usage",
+    "6000"
+   ]
+  ]
  },
  {
   "category": "hidden",
@@ -3698,7 +5662,13 @@ window.DESYNCED_DATA = [
   "race": "human",
   "recipe": null,
   "size": "Hidden",
-  "stack": 1
+  "stack": 1,
+  "stats": [
+   [
+    "Power Usage",
+    "500"
+   ]
+  ]
  },
  {
   "category": "hidden",
@@ -3711,7 +5681,13 @@ window.DESYNCED_DATA = [
   "race": "robot",
   "recipe": null,
   "size": "Hidden",
-  "stack": 1
+  "stack": 1,
+  "stats": [
+   [
+    "Power Usage",
+    "15000"
+   ]
+  ]
  },
  {
   "category": "hidden",
@@ -3724,7 +5700,13 @@ window.DESYNCED_DATA = [
   "race": "alien",
   "recipe": null,
   "size": "Hidden",
-  "stack": 1
+  "stack": 1,
+  "stats": [
+   [
+    "Power Usage",
+    "25"
+   ]
+  ]
  },
  {
   "category": "Medium",
@@ -3749,6 +5731,56 @@ window.DESYNCED_DATA = [
   },
   "size": "Medium",
   "stack": 1,
+  "stats": [
+   [
+    "Range",
+    "1"
+   ],
+   [
+    "DPS",
+    "60"
+   ],
+   [
+    "Damage Type",
+    "Energy"
+   ],
+   [
+    "Targeting",
+    "Ground Only"
+   ],
+   [
+    "Charge Time",
+    "1.6s"
+   ],
+   [
+    "Damage",
+    "96"
+   ],
+   [
+    "Attack Pattern",
+    "Pulse"
+   ],
+   [
+    "Effect",
+    "Disruptor"
+   ],
+   [
+    "Move and Fire",
+    "Yes"
+   ],
+   [
+    "Power Usage",
+    "100"
+   ],
+   [
+    "Shield Damage",
+    "35"
+   ],
+   [
+    "Shield Recharge",
+    "30"
+   ]
+  ],
   "techs": [
    "t_power11"
   ]
@@ -3776,6 +5808,40 @@ window.DESYNCED_DATA = [
   },
   "size": "Medium",
   "stack": 1,
+  "stats": [
+   [
+    "Range",
+    "6"
+   ],
+   [
+    "DPS",
+    "40"
+   ],
+   [
+    "Damage Type",
+    "Energy"
+   ],
+   [
+    "Charge Time",
+    "0.2s"
+   ],
+   [
+    "Damage",
+    "8"
+   ],
+   [
+    "Attack Pattern",
+    "Single Target"
+   ],
+   [
+    "Move and Fire",
+    "Yes"
+   ],
+   [
+    "Power Usage",
+    "50"
+   ]
+  ],
   "techs": [
    "t_power1"
   ]
@@ -3790,7 +5856,37 @@ window.DESYNCED_DATA = [
   "race": "alien",
   "recipe": null,
   "size": "Hidden",
-  "stack": 1
+  "stack": 1,
+  "stats": [
+   [
+    "Range",
+    "10"
+   ],
+   [
+    "DPS",
+    "100"
+   ],
+   [
+    "Damage Type",
+    "Plasma"
+   ],
+   [
+    "Charge Time",
+    "0.2s"
+   ],
+   [
+    "Damage",
+    "20"
+   ],
+   [
+    "Attack Pattern",
+    "Single Target"
+   ],
+   [
+    "Move and Fire",
+    "Yes"
+   ]
+  ]
  },
  {
   "category": "Internal",
@@ -3815,6 +5911,16 @@ window.DESYNCED_DATA = [
   },
   "size": "Internal",
   "stack": 1,
+  "stats": [
+   [
+    "Range",
+    "10"
+   ],
+   [
+    "Power Usage",
+    "1000"
+   ]
+  ],
   "techs": [
    "t_grass_terraformer"
   ]
@@ -3830,7 +5936,21 @@ window.DESYNCED_DATA = [
   "race": "alien",
   "recipe": null,
   "size": "Hidden",
-  "stack": 1
+  "stack": 1,
+  "stats": [
+   [
+    "Range",
+    "60"
+   ],
+   [
+    "Charge Time",
+    "0.6s"
+   ],
+   [
+    "Power Usage",
+    "10"
+   ]
+  ]
  },
  {
   "category": "hidden",
@@ -3843,7 +5963,21 @@ window.DESYNCED_DATA = [
   "race": "human",
   "recipe": null,
   "size": "Hidden",
-  "stack": 1
+  "stack": 1,
+  "stats": [
+   [
+    "Range",
+    "80"
+   ],
+   [
+    "Charge Time",
+    "2s"
+   ],
+   [
+    "Power Usage",
+    "250"
+   ]
+  ]
  },
  {
   "category": "hidden",
@@ -3856,7 +5990,21 @@ window.DESYNCED_DATA = [
   "race": "human",
   "recipe": null,
   "size": "Hidden",
-  "stack": 1
+  "stack": 1,
+  "stats": [
+   [
+    "Range",
+    "30"
+   ],
+   [
+    "Charge Time",
+    "2s"
+   ],
+   [
+    "Power Usage",
+    "50"
+   ]
+  ]
  },
  {
   "category": "Internal",
@@ -3932,6 +6080,40 @@ window.DESYNCED_DATA = [
   },
   "size": "Medium",
   "stack": 1,
+  "stats": [
+   [
+    "Range",
+    "10"
+   ],
+   [
+    "DPS",
+    "70"
+   ],
+   [
+    "Damage Type",
+    "Physical"
+   ],
+   [
+    "Charge Time",
+    "2.4s"
+   ],
+   [
+    "Damage",
+    "168"
+   ],
+   [
+    "Attack Pattern",
+    "Beam"
+   ],
+   [
+    "Move and Fire",
+    "No"
+   ],
+   [
+    "Power Usage",
+    "250"
+   ]
+  ],
   "techs": [
    "t_power_cores"
   ]
@@ -3960,6 +6142,12 @@ window.DESYNCED_DATA = [
   },
   "size": "Large",
   "stack": 1,
+  "stats": [
+   [
+    "Power Usage",
+    "2000"
+   ]
+  ],
   "techs": [
    "t_research1"
   ]
@@ -3987,6 +6175,40 @@ window.DESYNCED_DATA = [
   },
   "size": "Small",
   "stack": 1,
+  "stats": [
+   [
+    "Range",
+    "8"
+   ],
+   [
+    "DPS",
+    "50"
+   ],
+   [
+    "Damage Type",
+    "Physical"
+   ],
+   [
+    "Charge Time",
+    "0.6s"
+   ],
+   [
+    "Damage",
+    "30"
+   ],
+   [
+    "Attack Pattern",
+    "Single Target"
+   ],
+   [
+    "Move and Fire",
+    "Yes"
+   ],
+   [
+    "Power Usage",
+    "50"
+   ]
+  ],
   "techs": [
    "t_human_faction_npc",
    "t_human_industry1"
@@ -4015,6 +6237,12 @@ window.DESYNCED_DATA = [
   },
   "size": "Medium",
   "stack": 1,
+  "stats": [
+   [
+    "Power Usage",
+    "250"
+   ]
+  ],
   "techs": [
    "t_research1"
   ]
@@ -4041,6 +6269,16 @@ window.DESYNCED_DATA = [
   },
   "size": "Internal",
   "stack": 1,
+  "stats": [
+   [
+    "Charge Time",
+    "5s"
+   ],
+   [
+    "Power Usage",
+    "500"
+   ]
+  ],
   "techs": [
    "t_resim_tech"
   ]
@@ -4068,6 +6306,12 @@ window.DESYNCED_DATA = [
   },
   "size": "Large",
   "stack": 1,
+  "stats": [
+   [
+    "Power Usage",
+    "200"
+   ]
+  ],
   "techs": [
    "t_anomaly_heart"
   ]
@@ -4095,6 +6339,20 @@ window.DESYNCED_DATA = [
   },
   "size": "Medium",
   "stack": 1,
+  "stats": [
+   [
+    "Repair/sec",
+    "2.5"
+   ],
+   [
+    "Charge Time",
+    "4s"
+   ],
+   [
+    "Power Usage",
+    "10"
+   ]
+  ],
   "techs": [
    "t_humanproduction"
   ]
@@ -4121,6 +6379,20 @@ window.DESYNCED_DATA = [
   },
   "size": "Internal",
   "stack": 1,
+  "stats": [
+   [
+    "Repair/sec",
+    "0.5"
+   ],
+   [
+    "Charge Time",
+    "2s"
+   ],
+   [
+    "Power Usage",
+    "10"
+   ]
+  ],
   "techs": [
    "t_signals3"
   ]
@@ -4159,6 +6431,24 @@ window.DESYNCED_DATA = [
   },
   "size": "Medium",
   "stack": 1,
+  "stats": [
+   [
+    "Range",
+    "5"
+   ],
+   [
+    "Repair/sec",
+    "1"
+   ],
+   [
+    "Charge Time",
+    "1s"
+   ],
+   [
+    "Power Usage",
+    "10"
+   ]
+  ],
   "techs": [
    "t_signals3"
   ]
@@ -4174,7 +6464,17 @@ window.DESYNCED_DATA = [
   "race": "alien",
   "recipe": null,
   "size": "Hidden",
-  "stack": 1
+  "stack": 1,
+  "stats": [
+   [
+    "Power Usage",
+    "100"
+   ],
+   [
+    "Uplink Speed",
+    "500%"
+   ]
+  ]
  },
  {
   "category": "Medium",
@@ -4213,7 +6513,13 @@ window.DESYNCED_DATA = [
   "race": "robot",
   "recipe": null,
   "size": "Hidden",
-  "stack": 1
+  "stack": 1,
+  "stats": [
+   [
+    "Power Usage",
+    "25"
+   ]
+  ]
  },
  {
   "category": "Large",
@@ -4238,6 +6544,12 @@ window.DESYNCED_DATA = [
   },
   "size": "Large",
   "stack": 1,
+  "stats": [
+   [
+    "Power Usage",
+    "350"
+   ]
+  ],
   "techs": [
    "t_robots_recycling"
   ]
@@ -4265,6 +6577,12 @@ window.DESYNCED_DATA = [
   },
   "size": "Medium",
   "stack": 1,
+  "stats": [
+   [
+    "Power Usage",
+    "150"
+   ]
+  ],
   "techs": [
    "t_robotics10"
   ]
@@ -4291,7 +6609,37 @@ window.DESYNCED_DATA = [
   "race": "virus",
   "recipe": null,
   "size": "Hidden",
-  "stack": 1
+  "stack": 1,
+  "stats": [
+   [
+    "Range",
+    "1"
+   ],
+   [
+    "DPS",
+    "11"
+   ],
+   [
+    "Damage Type",
+    "Physical"
+   ],
+   [
+    "Charge Time",
+    "1.4s"
+   ],
+   [
+    "Damage",
+    "16"
+   ],
+   [
+    "Attack Pattern",
+    "Single Target"
+   ],
+   [
+    "Move and Fire",
+    "Yes"
+   ]
+  ]
  },
  {
   "category": "Internal",
@@ -4314,6 +6662,20 @@ window.DESYNCED_DATA = [
   },
   "size": "Internal",
   "stack": 1,
+  "stats": [
+   [
+    "Range",
+    "30"
+   ],
+   [
+    "Charge Time",
+    "2s"
+   ],
+   [
+    "Power Usage",
+    "5"
+   ]
+  ],
   "techs": [
    "t_robot_tech_basic",
    "t_robots_ai"
@@ -4342,6 +6704,20 @@ window.DESYNCED_DATA = [
   },
   "size": "Large",
   "stack": 1,
+  "stats": [
+   [
+    "Range",
+    "50"
+   ],
+   [
+    "Charge Time",
+    "1s"
+   ],
+   [
+    "Power Usage",
+    "10"
+   ]
+  ],
   "techs": [
    "t_anomaly_technology"
   ]
@@ -4357,7 +6733,21 @@ window.DESYNCED_DATA = [
   "race": "alien",
   "recipe": null,
   "size": "Hidden",
-  "stack": 1
+  "stack": 1,
+  "stats": [
+   [
+    "Range",
+    "35"
+   ],
+   [
+    "Charge Time",
+    "1s"
+   ],
+   [
+    "Power Usage",
+    "5"
+   ]
+  ]
  },
  {
   "category": "hidden",
@@ -4370,7 +6760,53 @@ window.DESYNCED_DATA = [
   "race": "alien",
   "recipe": null,
   "size": "Hidden",
-  "stack": 1
+  "stack": 1,
+  "stats": [
+   [
+    "Range",
+    "12"
+   ],
+   [
+    "DPS",
+    "70"
+   ],
+   [
+    "Damage Type",
+    "Plasma"
+   ],
+   [
+    "Charge Time",
+    "0.8s"
+   ],
+   [
+    "Damage",
+    "56"
+   ],
+   [
+    "Attack Pattern",
+    "Beam"
+   ],
+   [
+    "Effect",
+    "Damage over Time"
+   ],
+   [
+    "Move and Fire",
+    "Yes"
+   ],
+   [
+    "Power Usage",
+    "400"
+   ],
+   [
+    "DoT Damage",
+    "30"
+   ],
+   [
+    "DoT Duration",
+    "5s"
+   ]
+  ]
  },
  {
   "category": "Large",
@@ -4394,6 +6830,48 @@ window.DESYNCED_DATA = [
   },
   "size": "Large",
   "stack": 1,
+  "stats": [
+   [
+    "Range",
+    "10"
+   ],
+   [
+    "DPS",
+    "52"
+   ],
+   [
+    "Damage Type",
+    "Plasma"
+   ],
+   [
+    "Charge Time",
+    "0.8s"
+   ],
+   [
+    "Damage",
+    "42"
+   ],
+   [
+    "Attack Pattern",
+    "Beam"
+   ],
+   [
+    "Effect",
+    "Damage over Time"
+   ],
+   [
+    "Move and Fire",
+    "Yes"
+   ],
+   [
+    "DoT Damage",
+    "30"
+   ],
+   [
+    "DoT Duration",
+    "5s"
+   ]
+  ],
   "techs": [
    "t_exoskeletons"
   ]
@@ -4545,6 +7023,24 @@ window.DESYNCED_DATA = [
   },
   "size": "Small",
   "stack": 1,
+  "stats": [
+   [
+    "Range",
+    "1"
+   ],
+   [
+    "Repair/sec",
+    "2"
+   ],
+   [
+    "Charge Time",
+    "1s"
+   ],
+   [
+    "Power Usage",
+    "25"
+   ]
+  ],
   "techs": [
    "t_storage1"
   ]
@@ -4572,6 +7068,40 @@ window.DESYNCED_DATA = [
   },
   "size": "Small",
   "stack": 1,
+  "stats": [
+   [
+    "Range",
+    "7"
+   ],
+   [
+    "DPS",
+    "15"
+   ],
+   [
+    "Damage Type",
+    "Energy"
+   ],
+   [
+    "Charge Time",
+    "1.2s"
+   ],
+   [
+    "Damage",
+    "18"
+   ],
+   [
+    "Attack Pattern",
+    "Single Target"
+   ],
+   [
+    "Move and Fire",
+    "Yes"
+   ],
+   [
+    "Power Usage",
+    "25"
+   ]
+  ],
   "techs": [
    "t_power1"
   ]
@@ -4597,6 +7127,20 @@ window.DESYNCED_DATA = [
   },
   "size": "Small",
   "stack": 1,
+  "stats": [
+   [
+    "Power Storage",
+    "30000"
+   ],
+   [
+    "Drain Rate",
+    "150"
+   ],
+   [
+    "Charge Rate",
+    "150"
+   ]
+  ],
   "techs": [
    "t_power10"
   ]
@@ -4612,7 +7156,17 @@ window.DESYNCED_DATA = [
   "race": "human",
   "recipe": null,
   "size": "Hidden",
-  "stack": 1
+  "stack": 1,
+  "stats": [
+   [
+    "Range",
+    "20"
+   ],
+   [
+    "Power Production",
+    "1000"
+   ]
+  ]
  },
  {
   "category": "Small",
@@ -4661,6 +7215,12 @@ window.DESYNCED_DATA = [
   },
   "size": "Small",
   "stack": 1,
+  "stats": [
+   [
+    "Power Usage",
+    "10"
+   ]
+  ],
   "techs": [
    "t_power2"
   ]
@@ -4711,6 +7271,12 @@ window.DESYNCED_DATA = [
   },
   "size": "Small",
   "stack": 1,
+  "stats": [
+   [
+    "Range",
+    "8"
+   ]
+  ],
   "techs": [
    "t_power0"
   ]
@@ -4738,6 +7304,20 @@ window.DESYNCED_DATA = [
   },
   "size": "Small",
   "stack": 1,
+  "stats": [
+   [
+    "Range",
+    "40"
+   ],
+   [
+    "Charge Time",
+    "2s"
+   ],
+   [
+    "Power Usage",
+    "5"
+   ]
+  ],
   "techs": [
    "t_defense2"
   ]
@@ -4789,6 +7369,40 @@ window.DESYNCED_DATA = [
   },
   "size": "Small",
   "stack": 1,
+  "stats": [
+   [
+    "Range",
+    "7"
+   ],
+   [
+    "DPS",
+    "8"
+   ],
+   [
+    "Damage Type",
+    "Energy"
+   ],
+   [
+    "Charge Time",
+    "1s"
+   ],
+   [
+    "Damage",
+    "8"
+   ],
+   [
+    "Attack Pattern",
+    "Single Target"
+   ],
+   [
+    "Move and Fire",
+    "Yes"
+   ],
+   [
+    "Power Usage",
+    "25"
+   ]
+  ],
   "techs": [
    "t_robot_tech_basic",
    "t_robots_ai"
@@ -4840,6 +7454,12 @@ window.DESYNCED_DATA = [
   },
   "size": "Small",
   "stack": 1,
+  "stats": [
+   [
+    "Power Production (daylight)",
+    "50"
+   ]
+  ],
   "techs": [
    "t_power10"
   ]
@@ -4868,6 +7488,16 @@ window.DESYNCED_DATA = [
   },
   "size": "Medium",
   "stack": 1,
+  "stats": [
+   [
+    "Power Production",
+    "100"
+   ],
+   [
+    "Power Production (daylight)",
+    "200"
+   ]
+  ],
   "techs": [
    "t_power2"
   ]
@@ -4895,7 +7525,17 @@ window.DESYNCED_DATA = [
   "race": "alien",
   "recipe": null,
   "size": "Hidden",
-  "stack": 1
+  "stack": 1,
+  "stats": [
+   [
+    "Charge Time",
+    "6s"
+   ],
+   [
+    "Power Usage",
+    "50"
+   ]
+  ]
  },
  {
   "category": "hidden",
@@ -4908,7 +7548,49 @@ window.DESYNCED_DATA = [
   "race": "human",
   "recipe": null,
   "size": "Hidden",
-  "stack": 1
+  "stack": 1,
+  "stats": [
+   [
+    "Range",
+    "7"
+   ],
+   [
+    "Min. Range",
+    "1"
+   ],
+   [
+    "DPS",
+    "15"
+   ],
+   [
+    "Damage Type",
+    "Physical"
+   ],
+   [
+    "Blast Radius",
+    "1"
+   ],
+   [
+    "Charge Time",
+    "6s"
+   ],
+   [
+    "Damage",
+    "90"
+   ],
+   [
+    "Attack Pattern",
+    "Blast"
+   ],
+   [
+    "Move and Fire",
+    "No"
+   ],
+   [
+    "Power Usage",
+    "50"
+   ]
+  ]
  },
  {
   "category": "hidden",
@@ -4921,7 +7603,17 @@ window.DESYNCED_DATA = [
   "race": "alien",
   "recipe": null,
   "size": "Hidden",
-  "stack": 1
+  "stack": 1,
+  "stats": [
+   [
+    "Charge Time",
+    "25s"
+   ],
+   [
+    "Power Usage",
+    "500"
+   ]
+  ]
  },
  {
   "category": "Medium",
@@ -4946,6 +7638,40 @@ window.DESYNCED_DATA = [
   },
   "size": "Medium",
   "stack": 1,
+  "stats": [
+   [
+    "Range",
+    "6"
+   ],
+   [
+    "DPS",
+    "100"
+   ],
+   [
+    "Damage Type",
+    "Physical"
+   ],
+   [
+    "Charge Time",
+    "1.8s"
+   ],
+   [
+    "Damage",
+    "180"
+   ],
+   [
+    "Attack Pattern",
+    "Single Target"
+   ],
+   [
+    "Move and Fire",
+    "Yes"
+   ],
+   [
+    "Power Usage",
+    "150"
+   ]
+  ],
   "techs": [
    "t_human_defense2",
    "t_human_faction_npc"
@@ -4962,7 +7688,13 @@ window.DESYNCED_DATA = [
   "race": "alien",
   "recipe": null,
   "size": "Hidden",
-  "stack": 1
+  "stack": 1,
+  "stats": [
+   [
+    "Power Usage",
+    "150"
+   ]
+  ]
  },
  {
   "category": "Internal",
@@ -4987,6 +7719,16 @@ window.DESYNCED_DATA = [
   },
   "size": "Internal",
   "stack": 1,
+  "stats": [
+   [
+    "Range",
+    "10"
+   ],
+   [
+    "Power Usage",
+    "250"
+   ]
+  ],
   "techs": [
    "t_blight_terraformer"
   ]
@@ -5051,6 +7793,12 @@ window.DESYNCED_DATA = [
   },
   "size": "Large",
   "stack": 1,
+  "stats": [
+   [
+    "Power Usage",
+    "250"
+   ]
+  ],
   "techs": [
    "t_anomaly_technology"
   ]
@@ -5065,7 +7813,37 @@ window.DESYNCED_DATA = [
   "race": "virus",
   "recipe": null,
   "size": "Hidden",
-  "stack": 1
+  "stack": 1,
+  "stats": [
+   [
+    "Range",
+    "1"
+   ],
+   [
+    "DPS",
+    "7"
+   ],
+   [
+    "Damage Type",
+    "Physical"
+   ],
+   [
+    "Charge Time",
+    "0.6s"
+   ],
+   [
+    "Damage",
+    "4"
+   ],
+   [
+    "Attack Pattern",
+    "Single Target"
+   ],
+   [
+    "Move and Fire",
+    "No"
+   ]
+  ]
  },
  {
   "category": "Internal",
@@ -5102,6 +7880,40 @@ window.DESYNCED_DATA = [
   },
   "size": "Medium",
   "stack": 1,
+  "stats": [
+   [
+    "Range",
+    "7"
+   ],
+   [
+    "DPS",
+    "60"
+   ],
+   [
+    "Damage Type",
+    "Energy"
+   ],
+   [
+    "Charge Time",
+    "1.2s"
+   ],
+   [
+    "Damage",
+    "72"
+   ],
+   [
+    "Attack Pattern",
+    "Single Target"
+   ],
+   [
+    "Move and Fire",
+    "Yes"
+   ],
+   [
+    "Power Usage",
+    "50"
+   ]
+  ],
   "techs": [
    "t_power12"
   ]
@@ -5130,6 +7942,40 @@ window.DESYNCED_DATA = [
   },
   "size": "Small",
   "stack": 1,
+  "stats": [
+   [
+    "Range",
+    "6"
+   ],
+   [
+    "DPS",
+    "50"
+   ],
+   [
+    "Damage Type",
+    "Physical"
+   ],
+   [
+    "Charge Time",
+    "0.2s"
+   ],
+   [
+    "Damage",
+    "10"
+   ],
+   [
+    "Attack Pattern",
+    "Single Target"
+   ],
+   [
+    "Move and Fire",
+    "Yes"
+   ],
+   [
+    "Power Usage",
+    "50"
+   ]
+  ],
   "techs": [
    "t_humanproduction"
   ]
@@ -5157,6 +8003,20 @@ window.DESYNCED_DATA = [
   },
   "size": "Internal",
   "stack": 1,
+  "stats": [
+   [
+    "Range",
+    "5"
+   ],
+   [
+    "Charge Time",
+    "4s"
+   ],
+   [
+    "Power Usage",
+    "100"
+   ]
+  ],
   "techs": [
    "t_phase"
   ]
@@ -5185,6 +8045,12 @@ window.DESYNCED_DATA = [
   },
   "size": "Large",
   "stack": 1,
+  "stats": [
+   [
+    "Power Usage",
+    "150"
+   ]
+  ],
   "techs": [
    "t_teleportation"
   ]
@@ -5200,7 +8066,17 @@ window.DESYNCED_DATA = [
   "race": "human",
   "recipe": null,
   "size": "Hidden",
-  "stack": 1
+  "stack": 1,
+  "stats": [
+   [
+    "Power Usage",
+    "2500"
+   ],
+   [
+    "Uplink Speed",
+    "500%"
+   ]
+  ]
  },
  {
   "category": "Medium",
@@ -5224,6 +8100,12 @@ window.DESYNCED_DATA = [
   },
   "size": "Medium",
   "stack": 1,
+  "stats": [
+   [
+    "Power Usage",
+    "100"
+   ]
+  ],
   "techs": [
    "t_robot_tech_basic",
    "t_robots_ai"
@@ -5252,6 +8134,56 @@ window.DESYNCED_DATA = [
   },
   "size": "Small",
   "stack": 1,
+  "stats": [
+   [
+    "Range",
+    "1"
+   ],
+   [
+    "DPS",
+    "70"
+   ],
+   [
+    "Damage Type",
+    "Energy"
+   ],
+   [
+    "Targeting",
+    "Ground Only"
+   ],
+   [
+    "Charge Time",
+    "1.6s"
+   ],
+   [
+    "Damage",
+    "112"
+   ],
+   [
+    "Attack Pattern",
+    "Pulse"
+   ],
+   [
+    "Effect",
+    "Slow"
+   ],
+   [
+    "Move and Fire",
+    "Yes"
+   ],
+   [
+    "Power Usage",
+    "75"
+   ],
+   [
+    "Slow amount",
+    "50%"
+   ],
+   [
+    "Slow Duration",
+    "5s"
+   ]
+  ],
   "techs": [
    "t_storage3"
   ]
@@ -5278,6 +8210,52 @@ window.DESYNCED_DATA = [
   },
   "size": "Small",
   "stack": 1,
+  "stats": [
+   [
+    "Range",
+    "7"
+   ],
+   [
+    "DPS",
+    "20"
+   ],
+   [
+    "Damage Type",
+    "Energy"
+   ],
+   [
+    "Charge Time",
+    "1.6s"
+   ],
+   [
+    "Damage",
+    "32"
+   ],
+   [
+    "Attack Pattern",
+    "Single Target"
+   ],
+   [
+    "Effect",
+    "Slow"
+   ],
+   [
+    "Move and Fire",
+    "Yes"
+   ],
+   [
+    "Power Usage",
+    "50"
+   ],
+   [
+    "Slow amount",
+    "50%"
+   ],
+   [
+    "Slow Duration",
+    "5s"
+   ]
+  ],
   "techs": [
    "t_robots_virus_cryto"
   ]
@@ -5316,6 +8294,12 @@ window.DESYNCED_DATA = [
   },
   "size": "Internal",
   "stack": 1,
+  "stats": [
+   [
+    "Range",
+    "3"
+   ]
+  ],
   "techs": [
    "t_robots_virus_cure"
   ]
@@ -5343,6 +8327,12 @@ window.DESYNCED_DATA = [
   },
   "size": "Medium",
   "stack": 1,
+  "stats": [
+   [
+    "Power Usage",
+    "25"
+   ]
+  ],
   "techs": [
    "t_robots_virus_bugs"
   ]
@@ -5370,6 +8360,16 @@ window.DESYNCED_DATA = [
   },
   "size": "Medium",
   "stack": 1,
+  "stats": [
+   [
+    "Power Usage",
+    "1000"
+   ],
+   [
+    "Consumed",
+    "Virus Datakey"
+   ]
+  ],
   "techs": [
    "t_robots_antivirus"
   ]
@@ -5446,6 +8446,40 @@ window.DESYNCED_DATA = [
   },
   "size": "Medium",
   "stack": 1,
+  "stats": [
+   [
+    "Range",
+    "6"
+   ],
+   [
+    "DPS",
+    "0"
+   ],
+   [
+    "Charge Time",
+    "1.2s"
+   ],
+   [
+    "Damage",
+    "0"
+   ],
+   [
+    "Attack Pattern",
+    "Single Target"
+   ],
+   [
+    "Effect",
+    "Possession"
+   ],
+   [
+    "Move and Fire",
+    "Yes"
+   ],
+   [
+    "Power Usage",
+    "500"
+   ]
+  ],
   "techs": [
    "t_robots_virus_possession"
   ]
@@ -5499,6 +8533,52 @@ window.DESYNCED_DATA = [
   },
   "size": "Medium",
   "stack": 1,
+  "stats": [
+   [
+    "Range",
+    "5"
+   ],
+   [
+    "DPS",
+    "0"
+   ],
+   [
+    "Damage Type",
+    "Energy"
+   ],
+   [
+    "Blast Radius",
+    "2"
+   ],
+   [
+    "Charge Time",
+    "5s"
+   ],
+   [
+    "Damage",
+    "2"
+   ],
+   [
+    "Attack Pattern",
+    "Blast"
+   ],
+   [
+    "Effect",
+    "Infection"
+   ],
+   [
+    "Move and Fire",
+    "Yes"
+   ],
+   [
+    "Power Usage",
+    "125"
+   ],
+   [
+    "BitLock Duration",
+    "5s"
+   ]
+  ],
   "techs": [
    "t_robots_virus_jamming"
   ]
@@ -5577,6 +8657,16 @@ window.DESYNCED_DATA = [
   },
   "size": "Medium",
   "stack": 1,
+  "stats": [
+   [
+    "Charge Time",
+    "30s"
+   ],
+   [
+    "Power Usage",
+    "1000"
+   ]
+  ],
   "techs": [
    "t_robots_virus_bug_attacks"
   ]
@@ -5591,7 +8681,37 @@ window.DESYNCED_DATA = [
   "race": "virus",
   "recipe": null,
   "size": "Hidden",
-  "stack": 1
+  "stack": 1,
+  "stats": [
+   [
+    "Range",
+    "1"
+   ],
+   [
+    "DPS",
+    "25"
+   ],
+   [
+    "Damage Type",
+    "Physical"
+   ],
+   [
+    "Charge Time",
+    "2s"
+   ],
+   [
+    "Damage",
+    "50"
+   ],
+   [
+    "Attack Pattern",
+    "Single Target"
+   ],
+   [
+    "Move and Fire",
+    "No"
+   ]
+  ]
  },
  {
   "category": "Medium",
@@ -5656,6 +8776,28 @@ window.DESYNCED_DATA = [
   "sockets": {
    "Internal": 4
   },
+  "stats": [
+   [
+    "Durability",
+    "500"
+   ],
+   [
+    "Visibility Range",
+    "10"
+   ],
+   [
+    "Movement Speed",
+    "4"
+   ],
+   [
+    "Power Usage",
+    "100"
+   ],
+   [
+    "Slot Type",
+    "garage"
+   ]
+  ],
   "techs": [
    "t_human_comm2",
    "t_human_faction_npc"
@@ -5691,6 +8833,20 @@ window.DESYNCED_DATA = [
   "sockets": {
    "Internal": 2
   },
+  "stats": [
+   [
+    "Durability",
+    "1000"
+   ],
+   [
+    "Visibility Range",
+    "35"
+   ],
+   [
+    "Power Usage",
+    "250"
+   ]
+  ],
   "techs": [
    "t_satellites"
   ]
@@ -5712,6 +8868,16 @@ window.DESYNCED_DATA = [
    "seconds": 1.0
   },
   "size": "Foundation",
+  "stats": [
+   [
+    "Durability",
+    "100"
+   ],
+   [
+    "Movement Speed Increase",
+    "200%"
+   ]
+  ],
   "techs": [
    "t_human_faction_npc",
    "t_human_industry2"
@@ -5751,6 +8917,32 @@ window.DESYNCED_DATA = [
   "sockets": {
    "Internal": 2
   },
+  "stats": [
+   [
+    "Durability",
+    "5"
+   ],
+   [
+    "Visibility Range",
+    "5"
+   ],
+   [
+    "Drone Range",
+    "6"
+   ],
+   [
+    "Movement Speed",
+    "3"
+   ],
+   [
+    "Power Usage",
+    "5"
+   ],
+   [
+    "Slot Type",
+    "drone"
+   ]
+  ],
   "techs": [
    "t_storage2"
   ]
@@ -5775,7 +8967,17 @@ window.DESYNCED_DATA = [
   "size": "",
   "slots": {
    "storage": 6
-  }
+  },
+  "stats": [
+   [
+    "Durability",
+    "100"
+   ],
+   [
+    "Visibility Range",
+    "4"
+   ]
+  ]
  },
  {
   "builtin": [
@@ -5809,6 +9011,20 @@ window.DESYNCED_DATA = [
   "sockets": {
    "Internal": 1
   },
+  "stats": [
+   [
+    "Durability",
+    "1000"
+   ],
+   [
+    "Visibility Range",
+    "80"
+   ],
+   [
+    "Power Usage",
+    "200"
+   ]
+  ],
   "techs": [
    "t_alien_command2",
    "t_alien_faction_npc"
@@ -5848,6 +9064,24 @@ window.DESYNCED_DATA = [
   "sockets": {
    "Internal": 1
   },
+  "stats": [
+   [
+    "Durability",
+    "700"
+   ],
+   [
+    "Visibility Range",
+    "15"
+   ],
+   [
+    "Movement Speed",
+    "4"
+   ],
+   [
+    "Slot Type",
+    "garage"
+   ]
+  ],
   "techs": [
    "t_alien_extractor",
    "t_alien_faction_npc"
@@ -5889,6 +9123,24 @@ window.DESYNCED_DATA = [
   "sockets": {
    "Internal": 2
   },
+  "stats": [
+   [
+    "Durability",
+    "450"
+   ],
+   [
+    "Visibility Range",
+    "15"
+   ],
+   [
+    "Movement Speed",
+    "6"
+   ],
+   [
+    "Slot Type",
+    "garage"
+   ]
+  ],
   "techs": [
    "t_alien_extractor",
    "t_alien_faction_npc"
@@ -5927,6 +9179,24 @@ window.DESYNCED_DATA = [
   "sockets": {
    "Internal": 1
   },
+  "stats": [
+   [
+    "Durability",
+    "400"
+   ],
+   [
+    "Visibility Range",
+    "15"
+   ],
+   [
+    "Movement Speed",
+    "3"
+   ],
+   [
+    "Slot Type",
+    "garage"
+   ]
+  ],
   "techs": [
    "t_alien_faction_npc",
    "t_alien_producer"
@@ -5965,6 +9235,24 @@ window.DESYNCED_DATA = [
   "sockets": {
    "Internal": 1
   },
+  "stats": [
+   [
+    "Durability",
+    "100"
+   ],
+   [
+    "Visibility Range",
+    "8"
+   ],
+   [
+    "Movement Speed",
+    "5"
+   ],
+   [
+    "Slot Type",
+    "garage"
+   ]
+  ],
   "techs": [
    "t_alien_faction_npc",
    "t_alien_feeder",
@@ -6001,6 +9289,20 @@ window.DESYNCED_DATA = [
   "sockets": {
    "Internal": 1
   },
+  "stats": [
+   [
+    "Durability",
+    "800"
+   ],
+   [
+    "Visibility Range",
+    "15"
+   ],
+   [
+    "Power Usage",
+    "50"
+   ]
+  ],
   "techs": [
    "t_human_defense1",
    "t_human_faction_npc"
@@ -6023,6 +9325,16 @@ window.DESYNCED_DATA = [
    "seconds": 1.0
   },
   "size": "Foundation",
+  "stats": [
+   [
+    "Durability",
+    "100"
+   ],
+   [
+    "Movement Speed Increase",
+    "115%"
+   ]
+  ],
   "techs": [
    "t_human_faction_npc",
    "t_human_industry1"
@@ -6055,6 +9367,20 @@ window.DESYNCED_DATA = [
   "sockets": {
    "Internal": 1
   },
+  "stats": [
+   [
+    "Durability",
+    "1"
+   ],
+   [
+    "Visibility Range",
+    "3"
+   ],
+   [
+    "Power Usage",
+    "5"
+   ]
+  ],
   "techs": [
    "t_signals2"
   ]
@@ -6092,6 +9418,20 @@ window.DESYNCED_DATA = [
   "sockets": {
    "Internal": 3
   },
+  "stats": [
+   [
+    "Durability",
+    "750"
+   ],
+   [
+    "Visibility Range",
+    "15"
+   ],
+   [
+    "Power Usage",
+    "3750"
+   ]
+  ],
   "techs": [
    "t_human_comm2",
    "t_human_faction_npc"
@@ -6132,6 +9472,20 @@ window.DESYNCED_DATA = [
   "sockets": {
    "Internal": 1
   },
+  "stats": [
+   [
+    "Durability",
+    "800"
+   ],
+   [
+    "Visibility Range",
+    "10"
+   ],
+   [
+    "Movement Speed",
+    "4"
+   ]
+  ],
   "techs": [
    "t_alien_faction_npc",
    "t_alien_producer"
@@ -6156,6 +9510,12 @@ window.DESYNCED_DATA = [
    "seconds": 10.0
   },
   "size": "Wall",
+  "stats": [
+   [
+    "Durability",
+    "1000"
+   ]
+  ],
   "techs": [
    "t_blight_plasma"
   ]
@@ -6178,6 +9538,16 @@ window.DESYNCED_DATA = [
    "seconds": 1.0
   },
   "size": "Foundation",
+  "stats": [
+   [
+    "Durability",
+    "1"
+   ],
+   [
+    "Movement Speed Increase",
+    "175%"
+   ]
+  ],
   "techs": [
    "t_human_comm3",
    "t_human_faction_npc"
@@ -6209,6 +9579,16 @@ window.DESYNCED_DATA = [
    "Internal": 2,
    "Large": 1
   },
+  "stats": [
+   [
+    "Durability",
+    "100"
+   ],
+   [
+    "Visibility Range",
+    "15"
+   ]
+  ],
   "techs": [
    "t_structures2"
   ]
@@ -6239,6 +9619,16 @@ window.DESYNCED_DATA = [
    "Internal": 2,
    "Medium": 1
   },
+  "stats": [
+   [
+    "Durability",
+    "100"
+   ],
+   [
+    "Visibility Range",
+    "15"
+   ]
+  ],
   "techs": [
    "t_robotics10"
   ]
@@ -6269,6 +9659,16 @@ window.DESYNCED_DATA = [
    "Internal": 2,
    "Small": 1
   },
+  "stats": [
+   [
+    "Durability",
+    "100"
+   ],
+   [
+    "Visibility Range",
+    "15"
+   ]
+  ],
   "techs": [
    "t_robot_tech_basic",
    "t_robots_ai"
@@ -6300,6 +9700,16 @@ window.DESYNCED_DATA = [
    "Internal": 2,
    "Small": 2
   },
+  "stats": [
+   [
+    "Durability",
+    "100"
+   ],
+   [
+    "Visibility Range",
+    "15"
+   ]
+  ],
   "techs": [
    "t_structures1"
   ]
@@ -6331,6 +9741,20 @@ window.DESYNCED_DATA = [
    "Internal": 2,
    "Medium": 1
   },
+  "stats": [
+   [
+    "Durability",
+    "250"
+   ],
+   [
+    "Visibility Range",
+    "15"
+   ],
+   [
+    "Component Efficiency",
+    "200%"
+   ]
+  ],
   "techs": [
    "t_storage3"
   ]
@@ -6362,6 +9786,16 @@ window.DESYNCED_DATA = [
    "Internal": 3,
    "Medium": 1
   },
+  "stats": [
+   [
+    "Durability",
+    "250"
+   ],
+   [
+    "Visibility Range",
+    "15"
+   ]
+  ],
   "techs": [
    "t_robot_tech_basic",
    "t_robots_ai"
@@ -6395,6 +9829,16 @@ window.DESYNCED_DATA = [
    "Large": 1,
    "Medium": 1
   },
+  "stats": [
+   [
+    "Durability",
+    "400"
+   ],
+   [
+    "Visibility Range",
+    "15"
+   ]
+  ],
   "techs": [
    "t_structures4"
   ]
@@ -6427,6 +9871,16 @@ window.DESYNCED_DATA = [
    "Medium": 1,
    "Small": 1
   },
+  "stats": [
+   [
+    "Durability",
+    "300"
+   ],
+   [
+    "Visibility Range",
+    "15"
+   ]
+  ],
   "techs": [
    "t_structures1"
   ]
@@ -6457,6 +9911,16 @@ window.DESYNCED_DATA = [
    "Internal": 4,
    "Medium": 2
   },
+  "stats": [
+   [
+    "Durability",
+    "400"
+   ],
+   [
+    "Visibility Range",
+    "15"
+   ]
+  ],
   "techs": [
    "t_robotics10"
   ]
@@ -6487,6 +9951,20 @@ window.DESYNCED_DATA = [
    "Internal": 4,
    "Medium": 2
   },
+  "stats": [
+   [
+    "Durability",
+    "600"
+   ],
+   [
+    "Visibility Range",
+    "15"
+   ],
+   [
+    "Component Efficiency",
+    "120%"
+   ]
+  ],
   "techs": [
    "t_structures2"
   ]
@@ -6518,6 +9996,20 @@ window.DESYNCED_DATA = [
    "Medium": 1,
    "Small": 2
   },
+  "stats": [
+   [
+    "Durability",
+    "600"
+   ],
+   [
+    "Visibility Range",
+    "15"
+   ],
+   [
+    "Component Efficiency",
+    "150%"
+   ]
+  ],
   "techs": [
    "t_structures2"
   ]
@@ -6550,6 +10042,20 @@ window.DESYNCED_DATA = [
    "Medium": 1,
    "Small": 3
   },
+  "stats": [
+   [
+    "Durability",
+    "1000"
+   ],
+   [
+    "Visibility Range",
+    "20"
+   ],
+   [
+    "Component Efficiency",
+    "150%"
+   ]
+  ],
   "techs": [
    "t_structures5"
   ]
@@ -6580,6 +10086,16 @@ window.DESYNCED_DATA = [
    "Internal": 2,
    "Medium": 2
   },
+  "stats": [
+   [
+    "Durability",
+    "700"
+   ],
+   [
+    "Visibility Range",
+    "20"
+   ]
+  ],
   "techs": [
    "t_robotics0"
   ]
@@ -6612,6 +10128,20 @@ window.DESYNCED_DATA = [
    "Large": 1,
    "Medium": 2
   },
+  "stats": [
+   [
+    "Durability",
+    "800"
+   ],
+   [
+    "Visibility Range",
+    "20"
+   ],
+   [
+    "Component Efficiency",
+    "130%"
+   ]
+  ],
   "techs": [
    "t_structures4"
   ]
@@ -6644,6 +10174,20 @@ window.DESYNCED_DATA = [
    "Large": 1,
    "Medium": 2
   },
+  "stats": [
+   [
+    "Durability",
+    "1000"
+   ],
+   [
+    "Visibility Range",
+    "20"
+   ],
+   [
+    "Component Efficiency",
+    "150%"
+   ]
+  ],
   "techs": [
    "t_robotics3"
   ]
@@ -6676,6 +10220,20 @@ window.DESYNCED_DATA = [
    "Large": 1,
    "Medium": 2
   },
+  "stats": [
+   [
+    "Durability",
+    "1000"
+   ],
+   [
+    "Visibility Range",
+    "20"
+   ],
+   [
+    "Component Efficiency",
+    "150%"
+   ]
+  ],
   "techs": [
    "t_structures5"
   ]
@@ -6706,6 +10264,20 @@ window.DESYNCED_DATA = [
    "Internal": 3,
    "Medium": 3
   },
+  "stats": [
+   [
+    "Durability",
+    "700"
+   ],
+   [
+    "Visibility Range",
+    "20"
+   ],
+   [
+    "Component Efficiency",
+    "150%"
+   ]
+  ],
   "techs": [
    "t_structures4"
   ]
@@ -6741,6 +10313,16 @@ window.DESYNCED_DATA = [
    "Medium": 2,
    "Small": 2
   },
+  "stats": [
+   [
+    "Durability",
+    "800"
+   ],
+   [
+    "Visibility Range",
+    "35"
+   ]
+  ],
   "techs": [
    "t_structures4"
   ]
@@ -6777,6 +10359,20 @@ window.DESYNCED_DATA = [
    "Large": 1,
    "Medium": 3
   },
+  "stats": [
+   [
+    "Durability",
+    "1200"
+   ],
+   [
+    "Visibility Range",
+    "35"
+   ],
+   [
+    "Component Efficiency",
+    "200%"
+   ]
+  ],
   "techs": [
    "t_robotics3"
   ]
@@ -6813,6 +10409,16 @@ window.DESYNCED_DATA = [
   "sockets": {
    "Internal": 1
   },
+  "stats": [
+   [
+    "Durability",
+    "1000"
+   ],
+   [
+    "Visibility Range",
+    "40"
+   ]
+  ],
   "techs": [
    "t_human_defense1",
    "t_human_faction_npc",
@@ -6847,6 +10453,28 @@ window.DESYNCED_DATA = [
   "sockets": {
    "Internal": 1
   },
+  "stats": [
+   [
+    "Durability",
+    "100"
+   ],
+   [
+    "Visibility Range",
+    "5"
+   ],
+   [
+    "Movement Speed",
+    "5"
+   ],
+   [
+    "Power Usage",
+    "25"
+   ],
+   [
+    "Slot Type",
+    "garage"
+   ]
+  ],
   "techs": [
    "t_human_defense2",
    "t_human_faction_npc",
@@ -6886,6 +10514,28 @@ window.DESYNCED_DATA = [
    "Internal": 2,
    "Medium": 2
   },
+  "stats": [
+   [
+    "Durability",
+    "400"
+   ],
+   [
+    "Visibility Range",
+    "20"
+   ],
+   [
+    "Movement Speed",
+    "4"
+   ],
+   [
+    "Power Usage",
+    "10"
+   ],
+   [
+    "Slot Type",
+    "garage"
+   ]
+  ],
   "techs": [
    "t_robotics4"
   ]
@@ -6920,6 +10570,16 @@ window.DESYNCED_DATA = [
   "sockets": {
    "Internal": 2
   },
+  "stats": [
+   [
+    "Durability",
+    "800"
+   ],
+   [
+    "Visibility Range",
+    "20"
+   ]
+  ],
   "techs": [
    "t_human_faction_npc",
    "t_human_industry3"
@@ -6957,6 +10617,20 @@ window.DESYNCED_DATA = [
   "sockets": {
    "Internal": 1
   },
+  "stats": [
+   [
+    "Durability",
+    "700"
+   ],
+   [
+    "Visibility Range",
+    "20"
+   ],
+   [
+    "Power Usage",
+    "125"
+   ]
+  ],
   "techs": [
    "t_alien_command3",
    "t_alien_faction_npc"
@@ -6994,6 +10668,28 @@ window.DESYNCED_DATA = [
    "Internal": 2,
    "Medium": 1
   },
+  "stats": [
+   [
+    "Durability",
+    "350"
+   ],
+   [
+    "Visibility Range",
+    "15"
+   ],
+   [
+    "Movement Speed",
+    "2"
+   ],
+   [
+    "Power Usage",
+    "20"
+   ],
+   [
+    "Slot Type",
+    "garage"
+   ]
+  ],
   "techs": [
    "t_robotics0"
   ]
@@ -7029,6 +10725,28 @@ window.DESYNCED_DATA = [
    "Internal": 2,
    "Small": 1
   },
+  "stats": [
+   [
+    "Durability",
+    "200"
+   ],
+   [
+    "Visibility Range",
+    "10"
+   ],
+   [
+    "Movement Speed",
+    "4"
+   ],
+   [
+    "Power Usage",
+    "15"
+   ],
+   [
+    "Slot Type",
+    "garage"
+   ]
+  ],
   "techs": [
    "t_robotics10"
   ]
@@ -7058,6 +10776,20 @@ window.DESYNCED_DATA = [
    "Internal": 1,
    "Medium": 1
   },
+  "stats": [
+   [
+    "Durability",
+    "500"
+   ],
+   [
+    "Visibility Range",
+    "15"
+   ],
+   [
+    "Component Efficiency",
+    "150%"
+   ]
+  ],
   "techs": [
    "t_structures1"
   ]
@@ -7096,6 +10828,32 @@ window.DESYNCED_DATA = [
   "sockets": {
    "Internal": 2
   },
+  "stats": [
+   [
+    "Durability",
+    "75"
+   ],
+   [
+    "Visibility Range",
+    "5"
+   ],
+   [
+    "Drone Range",
+    "6"
+   ],
+   [
+    "Movement Speed",
+    "6"
+   ],
+   [
+    "Power Usage",
+    "5"
+   ],
+   [
+    "Slot Type",
+    "drone"
+   ]
+  ],
   "techs": [
    "t_storage2"
   ]
@@ -7134,6 +10892,28 @@ window.DESYNCED_DATA = [
   "sockets": {
    "Internal": 1
   },
+  "stats": [
+   [
+    "Durability",
+    "1500"
+   ],
+   [
+    "Visibility Range",
+    "10"
+   ],
+   [
+    "Movement Speed",
+    "2"
+   ],
+   [
+    "Component Efficiency",
+    "400%"
+   ],
+   [
+    "Slot Type",
+    "garage"
+   ]
+  ],
   "techs": [
    "t_alien_faction_npc",
    "t_alien_producer"
@@ -7167,6 +10947,32 @@ window.DESYNCED_DATA = [
   "slots": {
    "storage": 1
   },
+  "stats": [
+   [
+    "Durability",
+    "5"
+   ],
+   [
+    "Visibility Range",
+    "3"
+   ],
+   [
+    "Drone Range",
+    "10"
+   ],
+   [
+    "Movement Speed",
+    "4"
+   ],
+   [
+    "Power Usage",
+    "5"
+   ],
+   [
+    "Slot Type",
+    "drone"
+   ]
+  ],
   "techs": [
    "t_storage4"
   ]
@@ -7203,6 +11009,32 @@ window.DESYNCED_DATA = [
    "Internal": 4,
    "Small": 1
   },
+  "stats": [
+   [
+    "Durability",
+    "200"
+   ],
+   [
+    "Visibility Range",
+    "8"
+   ],
+   [
+    "Movement Speed",
+    "2"
+   ],
+   [
+    "Component Efficiency",
+    "300%"
+   ],
+   [
+    "Power Usage",
+    "20"
+   ],
+   [
+    "Slot Type",
+    "garage"
+   ]
+  ],
   "techs": [
    "t_robotics3"
   ]
@@ -7237,6 +11069,20 @@ window.DESYNCED_DATA = [
   "sockets": {
    "Internal": 2
   },
+  "stats": [
+   [
+    "Durability",
+    "700"
+   ],
+   [
+    "Visibility Range",
+    "15"
+   ],
+   [
+    "Power Usage",
+    "50"
+   ]
+  ],
   "techs": [
    "t_human_faction_npc",
    "t_human_industry2"
@@ -7275,6 +11121,28 @@ window.DESYNCED_DATA = [
   "sockets": {
    "Internal": 1
   },
+  "stats": [
+   [
+    "Durability",
+    "80"
+   ],
+   [
+    "Visibility Range",
+    "20"
+   ],
+   [
+    "Movement Speed",
+    "7"
+   ],
+   [
+    "Power Usage",
+    "25"
+   ],
+   [
+    "Slot Type",
+    "flyer"
+   ]
+  ],
   "techs": [
    "t_shuttles"
   ]
@@ -7309,6 +11177,16 @@ window.DESYNCED_DATA = [
   "sockets": {
    "Internal": 1
   },
+  "stats": [
+   [
+    "Durability",
+    "700"
+   ],
+   [
+    "Visibility Range",
+    "15"
+   ]
+  ],
   "techs": [
    "t_alien_extractor",
    "t_alien_faction_npc"
@@ -7332,6 +11210,16 @@ window.DESYNCED_DATA = [
    "seconds": 1.0
   },
   "size": "Foundation",
+  "stats": [
+   [
+    "Durability",
+    "1"
+   ],
+   [
+    "Movement Speed Increase",
+    "115%"
+   ]
+  ],
   "techs": [
    "t_robot_tech_basic",
    "t_robots_ai"
@@ -7356,6 +11244,16 @@ window.DESYNCED_DATA = [
    "seconds": 1.0
   },
   "size": "Foundation",
+  "stats": [
+   [
+    "Durability",
+    "1"
+   ],
+   [
+    "Movement Speed Increase",
+    "175%"
+   ]
+  ],
   "techs": [
    "t_structures4"
   ]
@@ -7379,6 +11277,16 @@ window.DESYNCED_DATA = [
    "seconds": 1.0
   },
   "size": "Foundation",
+  "stats": [
+   [
+    "Durability",
+    "1"
+   ],
+   [
+    "Movement Speed Increase",
+    "125%"
+   ]
+  ],
   "techs": [
    "t_structures2"
   ]
@@ -7417,6 +11325,28 @@ window.DESYNCED_DATA = [
   "sockets": {
    "Internal": 4
   },
+  "stats": [
+   [
+    "Durability",
+    "500"
+   ],
+   [
+    "Visibility Range",
+    "15"
+   ],
+   [
+    "Movement Speed",
+    "5"
+   ],
+   [
+    "Power Usage",
+    "100"
+   ],
+   [
+    "Slot Type",
+    "garage"
+   ]
+  ],
   "techs": [
    "t_human_faction_npc",
    "t_human_industry2"
@@ -7450,6 +11380,16 @@ window.DESYNCED_DATA = [
   "sockets": {
    "Internal": 2
   },
+  "stats": [
+   [
+    "Durability",
+    "1000"
+   ],
+   [
+    "Visibility Range",
+    "30"
+   ]
+  ],
   "techs": [
    "t_fusion_generator"
   ]
@@ -7473,6 +11413,12 @@ window.DESYNCED_DATA = [
    "seconds": 10.0
   },
   "size": "Wall",
+  "stats": [
+   [
+    "Durability",
+    "150"
+   ]
+  ],
   "techs": [
    "t_research1"
   ]
@@ -7508,7 +11454,25 @@ window.DESYNCED_DATA = [
   },
   "sockets": {
    "Internal": 2
-  }
+  },
+  "stats": [
+   [
+    "Durability",
+    "56"
+   ],
+   [
+    "Visibility Range",
+    "15"
+   ],
+   [
+    "Movement Speed",
+    "4"
+   ],
+   [
+    "Slot Type",
+    "bughole"
+   ]
+  ]
  },
  {
   "category": "other",
@@ -7528,6 +11492,16 @@ window.DESYNCED_DATA = [
    "seconds": 1.0
   },
   "size": "Foundation",
+  "stats": [
+   [
+    "Durability",
+    "1"
+   ],
+   [
+    "Movement Speed Increase",
+    "175%"
+   ]
+  ],
   "techs": [
    "t_human_comm2",
    "t_human_faction_npc"
@@ -7565,6 +11539,28 @@ window.DESYNCED_DATA = [
    "Internal": 3,
    "Medium": 1
   },
+  "stats": [
+   [
+    "Durability",
+    "350"
+   ],
+   [
+    "Visibility Range",
+    "15"
+   ],
+   [
+    "Movement Speed",
+    "4"
+   ],
+   [
+    "Power Usage",
+    "15"
+   ],
+   [
+    "Slot Type",
+    "garage"
+   ]
+  ],
   "techs": [
    "t_robotics2"
   ]
@@ -7602,6 +11598,20 @@ window.DESYNCED_DATA = [
   "sockets": {
    "Internal": 2
   },
+  "stats": [
+   [
+    "Durability",
+    "2000"
+   ],
+   [
+    "Visibility Range",
+    "20"
+   ],
+   [
+    "Power Production",
+    "5000"
+   ]
+  ],
   "techs": [
    "t_alien_command3",
    "t_alien_faction_npc"
@@ -7641,6 +11651,16 @@ window.DESYNCED_DATA = [
    "Internal": 1,
    "Medium": 1
   },
+  "stats": [
+   [
+    "Durability",
+    "1500"
+   ],
+   [
+    "Visibility Range",
+    "40"
+   ]
+  ],
   "techs": [
    "t_human_defense2",
    "t_human_faction_npc"
@@ -7680,6 +11700,24 @@ window.DESYNCED_DATA = [
   "sockets": {
    "Internal": 1
   },
+  "stats": [
+   [
+    "Durability",
+    "2500"
+   ],
+   [
+    "Visibility Range",
+    "20"
+   ],
+   [
+    "Movement Speed",
+    "5"
+   ],
+   [
+    "Slot Type",
+    "garage"
+   ]
+  ],
   "techs": [
    "t_alien_energetics3",
    "t_alien_faction_npc"
@@ -7704,6 +11742,16 @@ window.DESYNCED_DATA = [
    "seconds": 1.0
   },
   "size": "Foundation",
+  "stats": [
+   [
+    "Durability",
+    "1"
+   ],
+   [
+    "Movement Speed Increase",
+    "200%"
+   ]
+  ],
   "techs": [
    "t_research2"
   ]
@@ -7741,6 +11789,28 @@ window.DESYNCED_DATA = [
    "Medium": 1,
    "Small": 1
   },
+  "stats": [
+   [
+    "Durability",
+    "550"
+   ],
+   [
+    "Visibility Range",
+    "15"
+   ],
+   [
+    "Movement Speed",
+    "3"
+   ],
+   [
+    "Power Usage",
+    "15"
+   ],
+   [
+    "Slot Type",
+    "garage"
+   ]
+  ],
   "techs": [
    "t_robotics2"
   ]
@@ -7762,6 +11832,16 @@ window.DESYNCED_DATA = [
    "seconds": 2.0
   },
   "size": "Foundation",
+  "stats": [
+   [
+    "Durability",
+    "100"
+   ],
+   [
+    "Movement Speed Increase",
+    "150%"
+   ]
+  ],
   "techs": [
    "t_human_defense1",
    "t_human_faction_npc"
@@ -7796,7 +11876,29 @@ window.DESYNCED_DATA = [
   "size": "Unit",
   "slots": {
    "storage": 2
-  }
+  },
+  "stats": [
+   [
+    "Durability",
+    "50"
+   ],
+   [
+    "Visibility Range",
+    "15"
+   ],
+   [
+    "Movement Speed",
+    "3"
+   ],
+   [
+    "Power Usage",
+    "25"
+   ],
+   [
+    "Slot Type",
+    "garage"
+   ]
+  ]
  },
  {
   "builtin": [
@@ -7819,7 +11921,29 @@ window.DESYNCED_DATA = [
   "sockets": {
    "Internal": 1,
    "Medium": 1
-  }
+  },
+  "stats": [
+   [
+    "Durability",
+    "1000"
+   ],
+   [
+    "Visibility Range",
+    "15"
+   ],
+   [
+    "Movement Speed",
+    "4"
+   ],
+   [
+    "Power Usage",
+    "75"
+   ],
+   [
+    "Slot Type",
+    "garage"
+   ]
+  ]
  },
  {
   "builtin": [
@@ -7855,6 +11979,24 @@ window.DESYNCED_DATA = [
    "Internal": 2,
    "Small": 1
   },
+  "stats": [
+   [
+    "Durability",
+    "800"
+   ],
+   [
+    "Visibility Range",
+    "15"
+   ],
+   [
+    "Movement Speed",
+    "4"
+   ],
+   [
+    "Slot Type",
+    "garage"
+   ]
+  ],
   "techs": [
    "t_anomaly_heart"
   ]
@@ -7893,6 +12035,28 @@ window.DESYNCED_DATA = [
   "sockets": {
    "Internal": 2
   },
+  "stats": [
+   [
+    "Durability",
+    "350"
+   ],
+   [
+    "Visibility Range",
+    "8"
+   ],
+   [
+    "Movement Speed",
+    "5"
+   ],
+   [
+    "Power Usage",
+    "10"
+   ],
+   [
+    "Slot Type",
+    "garage"
+   ]
+  ],
   "techs": [
    "t_anomaly_heart"
   ]
@@ -7930,6 +12094,28 @@ window.DESYNCED_DATA = [
   "sockets": {
    "Internal": 2
   },
+  "stats": [
+   [
+    "Durability",
+    "400"
+   ],
+   [
+    "Visibility Range",
+    "15"
+   ],
+   [
+    "Movement Speed",
+    "4"
+   ],
+   [
+    "Power Usage",
+    "50"
+   ],
+   [
+    "Slot Type",
+    "garage"
+   ]
+  ],
   "techs": [
    "t_human_defense1",
    "t_human_faction_npc"
@@ -7967,6 +12153,28 @@ window.DESYNCED_DATA = [
   "sockets": {
    "Internal": 2
   },
+  "stats": [
+   [
+    "Durability",
+    "800"
+   ],
+   [
+    "Visibility Range",
+    "20"
+   ],
+   [
+    "Movement Speed",
+    "2"
+   ],
+   [
+    "Power Usage",
+    "50"
+   ],
+   [
+    "Slot Type",
+    "garage"
+   ]
+  ],
   "techs": [
    "t_human_faction_npc",
    "t_human_industry3"
@@ -8000,6 +12208,20 @@ window.DESYNCED_DATA = [
   "sockets": {
    "Internal": 3
   },
+  "stats": [
+   [
+    "Durability",
+    "1"
+   ],
+   [
+    "Visibility Range",
+    "15"
+   ],
+   [
+    "Power Usage",
+    "25"
+   ]
+  ],
   "techs": [
    "t_power11"
   ]
@@ -8037,6 +12259,16 @@ window.DESYNCED_DATA = [
   "sockets": {
    "Internal": 1
   },
+  "stats": [
+   [
+    "Durability",
+    "600"
+   ],
+   [
+    "Visibility Range",
+    "10"
+   ]
+  ],
   "techs": [
    "t_robots_virus_bug_attacks"
   ]
@@ -8073,6 +12305,28 @@ window.DESYNCED_DATA = [
    "Internal": 2,
    "Large": 1
   },
+  "stats": [
+   [
+    "Durability",
+    "1400"
+   ],
+   [
+    "Visibility Range",
+    "15"
+   ],
+   [
+    "Movement Speed",
+    "4"
+   ],
+   [
+    "Power Usage",
+    "50"
+   ],
+   [
+    "Slot Type",
+    "garage"
+   ]
+  ],
   "techs": [
    "t_human_defense3",
    "t_human_faction_npc"
@@ -8110,6 +12364,28 @@ window.DESYNCED_DATA = [
    "Internal": 1,
    "Small": 1
   },
+  "stats": [
+   [
+    "Durability",
+    "150"
+   ],
+   [
+    "Visibility Range",
+    "15"
+   ],
+   [
+    "Movement Speed",
+    "5"
+   ],
+   [
+    "Power Usage",
+    "50"
+   ],
+   [
+    "Slot Type",
+    "garage"
+   ]
+  ],
   "techs": [
    "t_human_faction_npc",
    "t_human_industry1"
@@ -8134,6 +12410,16 @@ window.DESYNCED_DATA = [
    "seconds": 1.0
   },
   "size": "Foundation",
+  "stats": [
+   [
+    "Durability",
+    "1"
+   ],
+   [
+    "Movement Speed Increase",
+    "200%"
+   ]
+  ],
   "techs": [
    "t_structures5"
   ]
@@ -8168,6 +12454,24 @@ window.DESYNCED_DATA = [
   "sockets": {
    "Internal": 2
   },
+  "stats": [
+   [
+    "Durability",
+    "200"
+   ],
+   [
+    "Visibility Range",
+    "15"
+   ],
+   [
+    "Movement Speed",
+    "3"
+   ],
+   [
+    "Slot Type",
+    "bughole"
+   ]
+  ],
   "techs": [
    "t_robots_virus_bug_attacks"
   ]
@@ -8204,6 +12508,28 @@ window.DESYNCED_DATA = [
    "Internal": 4,
    "Medium": 1
   },
+  "stats": [
+   [
+    "Durability",
+    "600"
+   ],
+   [
+    "Visibility Range",
+    "15"
+   ],
+   [
+    "Movement Speed",
+    "5"
+   ],
+   [
+    "Power Usage",
+    "10"
+   ],
+   [
+    "Slot Type",
+    "garage"
+   ]
+  ],
   "techs": [
    "t_robotics3"
   ]
@@ -8242,6 +12568,32 @@ window.DESYNCED_DATA = [
   "sockets": {
    "Internal": 2
   },
+  "stats": [
+   [
+    "Durability",
+    "5"
+   ],
+   [
+    "Visibility Range",
+    "5"
+   ],
+   [
+    "Drone Range",
+    "6"
+   ],
+   [
+    "Movement Speed",
+    "3"
+   ],
+   [
+    "Power Usage",
+    "5"
+   ],
+   [
+    "Slot Type",
+    "drone"
+   ]
+  ],
   "techs": [
    "t_adv_drones"
   ]
@@ -8278,6 +12630,32 @@ window.DESYNCED_DATA = [
   "sockets": {
    "Internal": 1
   },
+  "stats": [
+   [
+    "Durability",
+    "200"
+   ],
+   [
+    "Visibility Range",
+    "15"
+   ],
+   [
+    "Movement Speed",
+    "3"
+   ],
+   [
+    "Component Efficiency",
+    "150%"
+   ],
+   [
+    "Power Usage",
+    "50"
+   ],
+   [
+    "Slot Type",
+    "garage"
+   ]
+  ],
   "techs": [
    "t_human_faction_npc",
    "t_human_industry1"
@@ -8316,6 +12694,20 @@ window.DESYNCED_DATA = [
   "sockets": {
    "Internal": 1
   },
+  "stats": [
+   [
+    "Durability",
+    "4000"
+   ],
+   [
+    "Visibility Range",
+    "20"
+   ],
+   [
+    "Power Usage",
+    "250"
+   ]
+  ],
   "techs": [
    "t_alien_energetics3",
    "t_alien_faction_npc"
@@ -8351,6 +12743,24 @@ window.DESYNCED_DATA = [
   "sockets": {
    "Internal": 2
   },
+  "stats": [
+   [
+    "Durability",
+    "250"
+   ],
+   [
+    "Visibility Range",
+    "15"
+   ],
+   [
+    "Movement Speed",
+    "2"
+   ],
+   [
+    "Slot Type",
+    "bughole"
+   ]
+  ],
   "techs": [
    "t_robots_virus_bug_attacks"
   ]
@@ -8391,6 +12801,32 @@ window.DESYNCED_DATA = [
    "Internal": 4,
    "Small": 1
   },
+  "stats": [
+   [
+    "Durability",
+    "1800"
+   ],
+   [
+    "Visibility Range",
+    "15"
+   ],
+   [
+    "Movement Speed",
+    "6"
+   ],
+   [
+    "Component Efficiency",
+    "400%"
+   ],
+   [
+    "Power Usage",
+    "10"
+   ],
+   [
+    "Slot Type",
+    "garage"
+   ]
+  ],
   "techs": [
    "t_robotics4"
   ]
@@ -8431,6 +12867,32 @@ window.DESYNCED_DATA = [
    "Internal": 4,
    "Small": 1
   },
+  "stats": [
+   [
+    "Durability",
+    "1800"
+   ],
+   [
+    "Visibility Range",
+    "15"
+   ],
+   [
+    "Movement Speed",
+    "10"
+   ],
+   [
+    "Component Efficiency",
+    "300%"
+   ],
+   [
+    "Power Usage",
+    "10"
+   ],
+   [
+    "Slot Type",
+    "garage"
+   ]
+  ],
   "techs": [
    "t_robotics4"
   ]
@@ -8469,6 +12931,20 @@ window.DESYNCED_DATA = [
   "sockets": {
    "Internal": 2
   },
+  "stats": [
+   [
+    "Durability",
+    "500"
+   ],
+   [
+    "Visibility Range",
+    "40"
+   ],
+   [
+    "Power Usage",
+    "50"
+   ]
+  ],
   "techs": [
    "t_human_comm2",
    "t_human_faction_npc"
@@ -8504,6 +12980,16 @@ window.DESYNCED_DATA = [
   "sockets": {
    "Internal": 1
   },
+  "stats": [
+   [
+    "Durability",
+    "700"
+   ],
+   [
+    "Visibility Range",
+    "15"
+   ]
+  ],
   "techs": [
    "t_alien_faction_npc",
    "t_alien_feeder",
@@ -8535,6 +13021,28 @@ window.DESYNCED_DATA = [
    "anomaly": 2,
    "storage": 2
   },
+  "stats": [
+   [
+    "Durability",
+    "50"
+   ],
+   [
+    "Visibility Range",
+    "25"
+   ],
+   [
+    "Drone Range",
+    "20"
+   ],
+   [
+    "Movement Speed",
+    "10"
+   ],
+   [
+    "Slot Type",
+    "drone"
+   ]
+  ],
   "techs": [
    "t_alien_faction_npc",
    "t_alien_production3"
@@ -8572,6 +13080,16 @@ window.DESYNCED_DATA = [
   "sockets": {
    "Internal": 1
   },
+  "stats": [
+   [
+    "Durability",
+    "700"
+   ],
+   [
+    "Visibility Range",
+    "15"
+   ]
+  ],
   "techs": [
    "t_alien_command2",
    "t_alien_faction_npc"
@@ -8610,6 +13128,24 @@ window.DESYNCED_DATA = [
   "sockets": {
    "Internal": 1
   },
+  "stats": [
+   [
+    "Durability",
+    "2000"
+   ],
+   [
+    "Visibility Range",
+    "20"
+   ],
+   [
+    "Movement Speed",
+    "5"
+   ],
+   [
+    "Slot Type",
+    "garage"
+   ]
+  ],
   "techs": [
    "t_alien_energetics2",
    "t_alien_faction_npc"
@@ -8649,6 +13185,24 @@ window.DESYNCED_DATA = [
    "Internal": 1,
    "Medium": 1
   },
+  "stats": [
+   [
+    "Durability",
+    "1600"
+   ],
+   [
+    "Visibility Range",
+    "20"
+   ],
+   [
+    "Movement Speed",
+    "4"
+   ],
+   [
+    "Slot Type",
+    "garage"
+   ]
+  ],
   "techs": [
    "t_alien_energetics2",
    "t_alien_faction_npc"
@@ -8685,6 +13239,16 @@ window.DESYNCED_DATA = [
   "sockets": {
    "Internal": 2
   },
+  "stats": [
+   [
+    "Durability",
+    "2000"
+   ],
+   [
+    "Visibility Range",
+    "30"
+   ]
+  ],
   "techs": [
    "t_particle_forge"
   ]
@@ -8708,6 +13272,16 @@ window.DESYNCED_DATA = [
    "seconds": 1.0
   },
   "size": "Foundation",
+  "stats": [
+   [
+    "Durability",
+    "1"
+   ],
+   [
+    "Movement Speed Increase",
+    "150%"
+   ]
+  ],
   "techs": [
    "t_extractor"
   ]
@@ -8768,6 +13342,16 @@ window.DESYNCED_DATA = [
   "sockets": {
    "Internal": 1
   },
+  "stats": [
+   [
+    "Durability",
+    "800"
+   ],
+   [
+    "Visibility Range",
+    "15"
+   ]
+  ],
   "techs": [
    "t_alien_faction_npc",
    "t_alien_feeder"
@@ -8829,6 +13413,16 @@ window.DESYNCED_DATA = [
   "sockets": {
    "Internal": 1
   },
+  "stats": [
+   [
+    "Durability",
+    "500"
+   ],
+   [
+    "Visibility Range",
+    "15"
+   ]
+  ],
   "techs": [
    "t_human_defense3",
    "t_human_faction_npc"
@@ -8852,6 +13446,16 @@ window.DESYNCED_DATA = [
    "seconds": 1.0
   },
   "size": "Foundation",
+  "stats": [
+   [
+    "Durability",
+    "1"
+   ],
+   [
+    "Movement Speed Increase",
+    "175%"
+   ]
+  ],
   "techs": [
    "t_human_comm2",
    "t_human_faction_npc"
@@ -8890,6 +13494,16 @@ window.DESYNCED_DATA = [
   "sockets": {
    "Internal": 1
   },
+  "stats": [
+   [
+    "Durability",
+    "500"
+   ],
+   [
+    "Visibility Range",
+    "15"
+   ]
+  ],
   "techs": [
    "t_alien_faction_npc",
    "t_alien_feeder"
@@ -8928,6 +13542,24 @@ window.DESYNCED_DATA = [
   "sockets": {
    "Internal": 2
   },
+  "stats": [
+   [
+    "Durability",
+    "1400"
+   ],
+   [
+    "Visibility Range",
+    "15"
+   ],
+   [
+    "Movement Speed",
+    "3"
+   ],
+   [
+    "Slot Type",
+    "bughole"
+   ]
+  ],
   "techs": [
    "t_robots_virus_bug_attacks"
   ]
@@ -8962,6 +13594,16 @@ window.DESYNCED_DATA = [
   "sockets": {
    "Internal": 4
   },
+  "stats": [
+   [
+    "Durability",
+    "3000"
+   ],
+   [
+    "Visibility Range",
+    "30"
+   ]
+  ],
   "techs": [
    "t_research1"
   ]
@@ -8984,6 +13626,16 @@ window.DESYNCED_DATA = [
    "seconds": 1.0
   },
   "size": "Foundation",
+  "stats": [
+   [
+    "Durability",
+    "1"
+   ],
+   [
+    "Movement Speed Increase",
+    "175%"
+   ]
+  ],
   "techs": [
    "t_human_comm1",
    "t_human_faction_npc"
@@ -9018,6 +13670,20 @@ window.DESYNCED_DATA = [
   "sockets": {
    "Internal": 2
   },
+  "stats": [
+   [
+    "Durability",
+    "500"
+   ],
+   [
+    "Visibility Range",
+    "15"
+   ],
+   [
+    "Power Usage",
+    "50"
+   ]
+  ],
   "techs": [
    "t_human_faction_npc",
    "t_human_industry1"
@@ -9056,6 +13722,16 @@ window.DESYNCED_DATA = [
   "sockets": {
    "Internal": 1
   },
+  "stats": [
+   [
+    "Durability",
+    "800"
+   ],
+   [
+    "Visibility Range",
+    "15"
+   ]
+  ],
   "techs": [
    "t_alien_faction_npc",
    "t_alien_production2"
@@ -9093,6 +13769,28 @@ window.DESYNCED_DATA = [
    "Internal": 2,
    "Large": 1
   },
+  "stats": [
+   [
+    "Durability",
+    "700"
+   ],
+   [
+    "Visibility Range",
+    "15"
+   ],
+   [
+    "Movement Speed",
+    "2"
+   ],
+   [
+    "Power Usage",
+    "15"
+   ],
+   [
+    "Slot Type",
+    "garage"
+   ]
+  ],
   "techs": [
    "t_research2"
   ]
@@ -9129,6 +13827,28 @@ window.DESYNCED_DATA = [
   "sockets": {
    "Internal": 4
   },
+  "stats": [
+   [
+    "Durability",
+    "500"
+   ],
+   [
+    "Visibility Range",
+    "10"
+   ],
+   [
+    "Movement Speed",
+    "5"
+   ],
+   [
+    "Power Usage",
+    "75"
+   ],
+   [
+    "Slot Type",
+    "garage"
+   ]
+  ],
   "techs": [
    "t_human_defense2",
    "t_human_faction_npc",
@@ -9160,6 +13880,28 @@ window.DESYNCED_DATA = [
   "slots": {
    "storage": 1
   },
+  "stats": [
+   [
+    "Durability",
+    "5"
+   ],
+   [
+    "Visibility Range",
+    "5"
+   ],
+   [
+    "Movement Speed",
+    "3"
+   ],
+   [
+    "Power Usage",
+    "10"
+   ],
+   [
+    "Slot Type",
+    "garage"
+   ]
+  ],
   "techs": [
    "t_robot_tech_basic",
    "t_robots_ai"
@@ -9197,6 +13939,16 @@ window.DESYNCED_DATA = [
    "Internal": 2,
    "Small": 1
   },
+  "stats": [
+   [
+    "Durability",
+    "100"
+   ],
+   [
+    "Slot Type",
+    "satellite"
+   ]
+  ],
   "techs": [
    "t_satellites"
   ]
@@ -9231,7 +13983,25 @@ window.DESYNCED_DATA = [
   },
   "sockets": {
    "Internal": 2
-  }
+  },
+  "stats": [
+   [
+    "Durability",
+    "300"
+   ],
+   [
+    "Visibility Range",
+    "15"
+   ],
+   [
+    "Movement Speed",
+    "2"
+   ],
+   [
+    "Slot Type",
+    "bughole"
+   ]
+  ]
  },
  {
   "builtin": [
@@ -9262,6 +14032,20 @@ window.DESYNCED_DATA = [
   "sockets": {
    "Internal": 2
   },
+  "stats": [
+   [
+    "Durability",
+    "500"
+   ],
+   [
+    "Visibility Range",
+    "15"
+   ],
+   [
+    "Power Usage",
+    "50"
+   ]
+  ],
   "techs": [
    "t_human_comm1",
    "t_human_faction_npc",
@@ -9300,6 +14084,28 @@ window.DESYNCED_DATA = [
    "Internal": 3,
    "Small": 1
   },
+  "stats": [
+   [
+    "Durability",
+    "250"
+   ],
+   [
+    "Visibility Range",
+    "10"
+   ],
+   [
+    "Movement Speed",
+    "4"
+   ],
+   [
+    "Power Usage",
+    "10"
+   ],
+   [
+    "Slot Type",
+    "garage"
+   ]
+  ],
   "techs": [
    "t_robotics3"
   ]
@@ -9324,7 +14130,25 @@ window.DESYNCED_DATA = [
   },
   "sockets": {
    "Internal": 2
-  }
+  },
+  "stats": [
+   [
+    "Durability",
+    "6000"
+   ],
+   [
+    "Visibility Range",
+    "15"
+   ],
+   [
+    "Movement Speed",
+    "7"
+   ],
+   [
+    "Slot Type",
+    "bughole"
+   ]
+  ]
  },
  {
   "builtin": [
@@ -9359,6 +14183,16 @@ window.DESYNCED_DATA = [
   "sockets": {
    "Internal": 1
   },
+  "stats": [
+   [
+    "Durability",
+    "300"
+   ],
+   [
+    "Visibility Range",
+    "30"
+   ]
+  ],
   "techs": [
    "t_alien_command2",
    "t_alien_faction_npc"
@@ -9400,6 +14234,24 @@ window.DESYNCED_DATA = [
   "sockets": {
    "Internal": 1
   },
+  "stats": [
+   [
+    "Durability",
+    "3000"
+   ],
+   [
+    "Visibility Range",
+    "25"
+   ],
+   [
+    "Movement Speed",
+    "2"
+   ],
+   [
+    "Slot Type",
+    "garage"
+   ]
+  ],
   "techs": [
    "t_alien_energetics2",
    "t_alien_faction_npc"
@@ -9425,7 +14277,25 @@ window.DESYNCED_DATA = [
   },
   "sockets": {
    "Internal": 2
-  }
+  },
+  "stats": [
+   [
+    "Durability",
+    "350"
+   ],
+   [
+    "Visibility Range",
+    "15"
+   ],
+   [
+    "Movement Speed",
+    "2"
+   ],
+   [
+    "Slot Type",
+    "bughole"
+   ]
+  ]
  },
  {
   "category": "bot",
@@ -9455,6 +14325,24 @@ window.DESYNCED_DATA = [
   "sockets": {
    "Internal": 1
   },
+  "stats": [
+   [
+    "Durability",
+    "80"
+   ],
+   [
+    "Visibility Range",
+    "15"
+   ],
+   [
+    "Movement Speed",
+    "8"
+   ],
+   [
+    "Slot Type",
+    "garage"
+   ]
+  ],
   "techs": [
    "t_human_comm3",
    "t_human_faction_npc"
@@ -9492,6 +14380,28 @@ window.DESYNCED_DATA = [
   "sockets": {
    "Internal": 1
   },
+  "stats": [
+   [
+    "Durability",
+    "120"
+   ],
+   [
+    "Visibility Range",
+    "15"
+   ],
+   [
+    "Movement Speed",
+    "4"
+   ],
+   [
+    "Power Usage",
+    "10"
+   ],
+   [
+    "Slot Type",
+    "garage"
+   ]
+  ],
   "techs": [
    "t_shuttles"
   ]
@@ -9530,6 +14440,24 @@ window.DESYNCED_DATA = [
    "Internal": 1,
    "Small": 1
   },
+  "stats": [
+   [
+    "Durability",
+    "1000"
+   ],
+   [
+    "Visibility Range",
+    "20"
+   ],
+   [
+    "Movement Speed",
+    "5"
+   ],
+   [
+    "Slot Type",
+    "garage"
+   ]
+  ],
   "techs": [
    "t_exoskeletons"
   ]
@@ -9567,6 +14495,16 @@ window.DESYNCED_DATA = [
    "Internal": 2,
    "Small": 1
   },
+  "stats": [
+   [
+    "Durability",
+    "50"
+   ],
+   [
+    "Slot Type",
+    "satellite"
+   ]
+  ],
   "techs": [
    "t_human_comm3"
   ]
@@ -9602,6 +14540,16 @@ window.DESYNCED_DATA = [
   "sockets": {
    "Internal": 1
   },
+  "stats": [
+   [
+    "Durability",
+    "800"
+   ],
+   [
+    "Visibility Range",
+    "15"
+   ]
+  ],
   "techs": [
    "t_alien_faction_npc",
    "t_alien_producer"
@@ -9639,6 +14587,20 @@ window.DESYNCED_DATA = [
   "sockets": {
    "Internal": 2
   },
+  "stats": [
+   [
+    "Durability",
+    "800"
+   ],
+   [
+    "Visibility Range",
+    "15"
+   ],
+   [
+    "Power Usage",
+    "50"
+   ]
+  ],
   "techs": [
    "t_human_comm3",
    "t_human_faction_npc"
@@ -9669,6 +14631,16 @@ window.DESYNCED_DATA = [
   "sockets": {
    "Internal": 2
   },
+  "stats": [
+   [
+    "Durability",
+    "100"
+   ],
+   [
+    "Visibility Range",
+    "10"
+   ]
+  ],
   "techs": [
    "t_storage4"
   ]
@@ -9698,6 +14670,16 @@ window.DESYNCED_DATA = [
   "sockets": {
    "Internal": 2
   },
+  "stats": [
+   [
+    "Durability",
+    "400"
+   ],
+   [
+    "Visibility Range",
+    "15"
+   ]
+  ],
   "techs": [
    "t_storage2"
   ]
@@ -9727,6 +14709,16 @@ window.DESYNCED_DATA = [
   "sockets": {
    "Internal": 2
   },
+  "stats": [
+   [
+    "Durability",
+    "100"
+   ],
+   [
+    "Visibility Range",
+    "10"
+   ]
+  ],
   "techs": [
    "t_robot_tech_basic",
    "t_robots_ai"
@@ -9763,6 +14755,16 @@ window.DESYNCED_DATA = [
   "sockets": {
    "Internal": 1
   },
+  "stats": [
+   [
+    "Durability",
+    "700"
+   ],
+   [
+    "Visibility Range",
+    "10"
+   ]
+  ],
   "techs": [
    "t_alien_faction_npc",
    "t_alien_production2"
@@ -9802,6 +14804,16 @@ window.DESYNCED_DATA = [
    "Internal": 4,
    "Large": 1
   },
+  "stats": [
+   [
+    "Durability",
+    "1000"
+   ],
+   [
+    "Visibility Range",
+    "15"
+   ]
+  ],
   "techs": [
    "t_alien_command2",
    "t_alien_faction_npc"
@@ -9839,6 +14851,28 @@ window.DESYNCED_DATA = [
    "Internal": 1,
    "Medium": 1
   },
+  "stats": [
+   [
+    "Durability",
+    "700"
+   ],
+   [
+    "Visibility Range",
+    "15"
+   ],
+   [
+    "Movement Speed",
+    "4"
+   ],
+   [
+    "Power Usage",
+    "75"
+   ],
+   [
+    "Slot Type",
+    "garage"
+   ]
+  ],
   "techs": [
    "t_human_defense2",
    "t_human_faction_npc"
@@ -9876,6 +14910,20 @@ window.DESYNCED_DATA = [
   "sockets": {
    "Internal": 1
   },
+  "stats": [
+   [
+    "Durability",
+    "700"
+   ],
+   [
+    "Visibility Range",
+    "20"
+   ],
+   [
+    "Power Usage",
+    "100"
+   ]
+  ],
   "techs": [
    "t_alien_faction_npc",
    "t_alien_production3"
@@ -9912,6 +14960,32 @@ window.DESYNCED_DATA = [
   "sockets": {
    "Internal": 2
   },
+  "stats": [
+   [
+    "Durability",
+    "5"
+   ],
+   [
+    "Visibility Range",
+    "5"
+   ],
+   [
+    "Drone Range",
+    "20"
+   ],
+   [
+    "Movement Speed",
+    "6"
+   ],
+   [
+    "Power Usage",
+    "5"
+   ],
+   [
+    "Slot Type",
+    "drone"
+   ]
+  ],
   "techs": [
    "t_adv_drones"
   ]
@@ -9947,6 +15021,28 @@ window.DESYNCED_DATA = [
   "sockets": {
    "Internal": 3
   },
+  "stats": [
+   [
+    "Durability",
+    "100"
+   ],
+   [
+    "Visibility Range",
+    "10"
+   ],
+   [
+    "Movement Speed",
+    "6"
+   ],
+   [
+    "Power Usage",
+    "15"
+   ],
+   [
+    "Slot Type",
+    "garage"
+   ]
+  ],
   "techs": [
    "t_robotics2"
   ]
@@ -9982,7 +15078,25 @@ window.DESYNCED_DATA = [
   },
   "sockets": {
    "Internal": 2
-  }
+  },
+  "stats": [
+   [
+    "Durability",
+    "14"
+   ],
+   [
+    "Visibility Range",
+    "15"
+   ],
+   [
+    "Movement Speed",
+    "3"
+   ],
+   [
+    "Slot Type",
+    "bughole"
+   ]
+  ]
  },
  {
   "builtin": [
@@ -10005,7 +15119,25 @@ window.DESYNCED_DATA = [
   },
   "sockets": {
    "Internal": 2
-  }
+  },
+  "stats": [
+   [
+    "Durability",
+    "80"
+   ],
+   [
+    "Visibility Range",
+    "15"
+   ],
+   [
+    "Movement Speed",
+    "4"
+   ],
+   [
+    "Slot Type",
+    "bughole"
+   ]
+  ]
  },
  {
   "builtin": [
@@ -10039,6 +15171,28 @@ window.DESYNCED_DATA = [
    "Internal": 2,
    "Small": 2
   },
+  "stats": [
+   [
+    "Durability",
+    "250"
+   ],
+   [
+    "Visibility Range",
+    "10"
+   ],
+   [
+    "Movement Speed",
+    "3"
+   ],
+   [
+    "Power Usage",
+    "15"
+   ],
+   [
+    "Slot Type",
+    "garage"
+   ]
+  ],
   "techs": [
    "t_robotics0"
   ]
@@ -10073,6 +15227,20 @@ window.DESYNCED_DATA = [
   "sockets": {
    "Internal": 2
   },
+  "stats": [
+   [
+    "Durability",
+    "800"
+   ],
+   [
+    "Visibility Range",
+    "15"
+   ],
+   [
+    "Power Usage",
+    "50"
+   ]
+  ],
   "techs": [
    "t_human_defense2",
    "t_human_faction_npc"
@@ -10097,6 +15265,12 @@ window.DESYNCED_DATA = [
    "seconds": 8.0
   },
   "size": "Wall",
+  "stats": [
+   [
+    "Durability",
+    "1000"
+   ]
+  ],
   "techs": [
    "t_robots_virus_vaccine"
   ]
@@ -10120,6 +15294,12 @@ window.DESYNCED_DATA = [
    "seconds": 8.0
   },
   "size": "Wall",
+  "stats": [
+   [
+    "Durability",
+    "150"
+   ]
+  ],
   "techs": [
    "t_robot_tech_basic",
    "t_robots_ai"
@@ -10154,6 +15334,20 @@ window.DESYNCED_DATA = [
   "sockets": {
    "Internal": 1
   },
+  "stats": [
+   [
+    "Durability",
+    "600"
+   ],
+   [
+    "Visibility Range",
+    "20"
+   ],
+   [
+    "Power Usage",
+    "25"
+   ]
+  ],
   "techs": [
    "t_human_faction_npc",
    "t_human_industry1"
@@ -10189,7 +15383,25 @@ window.DESYNCED_DATA = [
   },
   "sockets": {
    "Internal": 2
-  }
+  },
+  "stats": [
+   [
+    "Durability",
+    "100"
+   ],
+   [
+    "Visibility Range",
+    "15"
+   ],
+   [
+    "Movement Speed",
+    "3"
+   ],
+   [
+    "Slot Type",
+    "bughole"
+   ]
+  ]
  },
  {
   "category": "other",
@@ -10209,6 +15421,16 @@ window.DESYNCED_DATA = [
    "seconds": 1.0
   },
   "size": "Foundation",
+  "stats": [
+   [
+    "Durability",
+    "1"
+   ],
+   [
+    "Movement Speed Increase",
+    "175%"
+   ]
+  ],
   "techs": [
    "t_human_comm1",
    "t_human_faction_npc"
@@ -10247,6 +15469,28 @@ window.DESYNCED_DATA = [
    "Internal": 2,
    "Small": 1
   },
+  "stats": [
+   [
+    "Durability",
+    "150"
+   ],
+   [
+    "Visibility Range",
+    "10"
+   ],
+   [
+    "Movement Speed",
+    "2"
+   ],
+   [
+    "Power Usage",
+    "10"
+   ],
+   [
+    "Slot Type",
+    "garage"
+   ]
+  ],
   "techs": [
    "t_robot_tech_basic",
    "t_robots_ai"
@@ -10270,6 +15514,16 @@ window.DESYNCED_DATA = [
    "seconds": 1.0
   },
   "size": "Foundation",
+  "stats": [
+   [
+    "Durability",
+    "1"
+   ],
+   [
+    "Movement Speed Increase",
+    "175%"
+   ]
+  ],
   "techs": [
    "t_human_comm1",
    "t_human_faction_npc"

@@ -171,6 +171,9 @@
   .prow { display: grid; grid-template-columns: 260px 1fr; gap: 12px; align-items: start; padding: 5px 0; border-bottom: 1px solid #ffffff0d; }
   .prow .outs { display: flex; flex-wrap: wrap; gap: 4px; padding-top: 2px; }
   .chip.txt { padding: 5px 10px; cursor: default; }   /* text-only chips: sockets and storage */
+  .chip.stat .sk { color: var(--muted); margin-right: 6px; }   /* stats: label muted, value plain; key stats highlighted */
+  .chip.stat b { color: var(--text); }
+  .chip.stat.key b { color: var(--glow); }
   .chip.txt:hover { border-color: var(--line); }
   /* Behaviours tab */
   #subs.typerow { flex-wrap: wrap; }
@@ -463,6 +466,7 @@ function renderPanel() {
     ${e.desc ? `<p class="desc">${rich(e.desc)}</p>` : ""}
     ${(e.techs || []).length ? `<div class="techs">Unlocked by: ${e.techs.map(t => `<span class="tlink" data-tech-link="${t}">${esc(techById[t].name)} <span style="color:var(--muted)">· ${esc(techById[t].category)}</span></span>`).join("")}</div>` : ""}
     </div><img class="ico bigimg" src="${iconOf(id)}" alt="${esc(e.name)}"></div>
+    ${typeof statsInfo === "function" ? statsInfo(id) : ""}
     ${typeof frameInfo === "function" ? frameInfo(id) : ""}
     ${hasTotals ? `<h3>Base resources per 1 ${esc(e.name)}</h3><div class="chips">${Object.entries(totals).sort((a, b) => b[1] - a[1]).map(([k, n]) => `<span class="chip" data-id="${esc(k)}"><img class="ico" src="${iconOf(k)}" alt=""><b>${fmt(n)}×</b>${esc(nameOf(k))}</span>`).join("")}</div>` : ""}
     ${typeof simInfo === "function" ? simInfo(id) : ""}
@@ -608,6 +612,15 @@ function simRender() {
   $("#list").innerHTML = html;
 }
 // right-side panel, bots & buildings: component sockets (by size only), storage/special slots, built-in parts
+// right-side panel, components / bots / buildings: the same stats as the game's hover tooltip (base values, no boosts)
+const KEY_STATS = new Set(["DPS", "Damage", "Durability", "Repair/sec", "Power Production", "Power Production (daylight)", "Power Storage"]);
+function statsInfo(id) {
+  const st = byId[id]?.stats;
+  if (!st?.length) return "";
+  return `<h3>Stats</h3><div class="chips">${st.map(([k, v]) =>
+    `<span class="chip txt stat${KEY_STATS.has(k) ? " key" : ""}"><span class="sk">${esc(k)}</span><b>${esc(v)}</b></span>`).join("")}</div>`;
+}
+
 const SOCKET_ORDER = ["Small", "Medium", "Large", "Internal"];
 const SLOT_LABEL = { storage: "Storage", anomaly: "Anomaly", gas: "Gas", virus: "Virus", garage: "Garage (bot bay)", bughole: "Bug hole" };
 function frameInfo(id) {

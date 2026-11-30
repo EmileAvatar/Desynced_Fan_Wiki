@@ -17,6 +17,7 @@ Defaults assume this layout:
 import argparse
 import json
 import os
+import re
 import shutil
 import sys
 
@@ -84,6 +85,101 @@ def main():
 
     entries = {}
 
+    # ---- stats, exactly as the game's own hover tooltip shows them (ui/DefinitionTooltip.lua) ----
+    # Base values (no boosts). Note Lua truthiness: 0 counts as "set", so test for None, not falsiness.
+    def lua_or(*vals):
+        return next((v for v in vals if v is not None and v is not False), None)
+
+    def num(v):
+        return str(int(v)) if float(v).is_integer() else f"{v:g}"
+
+    def drop0(s):  # the game strips ".0" (gsub("%.0", ""))
+        return s.replace(".0", "")
+
+    # data.damage_names lives in data/utilities.lua, which the loader doesn't run: read the small table from the text
+    damage_names = {}
+    with open(os.path.join(GAME_DATA, "data", "utilities.lua"), encoding="utf-8") as uf:
+        block = re.search(r"data\.damage_names\s*=\s*\{(.*?)\}", uf.read(), re.S)
+        if block:
+            damage_names = dict(re.findall(r"(\w+)\s*=\s*\"([^\"]*)\"", block.group(1)))
+
+    def game_stats(obj):
+        st = []
+
+        def stat(name, value):
+            st.append([name, str(value)])
+
+        if obj["attachment_size"] or tbl(obj["registers"]) or obj["get_ui"]:  # component stats
+            rng = lua_or(obj["range"], obj["attack_radius"], obj["trigger_radius"], obj["transfer_radius"], obj["terraforming_range"])
+            ct = obj["charge_time"]
+            if rng is not None:
+                stat("Range", num(rng))
+            if obj["minimum_range"] and obj["minimum_range"] > 0:
+                stat("Min. Range", num(obj["minimum_range"]))
+            if ct and obj["repair"] is not None:
+                stat("Repair/sec", drop0(f"{obj['repair'] * TICKS_PER_SECOND / ct:.1f}"))
+            if ct and obj["shoot_speed"] is not None and obj["damage"] is not None:
+                stat("DPS", f"{obj['damage'] * TICKS_PER_SECOND / ct:.0f}")
+            if obj["damage_type"]:
+                stat("Damage Type", damage_names.get(str(obj["damage_type"]), str(obj["damage_type"])))
+            if obj["blast"] is not None:
+                stat("Blast Radius", num(obj["blast"]))
+            if obj["shoot_target"]:
+                t = str(obj["shoot_target"])
+                stat("Targeting", "Ground Only" if t == "ground" else "Air Only" if t == "air" else "Air/Ground")
+            if ct:
+                stat("Charge Time", drop0(f"{ct / TICKS_PER_SECOND:.1f}") + "s")
+            if obj["damage"] is not None:
+                stat("Damage", num(obj["damage"]))
+                stat("Attack Pattern", "Blast" if obj["blast"] is not None else "Beam" if obj["beam_range"] is not None
+                     else "Pulse" if obj["pulse"] else "Single Target")
+            if obj["extra_effect_name"]:
+                stat("Effect", str(obj["extra_effect_name"]))
+            if obj["damage"] is not None:
+                stat("Move and Fire", "Yes" if obj["shoot_while_moving"] else "No")
+            if obj["power"] and obj["power"] > 0:
+                stat("Power Production", num(obj["power"] * TICKS_PER_SECOND))
+            if obj["solar_power_generated"]:  # not in the game's tooltip, but stated in the description (e.g. Solar Cell: 50)
+                stat("Power Production (daylight)", num(obj["solar_power_generated"] * TICKS_PER_SECOND))
+            if obj["power"] and obj["power"] < 0:
+                stat("Power Usage", f"{-obj['power'] * TICKS_PER_SECOND:.0f}")
+            if obj["power_storage"] is not None:
+                stat("Power Storage", num(obj["power_storage"]))
+            if obj["drain_rate"] is not None:
+                stat("Drain Rate", num(obj["drain_rate"] * TICKS_PER_SECOND))
+            if obj["charge_rate"] is not None:
+                stat("Charge Rate", num(obj["charge_rate"] * TICKS_PER_SECOND))
+            if obj["bandwidth"] is not None:
+                stat("Bandwidth", num(obj["bandwidth"] * TICKS_PER_SECOND))
+            if obj["consume_item"]:
+                item = data["items"][obj["consume_item"]]
+                stat("Consumed", str(item["name"]) if item else str(obj["consume_item"]))
+            if obj["uplink_rate"]:
+                stat("Uplink Speed", f"{100 / obj['uplink_rate']:.0f}%")
+        for _, v in (tbl(obj["extra_stat"]) or {}).items():  # per-definition extra lines {icon, value, name}
+            v = tbl(v)
+            if v and v[3] is not None and lupa.lua_type(v[2]) is None:
+                stat(str(v[3]), str(v[2]))
+        if obj["visibility_range"] is not None or obj["cost_modifier"] is not None or obj["health_points"] is not None:  # frames
+            stat("Durability", num(lua_or(obj["health_points"], 100)))
+            if obj["visibility_range"] is not None:
+                stat("Visibility Range", num(obj["visibility_range"]))
+            if obj["drone_range"] is not None:
+                stat("Drone Range", num(obj["drone_range"]))
+            if obj["movement_speed"] is not None:
+                stat("Movement Speed", f"{obj['movement_speed']:.0f}")
+            if obj["component_boost"] and obj["component_boost"] > 0:
+                stat("Component Efficiency", f"{100 + obj['component_boost']}%")
+            if obj["power"] and obj["power"] > 0:
+                stat("Power Production", num(obj["power"] * TICKS_PER_SECOND))
+            if obj["power"] and obj["power"] < 0:
+                stat("Power Usage", num(-obj["power"] * TICKS_PER_SECOND))
+            if obj["cost_modifier"] and 0 < obj["cost_modifier"] < 1:
+                stat("Movement Speed Increase", f"{100 / obj['cost_modifier']:.0f}%")
+        if obj["slot_type"] and str(obj["slot_type"]) != "storage":
+            stat("Slot Type", str(obj["slot_type"]))
+        return st
+
     def add(obj_id, obj, group, category):
         name = obj["name"]
         if not name or name == obj_id:
@@ -127,6 +223,10 @@ def main():
             slots = {str(k): int(v) for k, v in (tbl(obj["slots"]) or {}).items() if v}
             if slots:
                 e["slots"] = slots
+        if group in ("component", "frame"):
+            stats = game_stats(obj)
+            if stats:
+                e["stats"] = stats
         entries[obj_id] = e
 
     for item_id, item in data["items"].items():
