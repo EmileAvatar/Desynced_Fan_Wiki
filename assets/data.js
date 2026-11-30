@@ -15095,3 +15095,5133 @@ window.DESYNCED_RESIM = {
   }
  ]
 };
+window.DESYNCED_BEHAVIOR = {
+ "examples": [
+  {
+   "code": "4q4BuxXU1q0bOE1gst7317Rs6a19o0Fp3JlARZ01h86O0Lemh932nFI30OauG527KX4P0JfUR91OufcQ2OyRPo0O29FL1ViOoc0v6PuV0aQWBn1GoAks47kma12voq022E7Eiv1VR5pp0T2STS0W0rfe1cYUVm1esNZE3jzsHK0q0e5A34qoFL3XU7UL2gt9Db03Seom0yD3ho0P8",
+   "name": "Formation Move"
+  },
+  {
+   "code": "Gm2f0t1E0teHaL14n6QO0Iz6K528GAop0JK7dr2wotLr015AO04HO4272STEh21Rc7m82FTO7s2iEB7K4WPHg62cPhbQ3LEbYG4FMADW0rWgzz3ezawP1xABoO1C2Gpx03UhIf260z3v3oaiFI24nZxq1xFuXE3kEveq3Gon943gGuKa26DCEM0Gh3Ty0qi8o21v4cBm4dRqLK2jvy2Q1V9rgr0bQNTR1vK0va3L91XR4KxRrG2aNx6R21S68B4Idf3e4CYa3J1Tz9YT3CUiDY0uLUwS2pvF7C4QLKfH0qMDDh1mOYIF0wRwQk3G1LV22tmBki0VJhEq02xE2S3NoV4x14Jqbd0gjtze0Lcqcr4BPeEe2LecRu1BueK337zFx01qYIXN2oolbR3CNL1E4bOU8f18mp1A3gNbOj3B3DVs1r0SkN2lz1UP0dwxIA35UoWo3ii7bO1EFc9j4af0g81I43m54WHkjQ4UsQ5c0qhHTb3TBjqL3kV0221cJyer2Iykbc4SfZ7v4L2OkY3T6hPL3eG",
+   "name": "Loop Recipe Ingredients"
+  },
+  {
+   "code": "1Ap1WlAKG1Bt11d10wAWS0k8fYa16SjMN0rRaTA0N5BT02deJor4KBTKK3HOc0s3zLeqp01kpYg04TzJh0cljlk1m5M2C4dOJt24eSqjl2oYltc1zNgS52HmQwE4c3Bvj1bBYxq2nSm8c3ZOWZz3Qdq7m4Ginq92VRw7J3wigiC0Bgwsr1Kdua727BqGz35nLnl2qPgG41qrjeB3Vb2uq0Rv3ct0QAjyo3odmnw2th14r2BQiTv32oDtB2lkDeH0iYxdM1keo8X0NsWaB3J2MwE2uKk4D0qvs5T0P6im41cRrGf4I9jEU0tDtTc0gyasz38l9dn1xgzDQ2xK6oI1KOIne0LgZGN2gWMCq0oq0742cuhuj0I38Wi0e4mKn0qOEBb0fSdim2635Te0NarA30BnxDh2hHL7K1j3mty2AwYeX1EprUv2GMfbE31pOqR3Fa64Z0aAJBV1Wk5FO0hA0kZ2431dW1Cyv8y01sDM12V37kC0gjLXj3IXGsE2vNGJU1IW2Vx1D3SxF0NzcoY38jvmm11Qr2J0n7kEE3OyYK830FgRk0otQXj2QeILL2ErjWw3Klcje4W74OO2it86R2C8rmF4G0nGV1bWIqa2mK24Q2aGND519ucWO1vb0nW12sozs4dryFS4LRLlO13kdZI0YaP812109mA28YTrO4VUfEj3ei5mx1GG9no1nyIhF0NlZfp2PcvHH2hOPm94WsCh11QIpx53vrBQh2fh7uw1ozz7a1OPTGG1aJpGm4aCm381DQvO30yzgvJ40qIeU1YsLsN1GqgpZ3zSMWF4ON6dj4BgXMM18KAwQ2kDfeB2oqmpv2cF6a54YSWJo1PeYsV3wNkl10dVELK2XUTdm2m5dzB2lbiEV3iIziG28WBNW3THxB024x1fi3EJGG91HUn2i1l7YiI4DWTud4C0nYK1IDPAE4dPiy72HTnMl2uJWlv27jXT208U2BO1KfPLb2sHNPO0JYJSr1POPeC2D9L5e38itd41exQ6537s5b21jzBjg3SeZsg0l0QdM4WY50d2K0JvE1vIsXm24N80j0zklj12CpJnm1vA7yN4RXxOA2AKHlA0q9UPP4Ewu8M2kTScB01h7cz1jfjmUP",
+   "name": "Flow Control Example"
+  },
+  {
+   "code": "DZ2cstXk0tMxVV1f7l4i2Osqob41nUqF1du7cB282T7o34fOPr2eBNFj4evI4i1Rys9h1Xej5s0aXeP407sXzf0P8oCU3SHwkp0BFJnD4OFQi11jx9p1082CRS1TBnfv4Bzkqv1fzYQe26BNew3hPaPc2KuqPs3gg1qS3OtpDk3QptfP40BHM71QBoPm1wP1ez0lpYak2fZTW73s5xYQ1DFk6R0E3Cx61thHJP09GDn717IjUP4Noetb4WYxhN4etON52Q3C5u2fhmtB3tmg8e14qeaI3pMqII11n7QY1MZiwc4SPrYW0TiTgc2vJZjV0ZkG8I3EGH0N1aPL1i1xhflJ4JNrcs1BLZW22uKx4A0iuVwC0tB1R81WwvtG2Ajv6a0819L42Pjovb0e7OwO1nA4gO1gc4aa3T0V5G1gnHyoC9vN",
+   "name": "Memory Sample"
+  },
+  {
+   "code": "Ge2dqI6i0tMgkb39iDjg35Axuq0bAim804Te530tjJNw1P3ThU1MQJkI1PfW3w3oTKIs0Uwxa50Iklas2fDTX83EZmCV4J6bBZ2uRAp34MvXOF02MEGj3DR0ZP3OVepE0cHfMV3E07fq0lVUTz3ctXIi45xyIw45AA2Q0gbd1H2VErlZ26UwF62fuvbt48laA00W1fZ22pDC1p20RcNp40Jkjk3ttB4Q0408C03AtpYi1oi83w1Df5BE0fchjr3vyATO3xAbLr3dgzQ74ThJow03rHJS0Sso253fY69s15Ll1N4VBxUw1jisBl3ih2ap40DDZP0qR7WT1pXLCY1H4XI84VN5zg2RjQI01qs3Zp1XnpTi0cVmMx1WFPKA3BTqpj0WJNS34HUKsY13QtLE0OiyxG2no4Cw43yaHa3g9QMM0x1Irm0I8oLw0472Is2kdgIR3qoi7q2HLW9O2T3cp03AMj4g0Ezfz61Kc0mT3digqu1GmwPO1mCNsb2vIkEg0xh5Wv4Kv4cy1iAb",
+   "name": "Event Sample"
+  },
+  {
+   "code": "8j1Rvz7A0te2vr2OCJiy1K2d1u30w2vE0aiJEy1AlgQ51V57WA17jXMM1TTNfk098xbI36BqZv0Q07NQ0InRub3STKe34JdSnP2ENJMk0ESIMV2dzdEB3fnncb1ChwfB309V3k1rWOwu4DfvsW1c6vS70U2gAg2Z1ICh2LawWD0yeBCm05SgJa3V9RQf0cYafL4LqnPu1fR93y3HpsBq0xEtBO0dtHdz2fYBhv2CJKCn0USAmv4fA0Cz2UnQY20o7PbG1zADDZ3XrOSn0p8ISN4QINH82tw1qe09GK370LzmPe2cgm1G0mf6Zu2IiSyD2gvKKp0tuqzT0QE2CB",
+   "name": "Retreat if damaged"
+  },
+  {
+   "code": "9r1RyBVQ1BX12p0Snd0y2UVSS43N7NS606XOcR1Xt8i50GAQNi4NWPSI2wrgCO2O6TlU1T9awK2x6H8m2OZuiq0JmnqN2r5O1W2UfrqD46ST3H1MmDqI33kT451cHzXF39OvGV2NnmT91woqCU2b2sGp4Aarj72rbArO0FpMjZ3vfhPx2J61As3ZVipD2iGsPa2aQCvC3a0crs1RosUd0fzS7C0DetIc0VNqZK33DDGl0HitZs3LaiIw0r7bsg0efMat2Ymcll00tpFS1COqfr2zfc2p4bX5Y10aJWUJ1MBW7z1KZate0oxbb81xhfD63nsv5o2JzG2j30PaB31US6fh3T4sLw0vvfuT0hYUak3wAHix0FXbS23b18UWR",
+   "name": "Retreat if enemy detected"
+  },
+  {
+   "code": "Ej2dugtE0tMgkp1WN0nA1cadAj1CFK7k09MozK1MjKE42skujQ3FCayh2vZBiN3oEP1d0BwQK70uz1ZR1C4OFV27A5Lj3cVvqU2IuTLe0ZTGta11ifWP0to3IV40WFeP3zRC7Q2ewSU10jXRzo37brlL34peNA2sujw130hCie3DcqWW2WbKqo2KHAgh3bddgH3FYdkq4OCzNX2droBN2P270T30fgm21m3HoC4XzUg72LFwsj1YODHu0Bjx0b1YLGlV2VV0Xe2YYoEr4BvWwf0D0MmU3oNjKJ4EQlrq0kH5fm0U76Sj3vPXSI3FzOAp0nMMHo3nF9ca1rotrg2SmmQM4ciRCD4RKWov3GWRIZ0uFyVz3kJsgZ2A1uKC3ruj7c2XY5Ay2BVsNW2oWr160dIzu42EOvSX416KGT1m0YXj1T68Vc1idyMg0cdSAc3pMP6a0iZMO91n558D37HrER0EMewd4fpyW12oPSEjB",
+   "name": "Transfer when full"
+  },
+  {
+   "code": "9e2ck5yi1BosxF2xly4m0HKMPx15ubcO2N4Rw04WCu8k43qead3Q8o1l1lUFt03dmpEi1hNdeS449YTg1bELmI46KV1w2BFrSR3LfEzG3yuMkL3fQCBG1tm7vc3Fzm6z1wHLr20HE07X2WtQKA3ZEYuV33YWmb4dJZmk1B5ddH410fnt0JSo6R1ohpyl2zq0de2Gsmfd03YnLH1xoIbp1QAGyt2bBsXc1Lkrwv4e9iFc4S4zZw496EzN3TbeyG0wcTmp3DOQW40gOzfT1cTRf92Tf0ah3vgbfc2UgGns1bzvU83mLt2h38wdFy0JbfU90iV2dS4USWhn0l9A",
+   "name": "Do Next Research"
+  },
+  {
+   "code": "2At1aPkcq1Bt2vV1zK3Ke05rZbv1Hld9F2JrPfg0nIHio2U3v0P2hWlMg27xu6n1PLhgJ4duh2w3RlZm440kDBQ0mUiNq1LtHJ02COOfS0I8qbG3hEzyS2qVpXD2S71nA2qteS94EF8g310xD371nbwGZ1wNxK02OXTVB3nHlxB1HeI5P2M3NkZ3tix4D1Pjirw1vPfLz0xT2cL2nOLNN4NZUel0AyAWh3skuFS0DHFxU0Jx2q9320cOY0L5LEb2tiRVd2W0e8N3ESInb2E0HXd2M8Rad2sxHz91q4pi30QQxws2aPzjq2EJnEj42JfDS2lpTeA0VRye13kjxGX3srPVO2AiTTu43C2YT3yNw860gkqIe452J931WrbLi3rfou801fdoM3oGE6y1iFMqu11m8Y13v0fZx2MUPMc1tWual4PkDhA2iKMQ40nemux0rdZVZ23Z5551rTNhl3uJd4v1o0zfZ1hhbBm3okbKA2sfIq342bOH80Lw4my0BuBj639gnA31Ep8kL0RYnrS19a8qj1NmJMR3xW4sY3TQArx0w68rY1wgWs31q2P9X3uRag00K460g4KxXJU3ljaaM2b8fJp0IZYpY3t18220cCnWY4CO38X0KHgC323oaJa1QtQNW09TEGZ2jDTfY00f16q0jwOvu0xazCr1hnKSS2rL77S3CVjub4ae5NO2dgkry1P1lCI1ne7SF00elJ70zt35A44JIdc1PEBuF1XukCn3k37vG3Y6Du146uPaH0aus0h0NSPeL4Wm8r00XjmgX3ThkKi3VGU0D49AQ703AAWjl0QsRN33LJyCE3geTuC28n5iB4OkqQc4CwGrX3z1gRS3ZwoSX4G12l63omblc0hV7xP0EGQuB2OZ7eq00CFnf24vVQe1V8ksh0h0C1s1lOGbZ1Iv1dE3l3P3t32Q93P35YwS61ig7uF2AN2VE17so6q1rgg4Y2968qi42yFLf2njqRs0xTgjb2CvRyE3BoDoS30tAzl486pzU4Qfw9h1HYS9u43rzrX0Jb0Lc1dLAUR4NYkIC0mmTol0XmXus3aXSsI2AtxU222tBVT12Rpm71FiMrJ3fFOFZ0h0M0X3oo4pQ4P6n9M2oHAuG3AkMIy11X8ue1BMbvk3eY5N13uH6xn3f16nf2DDus10N32OZ156PdX0nmAp83UXJCp3YoVco0LHp9c4ZS0GL4Fruxx0hhbTD3U6Nao2qqyhR2N15TF3md4Am1UBHBl3owp411TnqeR2jYVvk3p5vVF4IA90C20zU5v3j50Pt1cUldK1tdBNQ2vngdW05M9g723B7qR3QGfP10aqttG4If15d16JSoE0KRnrm16mxpG",
+   "name": "miner status updater"
+  }
+ ],
+ "instructions": [
+  {
+   "altnames": [],
+   "args": [
+    {
+     "desc": "Target location, or at currently location if not specified",
+     "kind": "in",
+     "name": "Coordinate",
+     "type": "coord"
+    },
+    {
+     "desc": "Building Rotation (0 to 3) (default 0)",
+     "kind": "in",
+     "name": "Rotation",
+     "type": "posnum"
+    },
+    {
+     "desc": "Id to register with",
+     "kind": "in",
+     "name": "Id",
+     "type": null
+    },
+    {
+     "desc": "Where to continue if the unit started working",
+     "kind": "exec",
+     "name": "If Working",
+     "type": null
+    },
+    {
+     "desc": "Where to continue if construction fails",
+     "kind": "exec",
+     "name": "Construction Failed",
+     "type": null
+    }
+   ],
+   "category": "AutoBase",
+   "desc": "Places a building to be registered",
+   "exec_arg": null,
+   "explain": "Constructs a structure or unit defined in a register at a given location or the current location if not specified.",
+   "icon": "icons/skin__Icons__Special__Commands__Make Order.png",
+   "id": "build_registered",
+   "name": "Build Registered",
+   "sample": null,
+   "var_args": true
+  },
+  {
+   "altnames": [],
+   "args": [
+    {
+     "desc": "Range of operation",
+     "kind": "in",
+     "name": "Range",
+     "type": "posnum"
+    }
+   ],
+   "category": "AutoBase",
+   "desc": "Collect information for running the auto base controller",
+   "exec_arg": null,
+   "explain": "Scans the surrounding area or unit to gather intelligence.",
+   "icon": null,
+   "id": "gather_information",
+   "name": "Gather Information",
+   "sample": null,
+   "var_args": false
+  },
+  {
+   "altnames": [],
+   "args": [
+    {
+     "desc": "Id to get register of",
+     "kind": "in",
+     "name": "Id",
+     "type": null
+    },
+    {
+     "desc": "Value of registered Unit",
+     "kind": "out",
+     "name": "Value",
+     "type": null
+    }
+   ],
+   "category": "AutoBase",
+   "desc": "Get number of registered buildings",
+   "exec_arg": null,
+   "explain": "Retrieves the most recently registered value.",
+   "icon": null,
+   "id": "get_registered",
+   "name": "Get Registered",
+   "sample": null,
+   "var_args": false
+  },
+  {
+   "altnames": [],
+   "args": [
+    {
+     "desc": "Type and count of carriers to make",
+     "kind": "in",
+     "name": "Carriers",
+     "type": "frame_num"
+    },
+    {
+     "desc": "Where to continue if the unit started working",
+     "kind": "exec",
+     "name": "If Working",
+     "type": null
+    }
+   ],
+   "category": "AutoBase",
+   "desc": "Construct carrier bots for delivering orders or to use for other tasks",
+   "exec_arg": null,
+   "explain": "Creates carrier bots for transporting goods.",
+   "icon": null,
+   "id": "make_carrier",
+   "name": "Make Carriers",
+   "sample": null,
+   "var_args": false
+  },
+  {
+   "altnames": [],
+   "args": [
+    {
+     "desc": "Resource type and number of miners to maintain",
+     "kind": "in",
+     "name": "Resource/Count",
+     "type": "item_num"
+    },
+    {
+     "desc": "Unit to create if none are free",
+     "kind": "in",
+     "name": "Frame",
+     "type": "frame"
+    },
+    {
+     "desc": "Where to continue if the unit started working",
+     "kind": "exec",
+     "name": "If Working",
+     "type": null
+    }
+   ],
+   "category": "AutoBase",
+   "desc": "Construct and equip miner components on available carrier bots",
+   "exec_arg": null,
+   "explain": "Creates miner bots capable of extracting resources.",
+   "icon": null,
+   "id": "make_miner",
+   "name": "Make Miners",
+   "sample": null,
+   "var_args": false
+  },
+  {
+   "altnames": [],
+   "args": [
+    {
+     "desc": "Item type and number of producers to maintain",
+     "kind": "in",
+     "name": "Item/Count",
+     "type": "item_num"
+    },
+    {
+     "desc": "Production component",
+     "kind": "in",
+     "name": "Component",
+     "type": "comp"
+    },
+    {
+     "desc": "Building type to use as producer",
+     "kind": "in",
+     "name": "Building",
+     "type": "frame"
+    },
+    {
+     "desc": "Location offset from self",
+     "kind": "in",
+     "name": "Location",
+     "type": "coord"
+    },
+    {
+     "desc": "Where to continue if the unit started working",
+     "kind": "exec",
+     "name": "If Working",
+     "type": null
+    }
+   ],
+   "category": "AutoBase",
+   "desc": "Build and maintain dedicated production buildings",
+   "exec_arg": null,
+   "explain": "Converts the unit into a production facility for crafting items.",
+   "icon": null,
+   "id": "make_producer",
+   "name": "Make Producer",
+   "sample": null,
+   "var_args": false
+  },
+  {
+   "altnames": [],
+   "args": [
+    {
+     "desc": "Number of turret bots to maintain",
+     "kind": "in",
+     "name": "Number",
+     "type": null
+    },
+    {
+     "desc": "Where to continue if the unit started working",
+     "kind": "exec",
+     "name": "If Working",
+     "type": null
+    }
+   ],
+   "category": "AutoBase",
+   "desc": "Construct and equip turret components on available carrier bots",
+   "exec_arg": null,
+   "explain": "Creates turret bots for defense or attack purposes.",
+   "icon": null,
+   "id": "make_turret_bots",
+   "name": "Make Turret Bots",
+   "sample": null,
+   "var_args": false
+  },
+  {
+   "altnames": [],
+   "args": [
+    {
+     "desc": "Id to register with",
+     "kind": "in",
+     "name": "Id",
+     "type": null
+    },
+    {
+     "desc": "Where to continue if the unit started working",
+     "kind": "exec",
+     "name": "If Working",
+     "type": null
+    }
+   ],
+   "category": "AutoBase",
+   "desc": "Sets a production component to produce a blueprint",
+   "exec_arg": null,
+   "explain": "AutoBase-only instruction that starts production of a unit blueprint and registers it under the requested id.\n\nIf the AutoBase already has enough registered units for the requested id and amount, it does nothing. If an idle matching production component is available, it assigns the blueprint and continues through <hl>If Working</> while waiting for production to progress.\n\n<hl>Node Settings</>\nThe production selector controls which unit blueprint is produced and adds any ingredient/blueprint pins needed by that selection.",
+   "icon": "icons/skin__Icons__Special__Commands__Make Order.png",
+   "id": "produce_registered",
+   "name": "Produce Registered Unit",
+   "sample": null,
+   "var_args": true
+  },
+  {
+   "altnames": [],
+   "args": [
+    {
+     "desc": "Where to continue if the unit started working",
+     "kind": "exec",
+     "name": "If Working",
+     "type": null
+    }
+   ],
+   "category": "AutoBase",
+   "desc": "Produce materials needed in construction sites",
+   "exec_arg": null,
+   "explain": "Assigns the unit to serve at a nearby construction site.",
+   "icon": null,
+   "id": "serve_construction",
+   "name": "Serve Construction",
+   "sample": null,
+   "var_args": false
+  },
+  {
+   "altnames": [],
+   "args": [
+    {
+     "desc": "Notification Value",
+     "kind": "in",
+     "name": "Print Value",
+     "type": null
+    }
+   ],
+   "category": "Communication",
+   "desc": "Debug print to log console",
+   "exec_arg": null,
+   "explain": "Outputs a debug message for developers during behavior execution.",
+   "icon": "icons/skin__Icons__Special__Commands__Notify.png",
+   "id": "debug_print",
+   "name": "Debug Print",
+   "sample": null,
+   "var_args": false
+  },
+  {
+   "altnames": [],
+   "args": [
+    {
+     "desc": "The unit to get component register from (if not self)",
+     "kind": "in",
+     "name": "Unit",
+     "type": "entity"
+    },
+    {
+     "desc": "Component and register number to get remotely",
+     "kind": "in",
+     "name": "From",
+     "type": "comp_num"
+    },
+    {
+     "desc": "Value of Register",
+     "kind": "out",
+     "name": "Value",
+     "type": null
+    },
+    {
+     "desc": "Component (and index if multiple are equipped)",
+     "kind": "in",
+     "name": "Component/Index",
+     "type": "comp_num"
+    },
+    {
+     "desc": "Failed to get register",
+     "kind": "exec",
+     "name": "Failed",
+     "type": null
+    }
+   ],
+   "category": "Communication",
+   "desc": "Reads a value from a component register on an external unit",
+   "exec_arg": null,
+   "explain": "Remotely read an external unit's component register value. Diverts logic if instruction fails.\n\nThe source and target units <bl>must be adjacent</> unless running on an <img id=\"c_autobase\" style=\"hl\"/>.",
+   "icon": "icons/skin__Icons__Special__Commands__Set Component Reg.png",
+   "id": "get_reg_remotely",
+   "name": "Get from Component Remotely",
+   "sample": null,
+   "var_args": false
+  },
+  {
+   "altnames": [],
+   "args": [
+    {
+     "desc": "The unit to load the behavior on (if not self)",
+     "kind": "in",
+     "name": "Unit",
+     "type": "entity"
+    },
+    {
+     "desc": "Component (and index if multiple are equipped)",
+     "kind": "in",
+     "name": "Component/Index",
+     "type": "comp_num"
+    },
+    {
+     "desc": "Failed",
+     "kind": "exec",
+     "name": "Failed",
+     "type": null
+    }
+   ],
+   "category": "Communication",
+   "desc": "Load and run a behavior on an external unit",
+   "exec_arg": null,
+   "explain": "Remotely run a behavior on another unit. Will automatically install an <img id=\"c_integrated_behavior\" style=\"hl\"/> if needed.\n\nThe source and target units <bl>must be adjacent</> unless running on an <img id=\"c_autobase\" style=\"hl\"/>.",
+   "icon": "icons/skin__Icons__Special__Commands__Set Component Reg.png",
+   "id": "load_behavior",
+   "name": "Load Behavior",
+   "sample": null,
+   "var_args": true
+  },
+  {
+   "altnames": [],
+   "args": [
+    {
+     "desc": "",
+     "kind": "in",
+     "name": "Notify Value",
+     "type": null
+    },
+    {
+     "desc": "",
+     "kind": "in",
+     "name": "Timeout",
+     "type": "num"
+    }
+   ],
+   "category": "Communication",
+   "desc": "Triggers a faction notification",
+   "exec_arg": null,
+   "explain": "Shows an in-game notification with the specified register and some text.\n\n<img image=\"Main/textures/behaviors/notify_image.png\"/>\n\nIf the <hl>Notify Value</> has a target reference, then clicking on the notification will jump the camera to that unit.\n\nIf the text contains one or more tags like <hl>{My Tag}</> additional values can be embedded.",
+   "icon": "icons/skin__Icons__Special__Commands__Notify.png",
+   "id": "notify",
+   "name": "Notify",
+   "sample": "V02rugD00ZsUA21cKTA34kYhJ1rBwi41rBxFC07Fz2w28CU1P0as2O11rBwhY1rBxFC28EzzP22WKBc2Dq0xw00UuuY01S",
+   "var_args": true
+  },
+  {
+   "altnames": [],
+   "args": [
+    {
+     "desc": "Target unit",
+     "kind": "in",
+     "name": "Target",
+     "type": "entity"
+    }
+   ],
+   "category": "Communication",
+   "desc": "Plays the Ping effect and notifies other players playing in the same faction",
+   "exec_arg": null,
+   "explain": "Sends a ping signal to a coordinate or unit and a notification to all players in the faction. Can only be seen by the current faction.",
+   "icon": "icons/skin__Icons__Special__Commands__Notify.png",
+   "id": "ping",
+   "name": "Ping",
+   "sample": "V02rugE1CW6YQ1rAMqo34kZAG1kNZqx1sI96h00UuuY0FuEN730UuGE1tR5zU00UuuY016",
+   "var_args": false
+  },
+  {
+   "altnames": [],
+   "args": [
+    {
+     "desc": "Signal value",
+     "kind": "out",
+     "name": "Signal",
+     "type": null
+    }
+   ],
+   "category": "Communication",
+   "desc": "Run event when the signal of the specified radio band changes its value",
+   "exec_arg": null,
+   "explain": "Starts this branch when the selected radio band receives a new value.\n\nThe band is selected in the node body, not through an input pin. When the event fires, <hl>Signal</> receives the new radio value.\n\nUse this for event-driven behaviors that should sleep until a radio signal changes instead of polling with <hl>Read Radio</>.\n\n<hl>Node Settings</>\nThe band chooses the radio channel to watch. If no band is selected, no event watcher is installed.",
+   "icon": "icons/skin__Icons__Special__Commands__Make Order.png",
+   "id": "event_radio",
+   "name": "Radio Event",
+   "sample": null,
+   "var_args": false
+  },
+  {
+   "altnames": [],
+   "args": [
+    {
+     "desc": "The band to check for",
+     "kind": "in",
+     "name": "Band",
+     "type": null
+    },
+    {
+     "desc": "Value of the radio signal",
+     "kind": "out",
+     "name": "Result",
+     "type": null
+    }
+   ],
+   "category": "Communication",
+   "desc": "Reads the Radio signal on a specified band",
+   "exec_arg": null,
+   "explain": "Receives and processes a message from the radio system. This instruction does not require a radio receiving component to be equipped.",
+   "icon": "icons/skin__Icons__Special__Commands__Scan.png",
+   "id": "read_radio",
+   "name": "Read Radio",
+   "sample": null,
+   "var_args": false
+  },
+  {
+   "altnames": [],
+   "args": [
+    {
+     "desc": "The owned unit to check for",
+     "kind": "in",
+     "name": "Unit",
+     "type": "entity"
+    },
+    {
+     "desc": "Value of units Signal register",
+     "kind": "out",
+     "name": "Result",
+     "type": null
+    }
+   ],
+   "category": "Communication",
+   "desc": "Reads the Signal register of another unit",
+   "exec_arg": null,
+   "explain": "Reads the current value of the <hl>Signal</> register from a Unit. This instruction does not require a signal reading component to be equipped.",
+   "icon": "icons/skin__Icons__Special__Commands__Scan.png",
+   "id": "read_signal",
+   "name": "Read Signal",
+   "sample": null,
+   "var_args": false
+  },
+  {
+   "altnames": [],
+   "args": [
+    {
+     "desc": "The unit to set component register on (if not self)",
+     "kind": "in",
+     "name": "Unit",
+     "type": "entity"
+    },
+    {
+     "desc": "Value to set remotely",
+     "kind": "in",
+     "name": "Value",
+     "type": "any"
+    },
+    {
+     "desc": "Component and register number to set",
+     "kind": "in",
+     "name": "To",
+     "type": "comp_num"
+    },
+    {
+     "desc": "Component (and index if multiple are equipped)",
+     "kind": "in",
+     "name": "Component/Index",
+     "type": "comp_num"
+    },
+    {
+     "desc": "Failed to set register",
+     "kind": "exec",
+     "name": "Failed",
+     "type": null
+    }
+   ],
+   "category": "Communication",
+   "desc": "Writes a value into a component register on an external unit",
+   "exec_arg": null,
+   "explain": "Remotely set an external unit's component register to a value. Diverts logic if instruction fails.\n\nThe source and target units <bl>must be adjacent</> unless running on an <img id=\"c_autobase\" style=\"hl\"/>.",
+   "icon": "icons/skin__Icons__Special__Commands__Set Component Reg.png",
+   "id": "set_reg_remotely",
+   "name": "Set to Component Remotely",
+   "sample": null,
+   "var_args": false
+  },
+  {
+   "altnames": [
+    "Eject",
+    "Land",
+    "Launch"
+   ],
+   "args": [
+    {
+     "desc": "Failed",
+     "kind": "exec",
+     "name": "Failed",
+     "type": null
+    }
+   ],
+   "category": "Components",
+   "desc": "Activate",
+   "exec_arg": null,
+   "explain": "Runs the first component activation action available on the unit. If no component can activate, or the component reports a failure, execution continues through <hl>Failed</>.\n\nSupported components:\n\t<img id=\"c_satellite_launcher\" style=\"hl\"/>: Launch docked satellite\n\t<img id=\"c_satellite\" style=\"hl\"/>: Land a satellite stationary in orbit\n\t<img id=\"c_mothership_eject\" style=\"hl\"/>: Eject any stored materials to surface\n\t<img id=\"c_admin_shell\" style=\"hl\"/>: Activate the interface",
+   "icon": "icons/skin__Icons__Special__Commands__Make Order.png",
+   "id": "activate",
+   "name": "Activate",
+   "sample": null,
+   "var_args": false
+  },
+  {
+   "altnames": [],
+   "args": [
+    {
+     "desc": "The unit to check for (if not self)",
+     "kind": "in",
+     "name": "Unit",
+     "type": "entity"
+    },
+    {
+     "desc": "Component to equip",
+     "kind": "in",
+     "name": "Component",
+     "type": "comp"
+    },
+    {
+     "desc": "If the component is unable to be equipped",
+     "kind": "exec",
+     "name": "Cannot Equip",
+     "type": null
+    }
+   ],
+   "category": "Components",
+   "desc": "Checks if a component can be equipped on a unit",
+   "exec_arg": null,
+   "explain": "Checks if a specific component can be equipped on the specified unit or frame type.\n\nIf a unit is able to equip a component it will check if there are available sockets.\nIf a unit type is passed it will check if the frame has any socket able to equip the component",
+   "icon": "icons/skin__Icons__Common__56x56__Home.png",
+   "id": "can_equip",
+   "name": "Can Equip",
+   "sample": null,
+   "var_args": false
+  },
+  {
+   "altnames": [],
+   "args": [],
+   "category": "Components",
+   "desc": "Clear all register links on this unit",
+   "exec_arg": null,
+   "explain": "Clear all register links on the unit holding the Behavior controller. Including links to and from components that contain registers.\n\nNote: This instruction cannot be used to perform the action on an external unit.",
+   "icon": "icons/skin__Icons__Special__Commands__Set Register.png",
+   "id": "clear_all_links",
+   "name": "Clear All Links",
+   "sample": null,
+   "var_args": false
+  },
+  {
+   "altnames": [],
+   "args": [
+    {
+     "desc": "Component/Register Index to start clearing a link",
+     "kind": "in",
+     "name": "From",
+     "type": "comp_num"
+    },
+    {
+     "desc": "Index for when multiple components equipped of same type",
+     "kind": "in",
+     "name": "Component Index",
+     "type": "posnum"
+    },
+    {
+     "desc": "Component/Register Index to end clearing a link",
+     "kind": "in",
+     "name": "To",
+     "type": "comp_num"
+    },
+    {
+     "desc": "Index for when multiple components equipped of same type",
+     "kind": "in",
+     "name": "Component Index",
+     "type": "posnum"
+    }
+   ],
+   "category": "Components",
+   "desc": "Clear register link",
+   "exec_arg": null,
+   "explain": "Clears a specific established link or connection\n\nSee <hl>Set Link</> for parameter details.",
+   "icon": "icons/skin__Icons__Special__Commands__Set Register.png",
+   "id": "clear_link",
+   "name": "Clear Link",
+   "sample": "V02rugD00ZrgW1kIyn229KtvP1mdoOq2yRWLc02Gtj720HOnj000gcg29Kh6o04YPFt1r9kT41z2xSD2yPbs9018W0VU",
+   "var_args": false
+  },
+  {
+   "altnames": [],
+   "args": [
+    {
+     "desc": "Location to deploy",
+     "kind": "in",
+     "name": "Location",
+     "type": "coord"
+    }
+   ],
+   "category": "Components",
+   "desc": "Deploys the unit itself or a unit held in a Deployer component at specified or current location",
+   "exec_arg": null,
+   "explain": "",
+   "icon": "icons/skin__Icons__Special__Commands__Move To.png",
+   "id": "deploy",
+   "name": "Deploy",
+   "sample": null,
+   "var_args": false
+  },
+  {
+   "altnames": [],
+   "args": [
+    {
+     "desc": "Invalid unit, component doesn't exist or no space",
+     "kind": "exec",
+     "name": "Failed",
+     "type": null
+    },
+    {
+     "desc": "Component to equip",
+     "kind": "in",
+     "name": "Component",
+     "type": "comp"
+    },
+    {
+     "desc": "Specific inventory slot with the component to equip",
+     "kind": "in",
+     "name": "Slot Index",
+     "type": "posnum"
+    },
+    {
+     "desc": "Specific component socket to equip on or swap with",
+     "kind": "in",
+     "name": "Socket Index",
+     "type": "posnum"
+    },
+    {
+     "desc": "The unit to equip component on (if not self)",
+     "kind": "in",
+     "name": "Unit",
+     "type": "entity"
+    }
+   ],
+   "category": "Components",
+   "desc": "Equips a component if it exists",
+   "exec_arg": null,
+   "explain": "Equips a component from the inventory into a matching socket.\n\nThe input for <hl>Socket Index</> can also be given as a component identifier (and index if multiple are equipped) to swap with an equipped component.",
+   "icon": "icons/skin__Icons__Common__56x56__Home.png",
+   "id": "equip_component",
+   "name": "Equip Component",
+   "sample": null,
+   "var_args": false
+  },
+  {
+   "altnames": [],
+   "args": [
+    {
+     "desc": "Component to search for",
+     "kind": "in",
+     "name": "Component ID",
+     "type": "comp_num"
+    },
+    {
+     "desc": "",
+     "kind": "out",
+     "name": "Value",
+     "type": null
+    },
+    {
+     "desc": "The unit to check (if not self)",
+     "kind": "in",
+     "name": "Unit",
+     "type": "entity"
+    }
+   ],
+   "category": "Components",
+   "desc": "Returns how many of a component are equipped",
+   "exec_arg": null,
+   "explain": "Returns how many of a specific component are equipped on a unit.",
+   "icon": "icons/skin__Icons__Special__Commands__Compare Values.png",
+   "id": "get_equipped_num",
+   "name": "Get Equipped Num",
+   "sample": null,
+   "var_args": false
+  },
+  {
+   "altnames": [],
+   "args": [
+    {
+     "desc": "Component and register number to get",
+     "kind": "in",
+     "name": "From",
+     "type": "comp_num"
+    },
+    {
+     "desc": "Value of Register",
+     "kind": "out",
+     "name": "Value",
+     "type": null
+    },
+    {
+     "desc": "Component (and index if multiple are equipped)",
+     "kind": "in",
+     "name": "Component/Index",
+     "type": "comp_num"
+    }
+   ],
+   "category": "Components",
+   "desc": "Reads a value from a component register",
+   "exec_arg": null,
+   "explain": "Reads a value from a register of a specific component and register offset.\n\n<hl>Component Index</> can be used to specify the component if multiple are equipped.",
+   "icon": "icons/skin__Icons__Special__Commands__Set Component Reg.png",
+   "id": "get_comp_reg",
+   "name": "Get from Component",
+   "sample": null,
+   "var_args": false
+  },
+  {
+   "altnames": [],
+   "args": [
+    {
+     "desc": "If the requested component is NOT currently working",
+     "kind": "exec",
+     "name": "Is Not Working",
+     "type": null
+    },
+    {
+     "desc": "Specific component to check or empty to check all components",
+     "kind": "in",
+     "name": "Component",
+     "type": "comp"
+    },
+    {
+     "desc": "Component (and index if multiple are equipped)",
+     "kind": "in",
+     "name": "Component/Index",
+     "type": "comp_num"
+    },
+    {
+     "desc": "Returns the currently working component",
+     "kind": "out",
+     "name": "Value",
+     "type": null
+    }
+   ],
+   "category": "Components",
+   "desc": "Checks whether a particular component is currently working",
+   "exec_arg": null,
+   "explain": "Checks if a component is currently functioning and returns the component if so.",
+   "icon": "icons/skin__Icons__Special__Commands__Compare Values.png",
+   "id": "is_working",
+   "name": "Is Working",
+   "sample": null,
+   "var_args": false
+  },
+  {
+   "altnames": [],
+   "args": [
+    {
+     "desc": "Resource to Mine",
+     "kind": "in",
+     "name": "Resource",
+     "type": "resource_num"
+    },
+    {
+     "desc": "Execution path if mining was unable to be performed",
+     "kind": "exec",
+     "name": "Cannot Mine",
+     "type": null
+    },
+    {
+     "desc": "Execution path if can't fit resource into inventory",
+     "kind": "exec",
+     "name": "Full",
+     "type": null
+    }
+   ],
+   "category": "Components",
+   "desc": "Mine a single resource deposit",
+   "exec_arg": null,
+   "explain": "Starts mining nearby resource deposits and divert logic depending on whether the unit cannot mine or inventory is full.",
+   "icon": "icons/skin__Icons__Special__Commands__Make Order.png",
+   "id": "mine",
+   "name": "Mine",
+   "sample": null,
+   "var_args": false
+  },
+  {
+   "altnames": [],
+   "args": [
+    {
+     "desc": "First filter",
+     "kind": "in",
+     "name": "Filter 1",
+     "type": "radar"
+    },
+    {
+     "desc": "Second filter",
+     "kind": "in",
+     "name": "Filter 2",
+     "type": "radar"
+    },
+    {
+     "desc": "Third filter",
+     "kind": "in",
+     "name": "Filter 3",
+     "type": "radar"
+    },
+    {
+     "desc": "",
+     "kind": "out",
+     "name": "Result",
+     "type": null
+    },
+    {
+     "desc": "Execution path if no results are found",
+     "kind": "exec",
+     "name": "No Result",
+     "type": null
+    }
+   ],
+   "category": "Components",
+   "desc": "Scan for the closest unit that matches the filters",
+   "exec_arg": null,
+   "explain": "Scans the nearby environment for objects or entities of interest. This instruction does not require a radar component to be equipped. If no radar is equipped, visibility range is used.",
+   "icon": "icons/skin__Icons__Special__Commands__Scan.png",
+   "id": "scan",
+   "name": "Radar",
+   "sample": null,
+   "var_args": false
+  },
+  {
+   "altnames": [],
+   "args": [
+    {
+     "desc": "Component and register number to start a new link",
+     "kind": "in",
+     "name": "From",
+     "type": "comp_num"
+    },
+    {
+     "desc": "Component (and index if multiple are equipped)",
+     "kind": "in",
+     "name": "Component/Index",
+     "type": "comp_num"
+    },
+    {
+     "desc": "Component and register number to end a new link",
+     "kind": "in",
+     "name": "To",
+     "type": "comp_num"
+    },
+    {
+     "desc": "Component (and index if multiple are equipped)",
+     "kind": "in",
+     "name": "Component/Index",
+     "type": "comp_num"
+    }
+   ],
+   "category": "Components",
+   "desc": "Set register link",
+   "exec_arg": null,
+   "explain": "Creates a link between two registers.\n\n<hl>From</> specifies the component and register number on that register to start the link\n<hl>To</> specifies the component and register number of the register to end the link\n\n- If no number is specified it will get the first register.\n- Extra variables for <hl>Component Index</> allow specifying registers if multiple of the same component are equipped.\n- If no component is specified then it will use the base registers of the unit.\n\nExample:\n- Link the result register of the Scout Radar to the frames <bl>Visual</> Register\n- Link the Missing Ingredient register of the second equipped fabricator to the units <bl>Signal</> Register.",
+   "icon": "icons/skin__Icons__Special__Commands__Set Register.png",
+   "id": "set_link",
+   "name": "Set Link",
+   "sample": "4d3bEIye2fVSng3WqwOU0xokOC25vA8t2JZIgm1UWD613pjgUE0zP4hW36Q9Ly0EoTor3jiXVs1Wqoo80vHdhz4C75Bj3KrEF548U0Xb3es3Dl1mCf1Z000qQ41OU5jHe",
+   "var_args": false
+  },
+  {
+   "altnames": [],
+   "args": [],
+   "category": "Components",
+   "desc": "Set the signpost to specific text",
+   "exec_arg": null,
+   "explain": "Sets a visible marker or label at a location for guidance.\n\nIf the text contains one or more tags like <hl>{My Tag}</> additional values can be embedded.",
+   "icon": "icons/skin__Icons__Special__Commands__Notify.png",
+   "id": "set_signpost",
+   "name": "Set Signpost",
+   "sample": null,
+   "var_args": true
+  },
+  {
+   "altnames": [],
+   "args": [
+    {
+     "desc": "Value to set",
+     "kind": "in",
+     "name": "Value",
+     "type": "any"
+    },
+    {
+     "desc": "Component and register number to set",
+     "kind": "in",
+     "name": "To",
+     "type": "comp_num"
+    },
+    {
+     "desc": "Component (and index if multiple are equipped)",
+     "kind": "in",
+     "name": "Component/Index",
+     "type": "comp_num"
+    }
+   ],
+   "category": "Components",
+   "desc": "Writes a value into a component register",
+   "exec_arg": null,
+   "explain": "Writes a value to a register of the specified component\n\n<hl>Component Index</> can be used to specify the component if multiple are equipped.",
+   "icon": "icons/skin__Icons__Special__Commands__Set Component Reg.png",
+   "id": "set_comp_reg",
+   "name": "Set to Component",
+   "sample": null,
+   "var_args": false
+  },
+  {
+   "altnames": [],
+   "args": [
+    {
+     "desc": "Invalid unit, component doesn't exist or no space",
+     "kind": "exec",
+     "name": "Failed",
+     "type": null
+    },
+    {
+     "desc": "Component to unequip",
+     "kind": "in",
+     "name": "Component",
+     "type": "comp"
+    },
+    {
+     "desc": "Specific component socket to unequip from",
+     "kind": "in",
+     "name": "Socket Index",
+     "type": "posnum"
+    },
+    {
+     "desc": "Specific inventory slot to place into or swap with",
+     "kind": "in",
+     "name": "Slot Index",
+     "type": "posnum"
+    },
+    {
+     "desc": "The unit to equip component on (if not self)",
+     "kind": "in",
+     "name": "Unit",
+     "type": "entity"
+    }
+   ],
+   "category": "Components",
+   "desc": "Unequips a component if it exists",
+   "exec_arg": null,
+   "explain": "Removes a component from a unit and places it into its inventory but only if free space is available.",
+   "icon": "icons/skin__Icons__Common__56x56__Detach.png",
+   "id": "unequip_component",
+   "name": "Unequip Component",
+   "sample": null,
+   "var_args": false
+  },
+  {
+   "altnames": [],
+   "args": [
+    {
+     "desc": "Component to wait for",
+     "kind": "in",
+     "name": "Component",
+     "type": "comp"
+    },
+    {
+     "desc": "Component (and index if multiple are equipped)",
+     "kind": "in",
+     "name": "Component/Index",
+     "type": "comp_num"
+    },
+    {
+     "desc": "Execution path if the component isn't currently working",
+     "kind": "exec",
+     "name": "Not Working",
+     "type": null
+    }
+   ],
+   "category": "Components",
+   "desc": "Waits for a component before continuing behavior",
+   "exec_arg": null,
+   "explain": "Waits on a specified component to finish their current work cycle and then resumes execution of the behavior",
+   "icon": "icons/skin__Icons__Special__Commands__Wait.png",
+   "id": "wait_component",
+   "name": "Wait Component",
+   "sample": "V02rMa9057Lu41kIyn329KtvP1mdoOq2yRWLc3BYvDV28Aqyl20Fjl11rAJLk22kZQc01oI",
+   "var_args": false
+  },
+  {
+   "altnames": [],
+   "args": [],
+   "category": "Flow",
+   "desc": "Breaks out of a loop",
+   "exec_arg": null,
+   "explain": "Breaks out of loops and continues running from the <hl>Done</> pin of the loop instruction.",
+   "icon": "icons/skin__Icons__Common__56x56__Deny.png",
+   "id": "last",
+   "name": "Break",
+   "sample": null,
+   "var_args": false
+  },
+  {
+   "altnames": [],
+   "args": [],
+   "category": "Flow",
+   "desc": "Call a subroutine",
+   "exec_arg": null,
+   "explain": "Runs a different behavior and then continues running the current behavior.",
+   "icon": null,
+   "id": "call",
+   "name": "Call",
+   "sample": null,
+   "var_args": true
+  },
+  {
+   "altnames": [],
+   "args": [],
+   "category": "Flow",
+   "desc": "Freestanding comment node",
+   "exec_arg": null,
+   "explain": "Adds a note to the behavior graph without running any gameplay action.\n\nComment nodes are for organizing larger behaviors. They do not continue execution through a normal output pin.",
+   "icon": null,
+   "id": "cmt",
+   "name": "Comment",
+   "sample": null,
+   "var_args": false
+  },
+  {
+   "altnames": [],
+   "args": [
+    {
+     "desc": "Label identifier",
+     "kind": "in",
+     "name": "Label",
+     "type": "any"
+    }
+   ],
+   "category": "Flow",
+   "desc": "Jumps execution to label with the same label id",
+   "exec_arg": null,
+   "explain": "Will jump to a location in the behavior specified by a <hl>Label</> instruction.\n\nJumps can be dynamic and passed via <bl>parameter</> or <bl>variable</>",
+   "icon": "icons/skin__Icons__Common__56x56__J Value.png",
+   "id": "jump",
+   "name": "Jump",
+   "sample": "5m3YxVw84XJFlw24tPSo1r2L8L3mKUrZ2SEiKA1NUiEH1MDB7y0QmVQm0Qz9aJ3hYzUj1tPR554Fop503HO9MG3M0r9Y3y90eu2MBd5m2xxcAA0962pa0oCuIy1cMU7G2iiUGY3Y4d1W2Nd5410aQYkf28dFvn3EQa3r3klEil1kXFpA0AbN7C2i2XeI0Mc4Oj",
+   "var_args": false
+  },
+  {
+   "altnames": [],
+   "args": [
+    {
+     "desc": "Label identifier",
+     "kind": "in",
+     "name": "Label",
+     "type": "any"
+    }
+   ],
+   "category": "Flow",
+   "desc": "Labels can be jumped to from anywhere in a behavior",
+   "exec_arg": null,
+   "explain": "Sets a label at a location in the behavior. You can make the behavior run instructions from the label by using the <hl>Jump</> instruction.",
+   "icon": "icons/skin__Icons__Special__Commands__Set Register.png",
+   "id": "label",
+   "name": "Label",
+   "sample": "5m3YxVw84XJFlw24tPSo1r2L8L3mKUrZ2SEiKA1NUiEH1MDB7y0QmVQm0Qz9aJ3hYzUj1tPR554Fop503HO9MG3M0r9Y3y90eu2MBd5m2xxcAA0962pa0oCuIy1cMU7G2iiUGY3Y4d1W2Nd5410aQYkf28dFvn3EQa3r3klEil1kXFpA0AbN7C2i2XeI0Mc4Oj",
+   "var_args": false
+  },
+  {
+   "altnames": [],
+   "args": [],
+   "category": "Flow",
+   "desc": "Run one instruction at a time",
+   "exec_arg": null,
+   "explain": "Will lock the behavior to run at one instruction per simulation tick, if you have previously Unlocked the behavior, returning it to the default behavior.",
+   "icon": "icons/skin__Icons__Common__56x56__Unlocked.png",
+   "id": "lock",
+   "name": "Lock",
+   "sample": null,
+   "var_args": false
+  },
+  {
+   "altnames": [],
+   "args": [],
+   "category": "Flow",
+   "desc": "Run event when the value of the specified parameter changes",
+   "exec_arg": null,
+   "explain": "Starts this branch when the selected behavior parameter changes value.\n\nThe watched parameter is selected in the node body. This is useful for behaviors that should react immediately when a controller register is edited or linked from another register.\n\n<hl>Node Settings</>\nParameter chooses which behavior parameter to watch. If no parameter is selected, no event watcher is installed.",
+   "icon": "icons/skin__Icons__Special__Commands__Make Order.png",
+   "id": "event_parameter",
+   "name": "Parameter Event",
+   "sample": null,
+   "var_args": false
+  },
+  {
+   "altnames": [],
+   "args": [],
+   "category": "Flow",
+   "desc": "Restart execution of the behavior",
+   "exec_arg": null,
+   "explain": "Restarts a behavior from the <hl>Program Start</> node.",
+   "icon": "icons/skin__Icons__Common__56x56__Deny.png",
+   "id": "restart",
+   "name": "Restart",
+   "sample": null,
+   "var_args": false
+  },
+  {
+   "altnames": [],
+   "args": [],
+   "category": "Flow",
+   "desc": "Return from a called sub-behavior, optionally continuing a named branch",
+   "exec_arg": null,
+   "explain": "Ends the current sub-behavior and returns to the behavior that called it.\n\nIf a branch name is entered on the node, the calling <hl>Call</> instruction exposes that branch with a pin output. Use named return branches to report outcomes such as Success, Failed, or Retry from reusable sub-behaviors.\n\n<hl>Node Settings</>\nBranch is the optional return branch name shown on callers of this behavior.",
+   "icon": "icons/skin__Icons__Common__56x56__Deny.png",
+   "id": "ret",
+   "name": "Return",
+   "sample": null,
+   "var_args": false
+  },
+  {
+   "altnames": [],
+   "args": [
+    {
+     "desc": "First",
+     "kind": "exec",
+     "name": "First",
+     "type": null
+    },
+    {
+     "desc": "Second",
+     "kind": "exec",
+     "name": "Second",
+     "type": null
+    },
+    {
+     "desc": "Third",
+     "kind": "exec",
+     "name": "Third",
+     "type": null
+    },
+    {
+     "desc": "Fourth",
+     "kind": "exec",
+     "name": "Fourth",
+     "type": null
+    },
+    {
+     "desc": "Last",
+     "kind": "exec",
+     "name": "Last",
+     "type": null
+    }
+   ],
+   "category": "Flow",
+   "desc": "Executes a series of branches in sequence",
+   "exec_arg": null,
+   "explain": "Runs each connected branch in order, then continues through <hl>Last</>.\n\nUnconnected optional branches are skipped. Use this when one condition should trigger several independent behavior sections without manually chaining them together.",
+   "icon": "icons/skin__Icons__Special__Commands__Count Item.png",
+   "id": "sequence",
+   "name": "Sequence",
+   "sample": null,
+   "var_args": false
+  },
+  {
+   "altnames": [
+    "Abort",
+    "Exit",
+    "Quit"
+   ],
+   "args": [],
+   "category": "Flow",
+   "desc": "Stops execution of the behavior",
+   "exec_arg": null,
+   "explain": "Stops running the current behavior.",
+   "icon": "icons/skin__Icons__Common__56x56__Deny.png",
+   "id": "exit",
+   "name": "Stop Behavior",
+   "sample": null,
+   "var_args": false
+  },
+  {
+   "altnames": [],
+   "args": [],
+   "category": "Flow",
+   "desc": "Run as many instructions as possible. Use wait instructions to throttle execution.",
+   "exec_arg": null,
+   "explain": "By default, behavior controllers run one instruction per tick. Unlock allows multiple instructions to execute within one tick until it hits a <hl>Wait Ticks</> instruction, the end of the behavior, or an instruction that takes time to execute such as a synchronous <hl>Move Unit</> instruction.\n\nIf more than the set number (default 1000) of instructions are executed in one tick then the behavior will abort or continue the next tick.\n\nNote: Running too many instructions in one tick can cause the game to slow down.",
+   "icon": "icons/skin__Icons__Common__56x56__Unlocked.png",
+   "id": "unlock",
+   "name": "Unlock",
+   "sample": null,
+   "var_args": false
+  },
+  {
+   "altnames": [],
+   "args": [
+    {
+     "desc": "Number of ticks to wait",
+     "kind": "in",
+     "name": "Time",
+     "type": "posinfnum"
+    }
+   ],
+   "category": "Flow",
+   "desc": "Pauses execution of the behavior until 1 or more ticks later",
+   "exec_arg": null,
+   "explain": "Will pause the current behavior for the specified number of ticks. There are 5 simulation ticks per second.",
+   "icon": "icons/skin__Icons__Special__Commands__Wait.png",
+   "id": "wait",
+   "name": "Wait Ticks",
+   "sample": null,
+   "var_args": false
+  },
+  {
+   "altnames": [],
+   "args": [
+    {
+     "desc": "Execution if it can't fit the item",
+     "kind": "exec",
+     "name": "Can't Fit",
+     "type": null
+    },
+    {
+     "desc": "Item or target reference and amount to check",
+     "kind": "in",
+     "name": "Item",
+     "type": "item_num"
+    },
+    {
+     "desc": "The unit to check for (if not self)",
+     "kind": "in",
+     "name": "Unit",
+     "type": "entity"
+    }
+   ],
+   "category": "Inventory",
+   "desc": "Checks if free space is available for an item and amount",
+   "exec_arg": null,
+   "explain": "Checks if a unit has enough inventory space to store a given item and quantity.\n\nBesides an item identifier, a target reference to a resource node, dropped item or dockable unit can be passed.",
+   "icon": "icons/skin__Icons__Special__Commands__Count Free Space.png",
+   "id": "checkfreespace",
+   "name": "Check Space for Item",
+   "sample": null,
+   "var_args": false
+  },
+  {
+   "altnames": [],
+   "args": [
+    {
+     "desc": "Item to count",
+     "kind": "in",
+     "name": "Item",
+     "type": "item"
+    },
+    {
+     "desc": "Number of this item in inventory or empty if none exist",
+     "kind": "out",
+     "name": "Result",
+     "type": null
+    },
+    {
+     "desc": "The unit to check for (if not self)",
+     "kind": "in",
+     "name": "Unit",
+     "type": "entity"
+    }
+   ],
+   "category": "Inventory",
+   "desc": "Counts the number of the passed item contained in the unit's inventory",
+   "exec_arg": null,
+   "explain": "Counts how many of a specific item is stored in a unit's inventory.\n\nYou can request how many items are <hl>Remaining</> in the unit or how many are <hl>Reserved</>.",
+   "icon": "icons/skin__Icons__Special__Commands__Count Item.png",
+   "id": "count_item",
+   "name": "Count Items",
+   "sample": "V058hik2woTaI21cbOz00W1gr22TIuo1kNaSL20D0P300UuuY3HEnhN02q3fd21cPWy39I8mL1or2Op29Kcbj25sxo500UuuYm",
+   "var_args": false
+  },
+  {
+   "altnames": [],
+   "args": [
+    {
+     "desc": "Number of slots of this type",
+     "kind": "out",
+     "name": "Result",
+     "type": null
+    },
+    {
+     "desc": "The unit to check for (if not self)",
+     "kind": "in",
+     "name": "Unit",
+     "type": "entity"
+    }
+   ],
+   "category": "Inventory",
+   "desc": "Returns the number of slots in this unit of the given type",
+   "exec_arg": null,
+   "explain": "This instruction returns the unit and the number of slots found using the search type.\n\nReturn type can be selected from the dropdown menu for a specific slot type or <bl>ALL</>.",
+   "icon": "icons/skin__Icons__Special__Commands__Count Item.png",
+   "id": "count_slots",
+   "name": "Count Slots",
+   "sample": null,
+   "var_args": false
+  },
+  {
+   "altnames": [],
+   "args": [
+    {
+     "desc": "Unit or destination to bring items to",
+     "kind": "in",
+     "name": "Destination",
+     "type": "entity"
+    },
+    {
+     "desc": "Item and amount to drop off",
+     "kind": "in",
+     "name": "Item / Amount",
+     "type": "item_num"
+    },
+    {
+     "desc": "If path to destination was blocked",
+     "kind": "exec",
+     "name": "Path Blocked",
+     "type": null
+    }
+   ],
+   "category": "Inventory",
+   "desc": "Drop off items at a unit or location",
+   "exec_arg": null,
+   "explain": "Drops off items to a unit or location on the ground.\n\nAn optional <hl>Item/Amount</> can be specified, or default to all items in inventory.\n\n<bl>Up to Amount</> means it will only drop off up to that many items from its inventory\n<bl>Specified Amount</> will attempt to transfer that many items when dropping off",
+   "icon": "icons/skin__Icons__Special__Commands__Drop Items.png",
+   "id": "dodrop",
+   "name": "Drop Off Items",
+   "sample": "4W3bEIye3fwNjk3JECPg0y39MG3hY0aB1ec5xT1UMwde1Zo3HO0gAAgb12wbKZ1UOcsF0LrwGE49YVIh2SYWFg0glIqD2VsJgH1WSiu53zcym80tUIMz2mzZEP0ol6XE0k9G5N001DOZ3zge2Ep",
+   "var_args": false
+  },
+  {
+   "altnames": [],
+   "args": [
+    {
+     "desc": "",
+     "kind": "out",
+     "name": "Source",
+     "type": null
+    },
+    {
+     "desc": "",
+     "kind": "out",
+     "name": "Target",
+     "type": null
+    },
+    {
+     "desc": "",
+     "kind": "out",
+     "name": "Amount",
+     "type": null
+    }
+   ],
+   "category": "Inventory",
+   "desc": "Gets the source, target, and amount data from the current active order",
+   "exec_arg": null,
+   "explain": "Returns the current order or task assigned to the unit.",
+   "icon": "icons/skin__Icons__Special__Commands__Make Order.png",
+   "id": "get_active_order",
+   "name": "Get Active Order",
+   "sample": null,
+   "var_args": false
+  },
+  {
+   "altnames": [],
+   "args": [
+    {
+     "desc": "",
+     "kind": "out",
+     "name": "Item",
+     "type": null
+    },
+    {
+     "desc": "No items in inventory",
+     "kind": "exec",
+     "name": "No Items",
+     "type": null
+    }
+   ],
+   "category": "Inventory",
+   "desc": "Reads the first item in the inventory of the unit",
+   "exec_arg": null,
+   "explain": "Retrieves a reference to the first item from the unit's inventory. Diverts logic if no items are found.",
+   "icon": "icons/skin__Icons__Special__Commands__Count Item.png",
+   "id": "get_inventory_item",
+   "name": "Get First Item",
+   "sample": null,
+   "var_args": false
+  },
+  {
+   "altnames": [],
+   "args": [
+    {
+     "desc": "The first locked item id with no item",
+     "kind": "out",
+     "name": "Item",
+     "type": null
+    }
+   ],
+   "category": "Inventory",
+   "desc": "Gets the first item where the locked slot exists but there is no item in it",
+   "exec_arg": null,
+   "explain": "<img image=\"Main/textures/behaviors/get_first_locked_id2.png\"/>\n\nReturns the first locked slot without any items in it.\n\n<img image=\"Main/textures/behaviors/get_first_locked_id1.png\"/>",
+   "icon": "icons/skin__Icons__Special__Commands__Compare Values.png",
+   "id": "get_first_locked_0",
+   "name": "Get First Locked Id",
+   "sample": null,
+   "var_args": false
+  },
+  {
+   "altnames": [],
+   "args": [
+    {
+     "desc": "Slot index",
+     "kind": "in",
+     "name": "Index",
+     "type": "posnum"
+    },
+    {
+     "desc": "",
+     "kind": "out",
+     "name": "Item",
+     "type": null
+    },
+    {
+     "desc": "Item not found",
+     "kind": "exec",
+     "name": "No Item",
+     "type": null
+    }
+   ],
+   "category": "Inventory",
+   "desc": "Reads the item contained in the specified slot index",
+   "exec_arg": null,
+   "explain": "Returns the index of a specific item from the inventory.",
+   "icon": "icons/skin__Icons__Special__Commands__Count Item.png",
+   "id": "get_inventory_item_index",
+   "name": "Get Inventory Item",
+   "sample": null,
+   "var_args": false
+  },
+  {
+   "altnames": [],
+   "args": [
+    {
+     "desc": "",
+     "kind": "out",
+     "name": "Result",
+     "type": null
+    },
+    {
+     "desc": "The unit to check for (if not self)",
+     "kind": "in",
+     "name": "Unit",
+     "type": "entity"
+    }
+   ],
+   "category": "Inventory",
+   "desc": "Returns the total contained in inventory",
+   "exec_arg": null,
+   "explain": "Returns the total number of all items in the inventory.",
+   "icon": "icons/skin__Icons__Special__Commands__Count Item.png",
+   "id": "get_inventory_total",
+   "name": "Get Inventory Total",
+   "sample": null,
+   "var_args": false
+  },
+  {
+   "altnames": [],
+   "args": [
+    {
+     "desc": "The item to check",
+     "kind": "in",
+     "name": "Item",
+     "type": "frame_item"
+    },
+    {
+     "desc": "",
+     "kind": "out",
+     "name": "Result",
+     "type": null
+    }
+   ],
+   "category": "Inventory",
+   "desc": "Gets information on an item",
+   "exec_arg": null,
+   "explain": "Returns data about a specific item such as the <bl>Maximum Stack</> or <bl>Range</>.\n\nReturn type info can be selected from the dropdown menu.",
+   "icon": "icons/skin__Icons__Special__Commands__Count Item.png",
+   "id": "get_item_info",
+   "name": "Get Item Info",
+   "sample": null,
+   "var_args": false
+  },
+  {
+   "altnames": [],
+   "args": [
+    {
+     "desc": "Item to count",
+     "kind": "in",
+     "name": "Item",
+     "type": "item"
+    },
+    {
+     "desc": "Max Stack",
+     "kind": "out",
+     "name": "Max Stack",
+     "type": null
+    }
+   ],
+   "category": "Inventory",
+   "desc": "Returns the amount an item can stack to",
+   "exec_arg": null,
+   "explain": "Returns the maximum stack size for a specific item.",
+   "icon": "icons/skin__Icons__Special__Commands__Count Item.png",
+   "id": "get_max_stack",
+   "name": "Get Max Stack",
+   "sample": null,
+   "var_args": false
+  },
+  {
+   "altnames": [],
+   "args": [
+    {
+     "desc": "Item or target reference to check",
+     "kind": "in",
+     "name": "Item",
+     "type": "item"
+    },
+    {
+     "desc": "Number of a specific item that can fit on a unit",
+     "kind": "out",
+     "name": "Result",
+     "type": null
+    },
+    {
+     "desc": "The unit to check for (if not self)",
+     "kind": "in",
+     "name": "Unit",
+     "type": "entity"
+    }
+   ],
+   "category": "Inventory",
+   "desc": "Returns how many of the input item can fit in the inventory",
+   "exec_arg": null,
+   "explain": "Calculates how many of a specific item can fit into a unit's inventory.\n\nBesides an item identifier, a target reference to a resource node, dropped item or dockable unit can be passed.",
+   "icon": "icons/skin__Icons__Special__Commands__Count Free Space.png",
+   "id": "getfreespace",
+   "name": "Get Space for Item",
+   "sample": null,
+   "var_args": false
+  },
+  {
+   "altnames": [],
+   "args": [
+    {
+     "desc": "Item to count",
+     "kind": "in",
+     "name": "Item",
+     "type": "item_num"
+    },
+    {
+     "desc": "have the specified item",
+     "kind": "exec",
+     "name": "Have Item",
+     "type": null
+    },
+    {
+     "desc": "The unit to check for (if not self)",
+     "kind": "in",
+     "name": "Unit",
+     "type": "entity"
+    }
+   ],
+   "category": "Inventory",
+   "desc": "Checks if you have at least a specified amount of an item",
+   "exec_arg": null,
+   "explain": "Checks if a unit possesses a given item in its inventory and divert logic if the item exists.",
+   "icon": "icons/skin__Icons__Special__Commands__Count Item.png",
+   "id": "have_item",
+   "name": "Have Item",
+   "sample": null,
+   "var_args": false
+  },
+  {
+   "altnames": [],
+   "args": [
+    {
+     "desc": "Individual slot to check",
+     "kind": "in",
+     "name": "Slot Index",
+     "type": "posnum"
+    },
+    {
+     "desc": "Where to continue if inventory slot is locked",
+     "kind": "exec",
+     "name": "Is Locked",
+     "type": null
+    }
+   ],
+   "category": "Inventory",
+   "desc": "Check if a specific item slot is locked",
+   "exec_arg": null,
+   "explain": "Checks if an item slot of the inventory is locked and diverts logic depending on the result.",
+   "icon": "icons/skin__Icons__Special__Commands__Count Free Space.png",
+   "id": "is_fixed",
+   "name": "Is Item Slot Locked",
+   "sample": null,
+   "var_args": false
+  },
+  {
+   "altnames": [],
+   "args": [
+    {
+     "desc": "Item type to try locking to the slots",
+     "kind": "in",
+     "name": "Item",
+     "type": "item_num"
+    },
+    {
+     "desc": "Individual slot to lock",
+     "kind": "in",
+     "name": "Slot Index",
+     "type": "posnum"
+    }
+   ],
+   "category": "Inventory",
+   "desc": "Locks one or all item slots to a given item",
+   "exec_arg": null,
+   "explain": "If the specified item is empty, slots will be locked as empty. Otherwise, only slots with a matching type are modified (i.e. Storage or Gas).",
+   "icon": "icons/skin__Icons__Special__Commands__Count Free Space.png",
+   "id": "lock_slots",
+   "name": "Lock Item Slots",
+   "sample": "2d3bEIye2qnppo1wlqdV2piXHJ4colJi49hpUS49FnY40DeO5V1nK8gH4JRU453rnJr82huMTb1NlveV1qm7Hu1DhRzS3INCCr06d0Qc",
+   "var_args": false
+  },
+  {
+   "altnames": [],
+   "args": [
+    {
+     "desc": "Unit to take items from",
+     "kind": "in",
+     "name": "Source",
+     "type": "entity"
+    },
+    {
+     "desc": "Item and amount to pick up",
+     "kind": "in",
+     "name": "Item / Amount",
+     "type": "item_num"
+    },
+    {
+     "desc": "If path to destination was blocked",
+     "kind": "exec",
+     "name": "Path Blocked",
+     "type": null
+    }
+   ],
+   "category": "Inventory",
+   "desc": "Picks up items from a unit",
+   "exec_arg": null,
+   "explain": "Picks up items from a unit.\n\nIf an <hl>Item/Amount</> is specified then it will only try to pick up that many.\n\n<bl>Up to Amount</> means it will only pick up to that many items into its inventory\n<bl>Specified Amount</> will attempt to transfer that many items when picking up",
+   "icon": "icons/skin__Icons__Special__Commands__Pick Up Items.png",
+   "id": "dopickup",
+   "name": "Pick Up Items",
+   "sample": "4W3bEIye3fwNjk3JECPg0y39MG3hY0aB1ec5xT1UMwde1Zo3HO0gAAgb12wbKZ1UOcsF0LrwGE49YVIh2SYWFg0glIqD2VsJgH1WSiu53zcym80tUIMz2mzZEP0ol6XE0k9G5N001DOZ3zge2Ep",
+   "var_args": false
+  },
+  {
+   "altnames": [],
+   "args": [
+    {
+     "desc": "Item and amount to order",
+     "kind": "in",
+     "name": "Item",
+     "type": "item_num"
+    },
+    {
+     "desc": "Optionally request on a specific logistics channel (1-4)",
+     "kind": "in",
+     "name": "Channel",
+     "type": "posnum"
+    }
+   ],
+   "category": "Inventory",
+   "desc": "Requests an item if it doesn't exist in the inventory",
+   "exec_arg": null,
+   "explain": "Requests a specific amount of a specific item from the logistics system. The request remains valid as long as the behavior is active.\n\nInfinite requests will request into all available slots but do not continue to request once items are taken out unless the instruction called again",
+   "icon": "icons/skin__Icons__Special__Commands__Make Order.png",
+   "id": "request_item",
+   "name": "Request Item",
+   "sample": "V02rMa900Zlp221cKrw34kYhJ1meMtZ25rrbw07Fz2w24kaMu28DbjZ1rBxEt23ezW900A",
+   "var_args": false
+  },
+  {
+   "altnames": [],
+   "args": [
+    {
+     "desc": "Item and amount to order",
+     "kind": "in",
+     "name": "Item",
+     "type": "item_num"
+    },
+    {
+     "desc": "Optionally request on a specific logistics channel (1-4)",
+     "kind": "in",
+     "name": "Channel",
+     "type": "posnum"
+    }
+   ],
+   "category": "Inventory",
+   "desc": "Requests up to a specified amount of an item and waits until that amount exists in inventory",
+   "exec_arg": null,
+   "explain": "Waits until a previously requested item or event has completed.",
+   "icon": "icons/skin__Icons__Special__Commands__Make Order.png",
+   "id": "request_wait",
+   "name": "Request Wait",
+   "sample": null,
+   "var_args": false
+  },
+  {
+   "altnames": [],
+   "args": [],
+   "category": "Inventory",
+   "desc": "Sorts Storage Containers on Unit",
+   "exec_arg": null,
+   "explain": "Sorts items in the storage into an efficient order and combines stacks together.",
+   "icon": "icons/skin__Icons__Common__32x32__Sort.png",
+   "id": "sort_storage",
+   "name": "Sort Storage",
+   "sample": null,
+   "var_args": false
+  },
+  {
+   "altnames": [],
+   "args": [
+    {
+     "desc": "Individual slot to unlock",
+     "kind": "in",
+     "name": "Slot Index",
+     "type": "posnum"
+    }
+   ],
+   "category": "Inventory",
+   "desc": "Unlocks one or all item slots",
+   "exec_arg": null,
+   "explain": "",
+   "icon": "icons/skin__Icons__Special__Commands__Count Free Space.png",
+   "id": "unlock_slots",
+   "name": "Unlock Item Slots",
+   "sample": null,
+   "var_args": false
+  },
+  {
+   "altnames": [],
+   "args": [
+    {
+     "desc": "Item or unit to check",
+     "kind": "in",
+     "name": "Input",
+     "type": "data"
+    }
+   ],
+   "category": "Logic",
+   "desc": "Diverts the program depending on the category of the passed value",
+   "exec_arg": {
+    "desc": "Where to continue if there is no match",
+    "name": "No Match"
+   },
+   "explain": "Switches to different execution paths based on an input value.",
+   "icon": "icons/skin__Icons__Special__Commands__Compare Values.png",
+   "id": "category",
+   "name": "Category Switch",
+   "sample": null,
+   "var_args": true
+  },
+  {
+   "altnames": [],
+   "args": [
+    {
+     "desc": "Where to continue if the values differ",
+     "kind": "exec",
+     "name": "If Different",
+     "type": null
+    },
+    {
+     "desc": "",
+     "kind": "in",
+     "name": "Value 1",
+     "type": null
+    },
+    {
+     "desc": "",
+     "kind": "in",
+     "name": "Value 2",
+     "type": null
+    }
+   ],
+   "category": "Logic",
+   "desc": "Compares two values for full equality",
+   "exec_arg": {
+    "desc": "Where to continue if the values are the same",
+    "name": "If Equal"
+   },
+   "explain": "Checks if both the <hl>data part</> (identifier, target reference or coordinate) and <hl>numerical part</> of two values are equal and continues execution based on the result.",
+   "icon": "icons/skin__Icons__Special__Commands__Compare Values.png",
+   "id": "compare_register",
+   "name": "Compare",
+   "sample": null,
+   "var_args": false
+  },
+  {
+   "altnames": [
+    "Compare Unit"
+   ],
+   "args": [
+    {
+     "desc": "Where to continue if the data parts differ",
+     "kind": "exec",
+     "name": "If Different",
+     "type": null
+    },
+    {
+     "desc": "The value to check with",
+     "kind": "in",
+     "name": "Value",
+     "type": "data"
+    },
+    {
+     "desc": "The number to check against",
+     "kind": "in",
+     "name": "Compare",
+     "type": "data"
+    }
+   ],
+   "category": "Logic",
+   "desc": "Compare the data part (identifier, target reference or coordinate) of two values",
+   "exec_arg": {
+    "desc": "Where to continue if the data parts are the same",
+    "name": "If Equal"
+   },
+   "explain": "Checks if the inputs contain the same <hl>data part</> (identifier, target reference or coordinate) and continues execution based on the result.",
+   "icon": "icons/skin__Icons__Special__Commands__Compare Values.png",
+   "id": "compare_data",
+   "name": "Compare Data",
+   "sample": "V02rMaA1CVygy1rAMqo0007ku00XOHi289lCC1z4boV23ezW221c39c07OOYi1CVzpA22TJ3325rsXl1mZxi922kYAG01oW",
+   "var_args": false
+  },
+  {
+   "altnames": [
+    "<",
+    "=",
+    ">",
+    "If Equal",
+    "If Larger",
+    "If Smaller",
+    "Number Greater Than",
+    "Number Less Than"
+   ],
+   "args": [
+    {
+     "desc": "Where to continue if Value is larger than Compare",
+     "kind": "exec",
+     "name": "If Larger",
+     "type": null
+    },
+    {
+     "desc": "Where to continue if Value is smaller than Compare",
+     "kind": "exec",
+     "name": "If Smaller",
+     "type": null
+    },
+    {
+     "desc": "The value to check with",
+     "kind": "in",
+     "name": "Value",
+     "type": "num"
+    },
+    {
+     "desc": "The number to check against",
+     "kind": "in",
+     "name": "Compare",
+     "type": "num"
+    }
+   ],
+   "category": "Logic",
+   "desc": "Divert program depending on the numbers of Value and Compare",
+   "exec_arg": {
+    "desc": "Where to continue if the numerical values are the same",
+    "name": "If Equal"
+   },
+   "explain": "Compares two numerical values and diverts logic depending on whether one is larger or smaller or both the same.",
+   "icon": "icons/skin__Icons__Special__Commands__Compare Values.png",
+   "id": "check_number",
+   "name": "Compare Number",
+   "sample": null,
+   "var_args": false
+  },
+  {
+   "altnames": [
+    "Compare Item",
+    "Is A"
+   ],
+   "args": [
+    {
+     "desc": "Where to continue if the types differ",
+     "kind": "exec",
+     "name": "If Different",
+     "type": null
+    },
+    {
+     "desc": "",
+     "kind": "in",
+     "name": "Item/Unit",
+     "type": "frame_item"
+    },
+    {
+     "desc": "",
+     "kind": "in",
+     "name": "Item/Unit",
+     "type": "frame_item"
+    }
+   ],
+   "category": "Logic",
+   "desc": "Compares item or unit types",
+   "exec_arg": {
+    "desc": "Where to continue if the types are the same",
+    "name": "If Equal"
+   },
+   "explain": "Checks if the inputs are of the same <hl>type</> and continues execution based on the result. Two inputs that don't denote a type will be treated as equal.",
+   "icon": "icons/skin__Icons__Special__Commands__Compare Values.png",
+   "id": "compare_type",
+   "name": "Compare Type",
+   "sample": "3X3bEIye3Ws2zI1vrccS1GoXMX07HSFF1bRCNE17PfAn12QQs91US35J2fs4Ba0n7R082RvSGF2Z9Y9m2huVZ50FlMsE0QCZ3539VOuz0q0wH32aQ9vc3l5CDH00RCNR0Ypkum0xJ",
+   "var_args": false
+  },
+  {
+   "altnames": [],
+   "args": [
+    {
+     "desc": "Data to test",
+     "kind": "in",
+     "name": "Data",
+     "type": null
+    },
+    {
+     "desc": "Resources or materials",
+     "kind": "exec",
+     "name": "Inventory Item",
+     "type": null
+    },
+    {
+     "desc": "Components of various sizes",
+     "kind": "exec",
+     "name": "Component Item",
+     "type": null
+    },
+    {
+     "desc": "Unit/building/object types",
+     "kind": "exec",
+     "name": "Type",
+     "type": null
+    },
+    {
+     "desc": "Color/filter/label values",
+     "kind": "exec",
+     "name": "Information Value",
+     "type": null
+    },
+    {
+     "desc": "Research technology values",
+     "kind": "exec",
+     "name": "Research Value",
+     "type": null
+    },
+    {
+     "desc": "World coordinate",
+     "kind": "exec",
+     "name": "Coordinate",
+     "type": null
+    },
+    {
+     "desc": "Reference to an object in the world",
+     "kind": "exec",
+     "name": "Target Reference",
+     "type": null
+    }
+   ],
+   "category": "Logic",
+   "desc": "Diverts the program depending on the type of data",
+   "exec_arg": {
+    "desc": "Where to continue if there is no match",
+    "name": "No Match"
+   },
+   "explain": "Continues execution of the behavior depending on what is contained by the data part of the passed <hl>Data</> value.\n\nOutput pins not connected will continue with 'No Match'.",
+   "icon": "icons/skin__Icons__Common__56x56__Processing.png",
+   "id": "data_type",
+   "name": "Data Type Switch",
+   "sample": null,
+   "var_args": false
+  },
+  {
+   "altnames": [],
+   "args": [
+    {
+     "desc": "Value to check",
+     "kind": "in",
+     "name": "Value",
+     "type": null
+    },
+    {
+     "desc": "Where to continue if the value is empty",
+     "kind": "exec",
+     "name": "Empty",
+     "type": null
+    },
+    {
+     "desc": "Where to continue if the value exists",
+     "kind": "exec",
+     "name": "Has Value",
+     "type": null
+    }
+   ],
+   "category": "Logic",
+   "desc": "Checks a value if it is empty",
+   "exec_arg": null,
+   "explain": "Checks the passed value and if it is empty diverts logic using the result.",
+   "icon": "icons/skin__Icons__Special__Commands__Compare Values.png",
+   "id": "is_empty",
+   "name": "Is Empty",
+   "sample": null,
+   "var_args": false
+  },
+  {
+   "altnames": [],
+   "args": [
+    {
+     "desc": "Unit to Filter, defaults to Self",
+     "kind": "in",
+     "name": "Unit",
+     "type": "entity"
+    },
+    {
+     "desc": "Filter to check",
+     "kind": "in",
+     "name": "Filter",
+     "type": "radar"
+    },
+    {
+     "desc": "Second Filter",
+     "kind": "in",
+     "name": "Filter",
+     "type": "radar"
+    },
+    {
+     "desc": "Third Filter",
+     "kind": "in",
+     "name": "Filter",
+     "type": "radar"
+    },
+    {
+     "desc": "Did not match filter",
+     "kind": "exec",
+     "name": "Failed",
+     "type": null
+    }
+   ],
+   "category": "Logic",
+   "desc": "Filters the passed unit",
+   "exec_arg": null,
+   "explain": "Compares two values and diverts logic depending on the result.",
+   "icon": "icons/skin__Icons__Special__Commands__Compare Values.png",
+   "id": "match",
+   "name": "Match",
+   "sample": null,
+   "var_args": false
+  },
+  {
+   "altnames": [],
+   "args": [
+    {
+     "desc": "A is nearer (or equal)",
+     "kind": "exec",
+     "name": "A",
+     "type": null
+    },
+    {
+     "desc": "B is nearer",
+     "kind": "exec",
+     "name": "B",
+     "type": null
+    },
+    {
+     "desc": "",
+     "kind": "in",
+     "name": "Unit A",
+     "type": "entity"
+    },
+    {
+     "desc": "",
+     "kind": "in",
+     "name": "Unit B",
+     "type": "entity"
+    },
+    {
+     "desc": "Closest unit",
+     "kind": "out",
+     "name": "Closest",
+     "type": null
+    }
+   ],
+   "category": "Logic",
+   "desc": "Branches based on which unit is closer, optional branches for closer unit",
+   "exec_arg": null,
+   "explain": "Passing two <hl>Units</> will continue execution based on which one is closer to the unit running the behavior. An option parameter can also be used to get which unit is closer.",
+   "icon": "icons/skin__Icons__Special__Commands__Closest Enemy.png",
+   "id": "select_nearest",
+   "name": "Select Nearest",
+   "sample": null,
+   "var_args": false
+  },
+  {
+   "altnames": [],
+   "args": [
+    {
+     "desc": "Item or unit to check",
+     "kind": "in",
+     "name": "Input",
+     "type": "data"
+    }
+   ],
+   "category": "Logic",
+   "desc": "Diverts the program depending on the passed value",
+   "exec_arg": {
+    "desc": "Where to continue if there is no match",
+    "name": "No Match"
+   },
+   "explain": "Switches to different execution paths based on an input value.",
+   "icon": "icons/skin__Icons__Special__Commands__Compare Values.png",
+   "id": "switch",
+   "name": "Switch",
+   "sample": null,
+   "var_args": true
+  },
+  {
+   "altnames": [
+    "Check Destroyed",
+    "Unit Type"
+   ],
+   "args": [
+    {
+     "desc": "The target reference to check",
+     "kind": "in",
+     "name": "Target Reference",
+     "type": "entity"
+    },
+    {
+     "desc": "Where to continue if it is a building",
+     "kind": "exec",
+     "name": "Building",
+     "type": null
+    },
+    {
+     "desc": "Where to continue if it is a moving unit",
+     "kind": "exec",
+     "name": "Unit",
+     "type": null
+    },
+    {
+     "desc": "Where to continue if it is a construction site",
+     "kind": "exec",
+     "name": "Construction",
+     "type": null
+    },
+    {
+     "desc": "Where to continue if it is a wall",
+     "kind": "exec",
+     "name": "Wall",
+     "type": null
+    },
+    {
+     "desc": "Where to continue if it is a gate",
+     "kind": "exec",
+     "name": "Gate",
+     "type": null
+    },
+    {
+     "desc": "Where to continue if it is a foundation",
+     "kind": "exec",
+     "name": "Foundation",
+     "type": null
+    },
+    {
+     "desc": "Where to continue if it is a dropped item",
+     "kind": "exec",
+     "name": "Dropped Item",
+     "type": null
+    },
+    {
+     "desc": "Where to continue if it is a resource node",
+     "kind": "exec",
+     "name": "Resource",
+     "type": null
+    },
+    {
+     "desc": "Where to continue if it is a reference to a destroyed object",
+     "kind": "exec",
+     "name": "Destroyed Object",
+     "type": null
+    }
+   ],
+   "category": "Logic",
+   "desc": "Diverts the program depending on the type of a target reference",
+   "exec_arg": {
+    "desc": "Where to continue if there is no match",
+    "name": "No Match"
+   },
+   "explain": "Continues execution of the behavior depending on the type of the passed <hl>Target Reference</>.\n\nOutput pins not connected will continue with 'No Match'.",
+   "icon": "icons/skin__Icons__Special__Commands__Compare Values.png",
+   "id": "entity_type",
+   "name": "Target Type Switch",
+   "sample": "6W3YxVw81l9GKn2WCHGi0gj82b0g6aYz2vmKaq065ucK3CmCWp1vfP4E2H7Du24HyWfh2S9odm2unxFm1ZO5Nm31faUf2ntqRd0vOFMP13x0s72wB42D2bgl5M1OVg801NWdOF3rw96g00s4gL0x5PUT1nI3uf08dxmi27v6e23DoVNK1HPv",
+   "var_args": false
+  },
+  {
+   "altnames": [],
+   "args": [
+    {
+     "desc": "Where to continue if the check failed",
+     "kind": "exec",
+     "name": "Failed",
+     "type": null
+    },
+    {
+     "desc": "The unit to check (if not self)",
+     "kind": "in",
+     "name": "Unit",
+     "type": "entity"
+    }
+   ],
+   "category": "Logistics",
+   "desc": "Divert program depending on logistics settings",
+   "exec_arg": null,
+   "explain": "Allows checking one or more logistics settings on a unit.\n\nClick the <hl>Add Item</> button to add specific settings to check against.",
+   "icon": "icons/skin__Icons__Common__56x56__Network.png",
+   "id": "check_logistics_options",
+   "name": "Check Logistics",
+   "sample": null,
+   "var_args": false
+  },
+  {
+   "altnames": [],
+   "args": [
+    {
+     "desc": "Item to count",
+     "kind": "in",
+     "name": "Item",
+     "type": "item"
+    },
+    {
+     "desc": "Number of this item in your faction",
+     "kind": "out",
+     "name": "Result",
+     "type": null
+    },
+    {
+     "desc": "Execution path when none of this item exists in your faction",
+     "kind": "exec",
+     "name": "None",
+     "type": null
+    }
+   ],
+   "category": "Logistics",
+   "desc": "Counts the number of the passed item in your logistics network",
+   "exec_arg": null,
+   "explain": "Counts how many of the selected item is available to the faction.\n\nThe count comes from faction storage/logistics availability. If the input is not an item, <hl>Result</> is cleared. If the item count is zero, execution continues through <hl>None</>.",
+   "icon": "icons/skin__Icons__Special__Commands__Count Item.png",
+   "id": "faction_item_amount",
+   "name": "Faction Item Amount",
+   "sample": null,
+   "var_args": false
+  },
+  {
+   "altnames": [],
+   "args": [
+    {
+     "desc": "The unit or coordinate to check for (if not self)",
+     "kind": "in",
+     "name": "Target",
+     "type": "coord"
+    },
+    {
+     "desc": "Numerical value of the grid information",
+     "kind": "out",
+     "name": "Result",
+     "type": null
+    },
+    {
+     "desc": "",
+     "kind": "exec",
+     "name": "No Grid",
+     "type": null
+    }
+   ],
+   "category": "Logistics",
+   "desc": "Gets power grid information about a given location",
+   "exec_arg": null,
+   "explain": "Returns power grid information from a location inside the logistics network.\n\nThe type of information returned can be selected from the dropdown menu.",
+   "icon": "icons/skin__Icons__Special__Commands__Scan.png",
+   "id": "get_grid_info",
+   "name": "Get Grid Info",
+   "sample": null,
+   "var_args": false
+  },
+  {
+   "altnames": [],
+   "args": [
+    {
+     "desc": "Unit or coordinate",
+     "kind": "in",
+     "name": "Target",
+     "type": "coord"
+    },
+    {
+     "desc": "If not inside a logistics network",
+     "kind": "exec",
+     "name": "Outside",
+     "type": null
+    }
+   ],
+   "category": "Logistics",
+   "desc": "Checks if a unit or coordinates is in the logistics network",
+   "exec_arg": {
+    "desc": "Where to continue if unit or coordinate is in a logistics network",
+    "name": "Inside"
+   },
+   "explain": "Diverts logic depending on whether a unit or coordinate is inside a logistics network.",
+   "icon": "icons/skin__Icons__Common__56x56__Power.png",
+   "id": "is_logistics",
+   "name": "Is Inside Logistics Network",
+   "sample": null,
+   "var_args": false
+  },
+  {
+   "altnames": [],
+   "args": [
+    {
+     "desc": "First Unit or Coordinate",
+     "kind": "in",
+     "name": "Unit",
+     "type": "entity"
+    },
+    {
+     "desc": "Second Unit or Coordinate",
+     "kind": "in",
+     "name": "Unit",
+     "type": "entity"
+    },
+    {
+     "desc": "Different logistics networks",
+     "kind": "exec",
+     "name": "Different",
+     "type": null
+    }
+   ],
+   "category": "Logistics",
+   "desc": "Checks if two units or coordinates are in the same logistics network",
+   "exec_arg": {
+    "desc": "Where to continue if both units or coordinates are in the same logistics network",
+    "name": "Same Grid"
+   },
+   "explain": "Returns true if the two entities are on the same logistics network.",
+   "icon": "icons/skin__Icons__Common__56x56__Power.png",
+   "id": "is_same_grid",
+   "name": "Is Same Grid",
+   "sample": null,
+   "var_args": false
+  },
+  {
+   "altnames": [],
+   "args": [
+    {
+     "desc": "Target unit",
+     "kind": "in",
+     "name": "Target",
+     "type": "entity"
+    },
+    {
+     "desc": "Item and amount to transfer",
+     "kind": "in",
+     "name": "Item",
+     "type": "item_num"
+    }
+   ],
+   "category": "Logistics",
+   "desc": "Transfers an Item to another Unit",
+   "exec_arg": null,
+   "explain": "Transfer items or resources between the inventories of units.",
+   "icon": "icons/skin__Icons__Special__Commands__Make Order.png",
+   "id": "order_transfer",
+   "name": "Order Transfer To",
+   "sample": null,
+   "var_args": false
+  },
+  {
+   "altnames": [],
+   "args": [],
+   "category": "Logistics",
+   "desc": "Request Inventory to be sent to nearest shared storage with corresponding locked item slots",
+   "exec_arg": null,
+   "explain": "Create orders to send the inventory of this unit to shared storage. Will only work if free space is available in locked item slots on an external unit equipped with a Shared Storage component.",
+   "icon": "icons/skin__Icons__Special__Commands__Make Order.png",
+   "id": "order_to_shared_storage",
+   "name": "Order to Shared Storage",
+   "sample": null,
+   "var_args": false
+  },
+  {
+   "altnames": [],
+   "args": [],
+   "category": "Logistics",
+   "desc": "Sets logistics settings on a unit",
+   "exec_arg": null,
+   "explain": "Allows customization of the unit's logistic settings.\n\nClick the <hl>Add Item</> button to add specific settings to modify.",
+   "icon": "icons/skin__Icons__Common__56x56__Network.png",
+   "id": "set_logistics_options",
+   "name": "Set Logistics",
+   "sample": "2i3flt3g43MHy42CkT121UP6Yj0JlyqH3blvYp12jvHB3Z8O1I3cRcuK13mqwz3cMEYr3cZLWf0g2H8j3cDS2L0RImB10trpdK1nVgZI1MR7684Gjv",
+   "var_args": false
+  },
+  {
+   "altnames": [],
+   "args": [
+    {
+     "desc": "Maximum range (if not own visibility range)",
+     "kind": "in",
+     "name": "Max Range",
+     "type": "num"
+    },
+    {
+     "desc": "Minimum range (if not 0)",
+     "kind": "in",
+     "name": "Min Range",
+     "type": "num"
+    },
+    {
+     "desc": "The unit or coordinate to start from (if not self)",
+     "kind": "in",
+     "name": "Source",
+     "type": "coord"
+    },
+    {
+     "desc": "Current coordinate",
+     "kind": "out",
+     "name": "Coordinate",
+     "type": null
+    },
+    {
+     "desc": "Finished loop",
+     "kind": "exec",
+     "name": "Done",
+     "type": null
+    }
+   ],
+   "category": "Loops",
+   "desc": "Loops through coordinates in a range around a unit or coordinate",
+   "exec_arg": null,
+   "explain": "",
+   "icon": "icons/skin__Icons__Special__Commands__Make Order.png",
+   "id": "for_coordinate",
+   "name": "Loop Coordinate",
+   "sample": null,
+   "var_args": false
+  },
+  {
+   "altnames": [],
+   "args": [
+    {
+     "desc": "Equipped component",
+     "kind": "out",
+     "name": "Component",
+     "type": null
+    },
+    {
+     "desc": "Socket index of the component (is 0 for integrated components)",
+     "kind": "out",
+     "name": "Socket Index",
+     "type": "num"
+    },
+    {
+     "desc": "Finished loop",
+     "kind": "exec",
+     "name": "Done",
+     "type": null
+    }
+   ],
+   "category": "Loops",
+   "desc": "Loops through equipped Components",
+   "exec_arg": null,
+   "explain": "Loops over all components equipped on the current unit including integrated components.",
+   "icon": "icons/skin__Icons__Special__Commands__Count Item.png",
+   "id": "for_component",
+   "name": "Loop Equipped Components",
+   "sample": "4w3YxVw83N5hsf2N72v21wlqdV1w59mf2iQlyI3b6kSN2qNbeT2ucU4M2du9081bSutT2MBBeE2xTuTJ1urOph1tHKMr0LRWRM0avnxQ3jO9Ys38Uk5H1z4OKy1wmQOj1i1HdI0DAn5Y2bW0Av0gyF8N1lgBc51H40X518RUgK0s33RY2IR",
+   "var_args": false
+  },
+  {
+   "altnames": [
+    "Loop Recipe Ingredients",
+    "Loop Repair Ingredients",
+    "Loop Research Ingredients"
+   ],
+   "args": [
+    {
+     "desc": "",
+     "kind": "in",
+     "name": "Input",
+     "type": "data"
+    },
+    {
+     "desc": "",
+     "kind": "out",
+     "name": "Ingredient",
+     "type": null
+    },
+    {
+     "desc": "Finished loop",
+     "kind": "exec",
+     "name": "Done",
+     "type": null
+    }
+   ],
+   "category": "Loops",
+   "desc": "Loop over ingredients required for production, construction, research or repair",
+   "exec_arg": null,
+   "explain": "Loop over each ingredient required for a product, construction site, technology research or repair mission.\n\nThe <hl>Automatic</> mode will use an appropriate mode depending on the type of data contained in <hl>Input</>.",
+   "icon": "icons/skin__Icons__Special__Commands__Count Item.png",
+   "id": "for_ingredients",
+   "name": "Loop Ingredients",
+   "sample": null,
+   "var_args": false
+  },
+  {
+   "altnames": [],
+   "args": [
+    {
+     "desc": "Item Inventory",
+     "kind": "out",
+     "name": "Inventory",
+     "type": null
+    },
+    {
+     "desc": "Finished loop",
+     "kind": "exec",
+     "name": "Done",
+     "type": null
+    },
+    {
+     "desc": "Items reserved for outgoing order or recipe",
+     "kind": "out",
+     "name": "Reserved Stack",
+     "type": "num"
+    },
+    {
+     "desc": "Items available",
+     "kind": "out",
+     "name": "Unreserved Stack",
+     "type": "num"
+    },
+    {
+     "desc": "Space reserved for an incoming order",
+     "kind": "out",
+     "name": "Reserved Space",
+     "type": "num"
+    },
+    {
+     "desc": "Remaining space",
+     "kind": "out",
+     "name": "Unreserved Space",
+     "type": "num"
+    },
+    {
+     "desc": "Slot Index",
+     "kind": "out",
+     "name": "Index",
+     "type": "num"
+    },
+    {
+     "desc": "Unit",
+     "kind": "in",
+     "name": "Unit",
+     "type": "entity"
+    }
+   ],
+   "category": "Loops",
+   "desc": "Loops through Inventory",
+   "exec_arg": null,
+   "explain": "Loops through each item currently stored in a unit's inventory.",
+   "icon": "icons/skin__Icons__Special__Commands__Count Item.png",
+   "id": "for_inventory_item",
+   "name": "Loop Inventory Slots",
+   "sample": null,
+   "var_args": false
+  },
+  {
+   "altnames": [],
+   "args": [
+    {
+     "desc": "Array identifier or empty to process known identifiers",
+     "kind": "in",
+     "name": "Id",
+     "type": null
+    },
+    {
+     "desc": "",
+     "kind": "out",
+     "name": "Value",
+     "type": null
+    },
+    {
+     "desc": "Finished loop",
+     "kind": "exec",
+     "name": "Done",
+     "type": null
+    },
+    {
+     "desc": "",
+     "kind": "out",
+     "name": "Index",
+     "type": null
+    }
+   ],
+   "category": "Loops",
+   "desc": "Loops through memory array or known array identifiers",
+   "exec_arg": null,
+   "explain": "Loops through all entries stored in a memory list.\n\nIf an identifier <hl>Id</> is specified, all sequential values of the array with that identifier will be evaluated, starting from 1.\nOtherwise the instruction will enumerate over all identifier keys in the memory.",
+   "icon": "icons/skin__Icons__Special__Commands__Count Item.png",
+   "id": "memory_loop",
+   "name": "Loop Memory",
+   "sample": "5V3YxVw83JETKb3V8u6o0iV6Ya3Jm0vf25wHsQ1DnjVG1EhaLv1NUYvM1MDB7y1AtPzc1Mr8XB36hwCE2jUAWn1Pi73B2dYEbz3zcrTB0oLJd328jlrA3ka87s3r89zO3Ixrjo3pwI720c9HSy0VNcd40bClk31dWIL81s8Y3S00Jq0Y0yAVfc3mu",
+   "var_args": false
+  },
+  {
+   "altnames": [],
+   "args": [
+    {
+     "desc": "",
+     "kind": "out",
+     "name": "Resource",
+     "type": null
+    },
+    {
+     "desc": "",
+     "kind": "exec",
+     "name": "Done",
+     "type": null
+    }
+   ],
+   "category": "Loops",
+   "desc": "Scans for nearby resources in power field or visibility range",
+   "exec_arg": null,
+   "explain": "Loops over all resource types and counts the total amount of each in the power field or visibility range.",
+   "icon": "icons/skin__Icons__Special__Commands__Scan.png",
+   "id": "for_count_resources",
+   "name": "Loop Nearby Resources",
+   "sample": null,
+   "var_args": false
+  },
+  {
+   "altnames": [],
+   "args": [
+    {
+     "desc": "Loop start number",
+     "kind": "in",
+     "name": "From",
+     "type": "num"
+    },
+    {
+     "desc": "Loop end number",
+     "kind": "in",
+     "name": "To",
+     "type": "num"
+    },
+    {
+     "desc": "Increment step, use -1 or 1 based on inputs if left empty",
+     "kind": "in",
+     "name": "Step",
+     "type": "num"
+    },
+    {
+     "desc": "Current number",
+     "kind": "out",
+     "name": "Value",
+     "type": null
+    },
+    {
+     "desc": "Finished loop",
+     "kind": "exec",
+     "name": "Done",
+     "type": null
+    }
+   ],
+   "category": "Loops",
+   "desc": "Loops through numbers in a range",
+   "exec_arg": null,
+   "explain": "Loops from a start number to an end number with optional step increments.",
+   "icon": "icons/skin__Icons__Special__Commands__Make Order.png",
+   "id": "for_number",
+   "name": "Loop Number",
+   "sample": null,
+   "var_args": false
+  },
+  {
+   "altnames": [],
+   "args": [
+    {
+     "desc": "",
+     "kind": "in",
+     "name": "Product",
+     "type": "frame_item"
+    },
+    {
+     "desc": "",
+     "kind": "out",
+     "name": "Production Component",
+     "type": null
+    },
+    {
+     "desc": "Finished looping through all item producers",
+     "kind": "exec",
+     "name": "Done",
+     "type": null
+    }
+   ],
+   "category": "Loops",
+   "desc": "Loops through all producers for a production with their production time",
+   "exec_arg": null,
+   "explain": "Loops through all components that can produce a given item and returns the component and its production time.",
+   "icon": "icons/skin__Icons__Special__Commands__Make Order.png",
+   "id": "for_producers",
+   "name": "Loop Producers",
+   "sample": null,
+   "var_args": false
+  },
+  {
+   "altnames": [],
+   "args": [
+    {
+     "desc": "",
+     "kind": "in",
+     "name": "Production Component",
+     "type": "comp"
+    },
+    {
+     "desc": "",
+     "kind": "out",
+     "name": "Product",
+     "type": null
+    },
+    {
+     "desc": "Finished looping through all items",
+     "kind": "exec",
+     "name": "Done",
+     "type": null
+    }
+   ],
+   "category": "Loops",
+   "desc": "Loops through everything a production component can produce",
+   "exec_arg": null,
+   "explain": "Loops through products that can be made by the selected production component type.\n\n<hl>Product</> is set once per loop iteration. If no matching product exists, Product is cleared and execution continues at <hl>Done</>.\n\n<hl>Node Settings</>\nChoose whether to loop only items, everything, only components, or only units. Mining components can also return the resource they extract.",
+   "icon": "icons/skin__Icons__Special__Commands__Make Order.png",
+   "id": "for_producers_items",
+   "name": "Loop Products",
+   "sample": "4j3YxVw83WrDqD2fYjuz1j3MVd3ZRfWE1c5oAT3EiyEW0kGOAD19i5RG3JlJSv3HVtw82D3pvI0Q7VQX2SBv2A11I1P40ZC10t1eeALa0Kq2BC0Ga2hD3djiSq0LmhmR1GMKQ803DQis048utU3JxDNA0pAghE3BL",
+   "var_args": false
+  },
+  {
+   "altnames": [],
+   "args": [
+    {
+     "desc": "Tech",
+     "kind": "in",
+     "name": "Tech",
+     "type": "tech"
+    },
+    {
+     "desc": "Unlocks",
+     "kind": "out",
+     "name": "Unlock",
+     "type": null
+    },
+    {
+     "desc": "Finished looping through all unlocks",
+     "kind": "exec",
+     "name": "Done",
+     "type": null
+    }
+   ],
+   "category": "Loops",
+   "desc": "Loops through all unlocks for a researchable tech",
+   "exec_arg": null,
+   "explain": "Loops through all items that are unlocked for a particular research.",
+   "icon": "icons/skin__Icons__Special__Commands__Make Order.png",
+   "id": "for_research_unlocks",
+   "name": "Loop Research Unlocks",
+   "sample": "4j3YxVw83N5hsf4870Km1w6gCm2iQlyI3b6v712hIRUP1jxAlq2pXtmm3Ff3bE2N2Q6i1wlqdV0Ux6wP09XDbH1Do6aR1EqNvT2du1M44DohJF1t7hjx3Jk1Rf0pTQdH0BS6ZI02gBTK0rYsiK3AeTx109yTOU0pj94S2ux",
+   "var_args": false
+  },
+  {
+   "altnames": [],
+   "args": [
+    {
+     "desc": "Researchable Tech",
+     "kind": "out",
+     "name": "Tech",
+     "type": null
+    },
+    {
+     "desc": "Finished looping through all researchable tech",
+     "kind": "exec",
+     "name": "Done",
+     "type": null
+    }
+   ],
+   "category": "Loops",
+   "desc": "Loops through all currently researchable tech",
+   "exec_arg": null,
+   "explain": "Loops through all technologies available for research.",
+   "icon": "icons/skin__Icons__Special__Commands__Make Order.png",
+   "id": "for_research",
+   "name": "Loop Researchable Tech",
+   "sample": "3h3YxVw83N5hsf4870ro1w6gCm2iQlyI3b6v712hIRUP1jxAlq2pXtmm3Ff3bE2N2Q6i1wlqdV15Hlaf1DtsHb1sz2n90AgpPZ0PrBQg12syJi0aV2c50Nwd3O0o5W",
+   "var_args": false
+  },
+  {
+   "altnames": [],
+   "args": [
+    {
+     "desc": "",
+     "kind": "out",
+     "name": "Item",
+     "type": null
+    },
+    {
+     "desc": "Finished loop",
+     "kind": "exec",
+     "name": "Done",
+     "type": null
+    }
+   ],
+   "category": "Loops",
+   "desc": "Loops through everything of a given type the faction has researched",
+   "exec_arg": null,
+   "explain": "Loops through unlocked definitions for the faction.\n\n<hl>Item</> is set once per loop iteration. If nothing matches the selected type, Item is cleared and execution continues at <hl>Done</>.\n\n<hl>Node Settings</>\nThe type selector chooses components, items, units, buildings, values, researches, or everything. <hl>Can be Produced</> limits results to things that currently have an unlocked producer.",
+   "icon": "icons/skin__Icons__Special__Commands__Make Order.png",
+   "id": "for_unlocked",
+   "name": "Loop Researched",
+   "sample": "V0589ch1CVygy21cbNz00W1gr25viZw1z75O31r9TP523ezW01p7QRs29YkjY001Ev24dY6XA1rAMtu33cAe01kNZr92yOV502R0igZ4dP8FQ2xwOJp3jco9u2DsHB01rBkIK1rBOTs23ezW300X",
+   "var_args": false
+  },
+  {
+   "altnames": [],
+   "args": [
+    {
+     "desc": "Signal value to match against",
+     "kind": "in",
+     "name": "Signal Filter",
+     "type": null
+    },
+    {
+     "desc": "Found Unit with signal",
+     "kind": "out",
+     "name": "Unit",
+     "type": null
+    },
+    {
+     "desc": "Found signal",
+     "kind": "out",
+     "name": "Signal",
+     "type": "entity"
+    },
+    {
+     "desc": "Finished looping through all units with signal",
+     "kind": "exec",
+     "name": "Done",
+     "type": null
+    }
+   ],
+   "category": "Loops",
+   "desc": "Loops through all units with a signal of similar type and additional number checks",
+   "exec_arg": null,
+   "explain": "Loops through signal inputs and returns only those matching specific criteria.",
+   "icon": "icons/skin__Icons__Special__Commands__Make Order.png",
+   "id": "for_signal_match",
+   "name": "Loop Signal",
+   "sample": null,
+   "var_args": false
+  },
+  {
+   "altnames": [],
+   "args": [
+    {
+     "desc": "Range (up to units visibility range)",
+     "kind": "in",
+     "name": "Range",
+     "type": "num"
+    },
+    {
+     "desc": "Filter to check",
+     "kind": "in",
+     "name": "Filter",
+     "type": "radar"
+    },
+    {
+     "desc": "Second Filter",
+     "kind": "in",
+     "name": "Filter",
+     "type": "radar"
+    },
+    {
+     "desc": "Third Filter",
+     "kind": "in",
+     "name": "Filter",
+     "type": "radar"
+    },
+    {
+     "desc": "Current Unit in loop",
+     "kind": "out",
+     "name": "Unit",
+     "type": null
+    },
+    {
+     "desc": "Finished looping through all units in range",
+     "kind": "exec",
+     "name": "Done",
+     "type": null
+    }
+   ],
+   "category": "Loops",
+   "desc": "Loops through all units in visibility range of the unit",
+   "exec_arg": null,
+   "explain": "Loops over all entities within the given range.\nDefault is range 1, or visibility range if \u221e is passed\n\nOptional filters allow you to only get desired units.",
+   "icon": "icons/skin__Icons__Special__Commands__Make Order.png",
+   "id": "for_entities_in_range",
+   "name": "Loop Units (Range)",
+   "sample": "V058hik02qAks21cKXI2NbWvV2AjPm81vjnu321MU3Q1q0ayl21cbNw00W1gr25via528CEU31r8wR721MTit21KIal22kYQZ3YGixs1CVzMM02rudx1CW6ow1vjlnH21MU3Q21MPWZ21KGRc0yJrtP28EzzP22WKBc2Dq0xw00UuuY01G",
+   "var_args": false
+  },
+  {
+   "altnames": [],
+   "args": [
+    {
+     "desc": "Array identifier and index",
+     "kind": "in",
+     "name": "Id/Index",
+     "type": null
+    },
+    {
+     "desc": "",
+     "kind": "out",
+     "name": "Value",
+     "type": null
+    }
+   ],
+   "category": "Memory",
+   "desc": "Get memory array element",
+   "exec_arg": null,
+   "explain": "Retrieves a value from a named memory location. If no number index is specified it will get the value of the last element in the array.",
+   "icon": "icons/skin__Icons__Special__Commands__Count Item.png",
+   "id": "memory_get",
+   "name": "Memory Get",
+   "sample": null,
+   "var_args": false
+  },
+  {
+   "altnames": [],
+   "args": [
+    {
+     "desc": "Array identifier and index",
+     "kind": "in",
+     "name": "Id/Index",
+     "type": null
+    },
+    {
+     "desc": "Value",
+     "kind": "in",
+     "name": "Value",
+     "type": null
+    }
+   ],
+   "category": "Memory",
+   "desc": "Insert value into memory array",
+   "exec_arg": null,
+   "explain": "Insert value into memory array, shifting elements above upwards. No index will add a new element to the end of the array (push).",
+   "icon": "icons/skin__Icons__Special__Commands__Count Item.png",
+   "id": "memory_insert",
+   "name": "Memory Insert",
+   "sample": null,
+   "var_args": false
+  },
+  {
+   "altnames": [],
+   "args": [
+    {
+     "desc": "Array identifier or empty to process known identifiers",
+     "kind": "in",
+     "name": "Id",
+     "type": null
+    },
+    {
+     "desc": "",
+     "kind": "out",
+     "name": "Length",
+     "type": null
+    }
+   ],
+   "category": "Memory",
+   "desc": "Get length of memory array",
+   "exec_arg": null,
+   "explain": "Retrieves the length of a memory array.\n\nWill return the length of the memory array specified by the array identifier <hl>Id</> or the total number of arrays in memory if no <hl>Id</> is specified.",
+   "icon": "icons/skin__Icons__Special__Commands__Count Item.png",
+   "id": "memory_length",
+   "name": "Memory Length",
+   "sample": null,
+   "var_args": false
+  },
+  {
+   "altnames": [],
+   "args": [
+    {
+     "desc": "Array identifier and index",
+     "kind": "in",
+     "name": "Id/Index",
+     "type": null
+    },
+    {
+     "desc": "Removed value",
+     "kind": "out",
+     "name": "Old Value",
+     "type": null
+    }
+   ],
+   "category": "Memory",
+   "desc": "Remove value from memory array",
+   "exec_arg": null,
+   "explain": "Remove value from a memory array, shifting elements above downwards.\nNo index will remove from the end of the array (pop).\nSpecifying \u221e will clear the array.",
+   "icon": "icons/skin__Icons__Special__Commands__Count Item.png",
+   "id": "memory_remove",
+   "name": "Memory Remove",
+   "sample": null,
+   "var_args": false
+  },
+  {
+   "altnames": [],
+   "args": [
+    {
+     "desc": "Array identifier and index",
+     "kind": "in",
+     "name": "Id/Index",
+     "type": null
+    },
+    {
+     "desc": "",
+     "kind": "in",
+     "name": "Value",
+     "type": null
+    },
+    {
+     "desc": "Previous value",
+     "kind": "out",
+     "name": "Old",
+     "type": null
+    }
+   ],
+   "category": "Memory",
+   "desc": "Set memory array value at a given index",
+   "exec_arg": null,
+   "explain": "Set memory array value at a given index. No index will add a new element to the end of the array (push).",
+   "icon": "icons/skin__Icons__Special__Commands__Count Item.png",
+   "id": "memory_set",
+   "name": "Memory Set",
+   "sample": null,
+   "var_args": false
+  },
+  {
+   "altnames": [],
+   "args": [
+    {
+     "desc": "Array identifier or empty to process known identifiers",
+     "kind": "in",
+     "name": "Id",
+     "type": null
+    },
+    {
+     "desc": "Filter value",
+     "kind": "in",
+     "name": "Filter",
+     "type": null
+    },
+    {
+     "desc": "",
+     "kind": "out",
+     "name": "Remove Count",
+     "type": null
+    }
+   ],
+   "category": "Memory",
+   "desc": "Remove multiple items of a memory array with a filter",
+   "exec_arg": null,
+   "explain": "Remove multiple items of a memory array depending on the filter comparison mode and value.\n\nIf an identifier <hl>Id</> is specified, values of the array with that identifier will be filtered.\nOtherwise the instruction will remove full arrays depending on their identifier keys.",
+   "icon": "icons/skin__Icons__Special__Commands__Count Item.png",
+   "id": "memory_sift",
+   "name": "Memory Sift",
+   "sample": null,
+   "var_args": false
+  },
+  {
+   "altnames": [],
+   "args": [
+    {
+     "desc": "Target unit or coordinate",
+     "kind": "in",
+     "name": "Target",
+     "type": "coord"
+    },
+    {
+     "desc": "Unit",
+     "kind": "in",
+     "name": "Unit",
+     "type": "entity"
+    }
+   ],
+   "category": "Movement",
+   "desc": "Moves towards a location stopping to attack any enemies encountered",
+   "exec_arg": null,
+   "explain": "Moves toward a location while stopping to attack any enemies encountered along the way.",
+   "icon": "icons/skin__Icons__Special__Commands__Move To.png",
+   "id": "attack_move",
+   "name": "Attack Move",
+   "sample": null,
+   "var_args": false
+  },
+  {
+   "altnames": [],
+   "args": [
+    {
+     "desc": "Unit to get coordinates of",
+     "kind": "in",
+     "name": "Unit",
+     "type": "entity"
+    },
+    {
+     "desc": "Coordinate of unit",
+     "kind": "out",
+     "name": "Coord",
+     "type": null
+    }
+   ],
+   "category": "Movement",
+   "desc": "Gets location of a seen unit",
+   "exec_arg": null,
+   "explain": "Gets the current coordinate of the unit.",
+   "icon": "icons/skin__Icons__Special__Commands__Move To.png",
+   "id": "get_location",
+   "name": "Get Location",
+   "sample": "4n3YxVw80sfebZ3FYilH1mhyfZ1aqqXJ3mEgt61mSlGp1lR1A02pEzn83JGOGx2yjtHI03dj7c393Dme48tMBM0oR9Wf3gYKqo4Ir13P0oIFCO1kWMsT3Fqfg00LjJLm4bI1Jf2giIcU4BzdP64d1urc15VNyW2ReA392sJGaE32eOpU00IptM4J1AVYH",
+   "var_args": false
+  },
+  {
+   "altnames": [],
+   "args": [
+    {
+     "desc": "Unit/Coord to get offset from",
+     "kind": "in",
+     "name": "Target",
+     "type": "coord"
+    },
+    {
+     "desc": "Offset from unit",
+     "kind": "out",
+     "name": "Offset",
+     "type": "coord"
+    }
+   ],
+   "category": "Movement",
+   "desc": "Gets current offset from a unit",
+   "exec_arg": null,
+   "explain": "<hl>Target</> specifies the unit or coord you want to get the offset from",
+   "icon": "icons/skin__Icons__Special__Commands__Move To.png",
+   "id": "get_offset",
+   "name": "Get Offset",
+   "sample": "2W3bEIye4XJFlw0eSEdy3tXhH132VJta0glM3R1vgfPV2XzKR33GxCnS1mFGcl4SPuUM30qovr0QMAzZ1Ds",
+   "var_args": false
+  },
+  {
+   "altnames": [],
+   "args": [
+    {
+     "desc": "The location in a discovered tile to check",
+     "kind": "in",
+     "name": "Coordinate",
+     "type": "coord"
+    },
+    {
+     "desc": "Unit is unable to pass through this coordinate",
+     "kind": "exec",
+     "name": "Impassable",
+     "type": null
+    },
+    {
+     "desc": "Unit is able to pass through this coordinate",
+     "kind": "exec",
+     "name": "Passable",
+     "type": null
+    }
+   ],
+   "category": "Movement",
+   "desc": "Checks whether a location is passable",
+   "exec_arg": null,
+   "explain": "Returns whether a location is passable by units and diverts logic according to the result.",
+   "icon": "icons/skin__Icons__Special__Commands__Move To.png",
+   "id": "is_passable",
+   "name": "Is Passable",
+   "sample": null,
+   "var_args": false
+  },
+  {
+   "altnames": [],
+   "args": [
+    {
+     "desc": "Target unit or coordinate",
+     "kind": "in",
+     "name": "Target",
+     "type": "coord"
+    }
+   ],
+   "category": "Movement",
+   "desc": "Turns the unit to look at a unit or a coordinate",
+   "exec_arg": null,
+   "explain": "Rotates the unit to face a specific target or coordinate.",
+   "icon": "icons/skin__Icons__Special__Commands__Notify.png",
+   "id": "lookat",
+   "name": "Look At",
+   "sample": null,
+   "var_args": false
+  },
+  {
+   "altnames": [],
+   "args": [
+    {
+     "desc": "Unit to move away from",
+     "kind": "in",
+     "name": "Target",
+     "type": "entity"
+    }
+   ],
+   "category": "Movement",
+   "desc": "Moves out of range of another unit, the number value of the target specifies the range",
+   "exec_arg": null,
+   "explain": "Moves the unit away from a target until it is outside the of specified range specified in the number of the register.",
+   "icon": "icons/skin__Icons__Special__Commands__Move To.png",
+   "id": "moveaway_range",
+   "name": "Move Away (Range)",
+   "sample": null,
+   "var_args": false
+  },
+  {
+   "altnames": [],
+   "args": [
+    {
+     "desc": "Offset to move to",
+     "kind": "in",
+     "name": "Offset",
+     "type": "coord"
+    },
+    {
+     "desc": "Unit to offset from",
+     "kind": "in",
+     "name": "Unit",
+     "type": "entity"
+    }
+   ],
+   "category": "Movement",
+   "desc": "Moves to a specific offset of current location or specified unit",
+   "exec_arg": null,
+   "explain": "<hl>Offset</> is the x,y offset amount to move\nOptional <hl>Unit</> can specify a unit as the base for the offset.\nDefaults to current location.",
+   "icon": "icons/skin__Icons__Special__Commands__Move To.png",
+   "id": "move_offset",
+   "name": "Move Offset",
+   "sample": "2W3bEIye4XJFlw0eSEdy3tXhH132VJta0glM3R1vgfPV2XzKR33GxCnS1mFGcl4SPuUM30qovr0QMAzZ1Ds",
+   "var_args": false
+  },
+  {
+   "altnames": [],
+   "args": [
+    {
+     "desc": "Unit or coordinate to move to, the number specifies the range in which to be in",
+     "kind": "in",
+     "name": "Target",
+     "type": "coord_num"
+    },
+    {
+     "desc": "Where to continue if unit is path blocked",
+     "kind": "exec",
+     "name": "Path Blocked",
+     "type": null
+    },
+    {
+     "desc": "The unit to move (if not self)",
+     "kind": "in",
+     "name": "Unit",
+     "type": "entity"
+    }
+   ],
+   "category": "Movement",
+   "desc": "Moves to another unit or within a range of another unit",
+   "exec_arg": null,
+   "explain": "Moves the unit to the specified target location or within range of it by specifying the number in the register.",
+   "icon": "icons/skin__Icons__Special__Commands__Move To.png",
+   "id": "domove",
+   "name": "Move Unit",
+   "sample": null,
+   "var_args": false
+  },
+  {
+   "altnames": [],
+   "args": [],
+   "category": "Movement",
+   "desc": "Moves in a scouting pattern around the factions home location",
+   "exec_arg": null,
+   "explain": "Sends the unit to explore unknown areas in a spiral movement around your faction home.",
+   "icon": "icons/skin__Icons__Special__Commands__Scout.png",
+   "id": "scout",
+   "name": "Scout",
+   "sample": null,
+   "var_args": false
+  },
+  {
+   "altnames": [],
+   "args": [
+    {
+     "desc": "Range to scout",
+     "kind": "in",
+     "name": "Range",
+     "type": "posnum"
+    },
+    {
+     "desc": "Last Coordinate",
+     "kind": "in",
+     "name": "Coord",
+     "type": "coord"
+    }
+   ],
+   "category": "Movement",
+   "desc": "Moves in a random direction a specified amount\nOptionally pass a coordinate to give some directionality",
+   "exec_arg": null,
+   "explain": "Scouts a random location within a defined range.",
+   "icon": "icons/skin__Icons__Special__Commands__Scout.png",
+   "id": "scout_rand_range",
+   "name": "Scout Range",
+   "sample": null,
+   "var_args": false
+  },
+  {
+   "altnames": [],
+   "args": [],
+   "category": "Movement",
+   "desc": "Stop movement and abort what is currently controlling the unit's movement",
+   "exec_arg": null,
+   "explain": "Halts all movement and actions currently being executed by the unit.",
+   "icon": "icons/skin__Icons__Special__Commands__Notify.png",
+   "id": "stop",
+   "name": "Stop Unit",
+   "sample": null,
+   "var_args": false
+  },
+  {
+   "altnames": [],
+   "args": [
+    {
+     "desc": "Target Construction",
+     "kind": "in",
+     "name": "Target",
+     "type": "entity"
+    }
+   ],
+   "category": "Production",
+   "desc": "Abort an owned construction",
+   "exec_arg": null,
+   "explain": "Aborts the construction of a structure or unit, dropping any delivered ingredients to the ground.\n\nNote: Units that became construction sites using the Edit feature will be deconstructed and not cancelled.",
+   "icon": "icons/skin__Icons__Special__Commands__Make Order.png",
+   "id": "abort_construction",
+   "name": "Abort Construction",
+   "sample": null,
+   "var_args": false
+  },
+  {
+   "altnames": [],
+   "args": [
+    {
+     "desc": "Where to continue if the item can be produced",
+     "kind": "exec",
+     "name": "Can Produce",
+     "type": null
+    },
+    {
+     "desc": "Production Item",
+     "kind": "in",
+     "name": "Item",
+     "type": "item"
+    },
+    {
+     "desc": "Optional Component to check (if Component not equipped)",
+     "kind": "in",
+     "name": "Component",
+     "type": "comp_num"
+    }
+   ],
+   "category": "Production",
+   "desc": "Returns if a unit can produce an item",
+   "exec_arg": {
+    "desc": "Where to continue if the item cannot be produced",
+    "name": "Cannot Produce"
+   },
+   "explain": "Checks if a unit can produce a specific item and diverts logic depending on the result.",
+   "icon": "icons/skin__Icons__Special__Commands__Can Produce.png",
+   "id": "can_produce",
+   "name": "Can Produce",
+   "sample": null,
+   "var_args": false
+  },
+  {
+   "altnames": [],
+   "args": [
+    {
+     "desc": "Tech to remove from research queue",
+     "kind": "in",
+     "name": "Tech",
+     "type": "tech"
+    }
+   ],
+   "category": "Production",
+   "desc": "Clears a research from research queue, or entire queue if no tech passed",
+   "exec_arg": null,
+   "explain": "Removes a technology from the research queue or clears the queue if none is specified.",
+   "icon": "icons/skin__Icons__Special__Commands__Make Order.png",
+   "id": "clear_research",
+   "name": "Clear Research Tech",
+   "sample": null,
+   "var_args": false
+  },
+  {
+   "altnames": [],
+   "args": [
+    {
+     "desc": "The research to investigate for prior tech requirements",
+     "kind": "in",
+     "name": "Tech",
+     "type": "tech"
+    },
+    {
+     "desc": "The tech required for the research (if needed)",
+     "kind": "out",
+     "name": "Requirement",
+     "type": null
+    }
+   ],
+   "category": "Production",
+   "desc": "Returns the research required (if needed)",
+   "exec_arg": null,
+   "explain": "Returns the prerequisite technology for a given research if one exists.",
+   "icon": "icons/skin__Icons__Special__Commands__Make Order.png",
+   "id": "get_research_requirement",
+   "name": "Get Research Requirement",
+   "sample": null,
+   "var_args": false
+  },
+  {
+   "altnames": [],
+   "args": [
+    {
+     "desc": "First active research",
+     "kind": "out",
+     "name": "Tech",
+     "type": null
+    }
+   ],
+   "category": "Production",
+   "desc": "Returns the first active research tech",
+   "exec_arg": null,
+   "explain": "Returns the current technology being researched, if any.",
+   "icon": "icons/skin__Icons__Special__Commands__Make Order.png",
+   "id": "get_research",
+   "name": "Get Research Tech",
+   "sample": null,
+   "var_args": false
+  },
+  {
+   "altnames": [],
+   "args": [
+    {
+     "desc": "Input Id",
+     "kind": "in",
+     "name": "Id",
+     "type": null
+    },
+    {
+     "desc": "Execution path if there is no match",
+     "kind": "exec",
+     "name": "No Match",
+     "type": null
+    }
+   ],
+   "category": "Production",
+   "desc": "Checks whether a faction has something researched",
+   "exec_arg": null,
+   "explain": "Checks if your faction has researched a specific item or technology and continues execution based on the result.",
+   "icon": "icons/skin__Icons__Special__Commands__Make Order.png",
+   "id": "is_unlocked",
+   "name": "Is Researched",
+   "sample": null,
+   "var_args": false
+  },
+  {
+   "altnames": [],
+   "args": [
+    {
+     "desc": "Target location, or at currently location if not specified",
+     "kind": "in",
+     "name": "Coordinate",
+     "type": "coord"
+    },
+    {
+     "desc": "Building Rotation (0 to 3) (default 0)",
+     "kind": "in",
+     "name": "Rotation",
+     "type": "posnum"
+    },
+    {
+     "desc": "Reference to the placed building",
+     "kind": "out",
+     "name": "Target Reference",
+     "type": null
+    },
+    {
+     "desc": "Where to continue if construction fails",
+     "kind": "exec",
+     "name": "Construction Failed",
+     "type": null
+    }
+   ],
+   "category": "Production",
+   "desc": "Places a construction site for a specific structure",
+   "exec_arg": null,
+   "explain": "Begins construction of a specified building or structure at the target location. Logic can be diverted if creation of the construction fails.",
+   "icon": "icons/skin__Icons__Special__Commands__Make Order.png",
+   "id": "construct",
+   "name": "Place Construction",
+   "sample": null,
+   "var_args": true
+  },
+  {
+   "altnames": [],
+   "args": [
+    {
+     "desc": "Component (and index if multiple are equipped)",
+     "kind": "in",
+     "name": "Component/Index",
+     "type": "comp_num"
+    },
+    {
+     "desc": "The unit or building to operate on (if not self)",
+     "kind": "in",
+     "name": "Unit",
+     "type": "entity"
+    },
+    {
+     "desc": "Component and index the production was started on",
+     "kind": "out",
+     "name": "Component/Index",
+     "type": null
+    },
+    {
+     "desc": "",
+     "kind": "exec",
+     "name": "Production Failed",
+     "type": null
+    }
+   ],
+   "category": "Production",
+   "desc": "Sets a production component to produce a blueprint",
+   "exec_arg": null,
+   "explain": "Begins production of a specified item using available ingredients.",
+   "icon": "icons/skin__Icons__Special__Commands__Make Order.png",
+   "id": "produce_unit",
+   "name": "Produce Unit",
+   "sample": null,
+   "var_args": true
+  },
+  {
+   "altnames": [],
+   "args": [
+    {
+     "desc": "First active research",
+     "kind": "in",
+     "name": "Tech",
+     "type": "tech"
+    }
+   ],
+   "category": "Production",
+   "desc": "Add a new research into the active research queue",
+   "exec_arg": null,
+   "explain": "Adds new research into the active research queue, but only if the queue isn't full and previous research requirements have been completed.",
+   "icon": "icons/skin__Icons__Special__Commands__Make Order.png",
+   "id": "set_research",
+   "name": "Set Research Tech",
+   "sample": null,
+   "var_args": false
+  },
+  {
+   "altnames": [],
+   "args": [
+    {
+     "desc": "Where to continue if battery power is fully recharged",
+     "kind": "exec",
+     "name": "Full",
+     "type": null
+    },
+    {
+     "desc": "The unit to check for (if not self)",
+     "kind": "in",
+     "name": "Unit",
+     "type": "entity"
+    }
+   ],
+   "category": "Units",
+   "desc": "Checks the battery level of a unit",
+   "exec_arg": null,
+   "explain": "Conditional node which diverts program logic depending on whether a unit's battery power reserves are <hl>Full</>. Defaults to the unit the behavior is running on.\n\nA unit that has no batteries equipped will never be <hl>Full</>, even while inside a power grid that has <bl>Unused</> power. When multiple batteries are equipped all will need to be full.\n\nAn optional <hl>Unit</> parameter allows specifying a different unit in your faction.",
+   "icon": "icons/skin__Icons__Special__Commands__Check Battery.png",
+   "id": "check_battery",
+   "name": "Check Battery",
+   "sample": null,
+   "var_args": false
+  },
+  {
+   "altnames": [],
+   "args": [
+    {
+     "desc": "Where to continue if at full efficiency",
+     "kind": "exec",
+     "name": "Full",
+     "type": null
+    },
+    {
+     "desc": "The unit or coordinate to check for (if not self)",
+     "kind": "in",
+     "name": "Target",
+     "type": "coord"
+    }
+   ],
+   "category": "Units",
+   "desc": "Checks the power efficiency of the logistics network the unit or coordinate is on",
+   "exec_arg": null,
+   "explain": "",
+   "icon": "icons/skin__Icons__Common__56x56__Power.png",
+   "id": "check_grid_effeciency",
+   "name": "Check Efficiency",
+   "sample": null,
+   "var_args": false
+  },
+  {
+   "altnames": [],
+   "args": [
+    {
+     "desc": "Where to continue if at full health",
+     "kind": "exec",
+     "name": "Full",
+     "type": null
+    },
+    {
+     "desc": "The unit to check for (if not self)",
+     "kind": "in",
+     "name": "Unit",
+     "type": "entity"
+    }
+   ],
+   "category": "Units",
+   "desc": "Checks a unit's health",
+   "exec_arg": null,
+   "explain": "Checks a unit's current health and continues execution based on the result. Defaults to the unit the behavior is running on.\n\nOptional <hl>Unit</> parameter to specify a different unit in your faction.",
+   "icon": "icons/skin__Icons__Common__56x56__H Value.png",
+   "id": "check_health",
+   "name": "Check Health",
+   "sample": null,
+   "var_args": false
+  },
+  {
+   "altnames": [],
+   "args": [
+    {
+     "desc": "",
+     "kind": "out",
+     "name": "Percent",
+     "type": null
+    },
+    {
+     "desc": "The unit to check for (if not self)",
+     "kind": "in",
+     "name": "Unit",
+     "type": "entity"
+    },
+    {
+     "desc": "Value of battery remaining",
+     "kind": "out",
+     "name": "Current",
+     "type": null
+    },
+    {
+     "desc": "Value of maximum battery amount",
+     "kind": "out",
+     "name": "Max",
+     "type": null
+    }
+   ],
+   "category": "Units",
+   "desc": "Gets the value of the Battery level as a percent",
+   "exec_arg": null,
+   "explain": "Returns the unit and current battery level percentage as a number in the <hl>Result</> parameter.\n\nWhen multiple batteries are equipped, all batteries will be calculated.\n\nA unit that has no batteries equipped will always return zero, even while inside a power grid that has <bl>Unused</> power.",
+   "icon": "icons/skin__Icons__Special__Commands__Check Battery.png",
+   "id": "get_battery",
+   "name": "Get Battery",
+   "sample": null,
+   "var_args": false
+  },
+  {
+   "altnames": [],
+   "args": [
+    {
+     "desc": "Filter to check",
+     "kind": "in",
+     "name": "Filter",
+     "type": "radar"
+    },
+    {
+     "desc": "Second Filter",
+     "kind": "in",
+     "name": "Filter",
+     "type": "radar"
+    },
+    {
+     "desc": "Third Filter",
+     "kind": "in",
+     "name": "Filter",
+     "type": "radar"
+    },
+    {
+     "desc": "Unit",
+     "kind": "out",
+     "name": "Output",
+     "type": null
+    }
+   ],
+   "category": "Units",
+   "desc": "Gets the closest visible unit matching a filter",
+   "exec_arg": null,
+   "explain": "Finds and returns the closest visible unit.",
+   "icon": "icons/skin__Icons__Special__Commands__Closest Enemy.png",
+   "id": "get_closest_entity",
+   "name": "Get Closest Unit",
+   "sample": null,
+   "var_args": false
+  },
+  {
+   "altnames": [],
+   "args": [
+    {
+     "desc": "Unit to check",
+     "kind": "in",
+     "name": "Unit",
+     "type": "entity"
+    },
+    {
+     "desc": "Percentage of health remaining",
+     "kind": "out",
+     "name": "Percent",
+     "type": null
+    },
+    {
+     "desc": "Value of health remaining",
+     "kind": "out",
+     "name": "Current",
+     "type": null
+    },
+    {
+     "desc": "Value of maximum health",
+     "kind": "out",
+     "name": "Max",
+     "type": null
+    }
+   ],
+   "category": "Units",
+   "desc": "Gets a unit's health as a percentage, current remaining and max amount",
+   "exec_arg": null,
+   "explain": "Gets health values for a Unit. Defaults to the unit the behavior is executing on.\n\n<hl>Percent</> is the current health as a percentage of max health\n<hl>Current</> is the actual amount of health points left\n<hl>Max</> is the maximum amount of health points\n\nOptional <hl>Unit</> parameter to specify a different unit in your faction.",
+   "icon": "icons/skin__Icons__Common__56x56__H Value.png",
+   "id": "get_health",
+   "name": "Get Health",
+   "sample": null,
+   "var_args": false
+  },
+  {
+   "altnames": [],
+   "args": [
+    {
+     "desc": "",
+     "kind": "out",
+     "name": "Unit Reference",
+     "type": null
+    },
+    {
+     "desc": "The component identifier and equipped index of the running behavior controller",
+     "kind": "out",
+     "name": "Component/Index",
+     "type": null
+    }
+   ],
+   "category": "Units",
+   "desc": "Gets the value of the Unit running the behavior",
+   "exec_arg": null,
+   "explain": "Returns a reference to the unit running the behavior.",
+   "icon": "icons/skin__Icons__Special__Commands__Set Register.png",
+   "id": "get_self",
+   "name": "Get Self",
+   "sample": "V02rugE1CW6YQ1rAMqo34kZAG1kNZqx1sI96h00UuuY0FuEN730UuGE1tR5zU00UuuY016",
+   "var_args": false
+  },
+  {
+   "altnames": [],
+   "args": [
+    {
+     "desc": "Unit to check",
+     "kind": "in",
+     "name": "Unit",
+     "type": "entity"
+    },
+    {
+     "desc": "Percentage of shield remaining",
+     "kind": "out",
+     "name": "Percent",
+     "type": null
+    },
+    {
+     "desc": "Value of shield remaining",
+     "kind": "out",
+     "name": "Current",
+     "type": null
+    },
+    {
+     "desc": "Value of maximum shield amount",
+     "kind": "out",
+     "name": "Max",
+     "type": null
+    }
+   ],
+   "category": "Units",
+   "desc": "Get a unit's shield as a percentage, current remaining and max amount",
+   "exec_arg": null,
+   "explain": "Returns the current shield value of a unit, if equipped.",
+   "icon": "icons/skin__Icons__Common__56x56__H Value.png",
+   "id": "get_shield",
+   "name": "Get Shield",
+   "sample": null,
+   "var_args": false
+  },
+  {
+   "altnames": [],
+   "args": [
+    {
+     "desc": "Coordinate to get Unit from",
+     "kind": "in",
+     "name": "Coordinate",
+     "type": "coord"
+    },
+    {
+     "desc": "",
+     "kind": "out",
+     "name": "Result",
+     "type": null
+    }
+   ],
+   "category": "Units",
+   "desc": "Gets the best matching unit at a coordinate",
+   "exec_arg": null,
+   "explain": "Returns the unit located at a specific coordinate if visible.",
+   "icon": "icons/skin__Icons__Common__56x56__Power.png",
+   "id": "get_entity_at",
+   "name": "Get Unit At",
+   "sample": null,
+   "var_args": false
+  },
+  {
+   "altnames": [],
+   "args": [
+    {
+     "desc": "The unit type or target reference to check (if not self)",
+     "kind": "in",
+     "name": "Unit",
+     "type": "frame"
+    },
+    {
+     "desc": "",
+     "kind": "out",
+     "name": "Result",
+     "type": null
+    }
+   ],
+   "category": "Units",
+   "desc": "Gets information on a unit",
+   "exec_arg": null,
+   "explain": "Returns data about a specific unit such as the <bl>Durability</> or <bl>Visibility Range</>.\n\nReturn type info can be selected from the dropdown menu.",
+   "icon": "icons/skin__Icons__Special__Commands__Count Item.png",
+   "id": "get_unit_info",
+   "name": "Get Unit Info",
+   "sample": null,
+   "var_args": false
+  },
+  {
+   "altnames": [],
+   "args": [
+    {
+     "desc": "The unit target reference to check (if not self)",
+     "kind": "in",
+     "name": "Unit",
+     "type": "entity"
+    },
+    {
+     "desc": "",
+     "kind": "out",
+     "name": "Result",
+     "type": null
+    }
+   ],
+   "category": "Units",
+   "desc": "Gets power information on a unit",
+   "exec_arg": null,
+   "explain": "Returns power information about a specific unit such as the power <bl>Producing</> or <bl>Receiving</>.\n\nReturn type info can be selected from the dropdown menu.",
+   "icon": "icons/skin__Icons__Special__Commands__Count Item.png",
+   "id": "get_unit_power_info",
+   "name": "Get Unit Power Info",
+   "sample": null,
+   "var_args": false
+  },
+  {
+   "altnames": [],
+   "args": [
+    {
+     "desc": "Component",
+     "kind": "in",
+     "name": "Component",
+     "type": null
+    },
+    {
+     "desc": "The unit to check for (if not self)",
+     "kind": "in",
+     "name": "Unit",
+     "type": "entity"
+    },
+    {
+     "desc": "Failed",
+     "kind": "exec",
+     "name": "Failed",
+     "type": null
+    }
+   ],
+   "category": "Units",
+   "desc": "Checks Unit for a component type",
+   "exec_arg": null,
+   "explain": "Checks if the Unit has a component that is like the one passed",
+   "icon": "icons/skin__Icons__Special__Commands__Count Item.png",
+   "id": "has_like_component",
+   "name": "Has Like Component",
+   "sample": null,
+   "var_args": false
+  },
+  {
+   "altnames": [],
+   "args": [
+    {
+     "desc": "Where to continue if unit is not docked",
+     "kind": "exec",
+     "name": "Not Docked",
+     "type": null
+    },
+    {
+     "desc": "Unit",
+     "kind": "out",
+     "name": "Garage",
+     "type": null
+    }
+   ],
+   "category": "Units",
+   "desc": "Check if a unit is docked and get its garage",
+   "exec_arg": null,
+   "explain": "Checks if the unit is docked and returns the garage if docked or diverts logic is not docked.",
+   "icon": "icons/skin__Icons__Special__Commands__Count Free Space.png",
+   "id": "is_docked",
+   "name": "Is Docked",
+   "sample": null,
+   "var_args": false
+  },
+  {
+   "altnames": [],
+   "args": [
+    {
+     "desc": "Component to check",
+     "kind": "in",
+     "name": "Component",
+     "type": "comp"
+    },
+    {
+     "desc": "Where to continue if component is equipped",
+     "kind": "exec",
+     "name": "Component Equipped",
+     "type": null
+    },
+    {
+     "desc": "How many of it are equipped",
+     "kind": "out",
+     "name": "Number",
+     "type": null
+    }
+   ],
+   "category": "Units",
+   "desc": "Check if a specific component has been equipped",
+   "exec_arg": null,
+   "explain": "Checks if a specific component is currently equipped on a unit and returns how many were found. Diverts logic depending on the result.",
+   "icon": "icons/skin__Icons__Special__Commands__Count Free Space.png",
+   "id": "is_equipped",
+   "name": "Is Equipped",
+   "sample": null,
+   "var_args": false
+  },
+  {
+   "altnames": [],
+   "args": [
+    {
+     "desc": "Where to continue if unit is not moving",
+     "kind": "exec",
+     "name": "Not Moving",
+     "type": null
+    },
+    {
+     "desc": "Where to continue if unit is path blocked",
+     "kind": "exec",
+     "name": "Path Blocked",
+     "type": null
+    },
+    {
+     "desc": "Where to continue if unit is out of visual range",
+     "kind": "exec",
+     "name": "No Result",
+     "type": null
+    },
+    {
+     "desc": "The unit to check (if not self)",
+     "kind": "in",
+     "name": "Unit",
+     "type": "entity"
+    }
+   ],
+   "category": "Units",
+   "desc": "Checks the movement state of a unit",
+   "exec_arg": {
+    "desc": "Where to continue if unit is moving",
+    "name": "Moving"
+   },
+   "explain": "Checks the movement status of a unit and diverts logic according to the result.",
+   "icon": "icons/skin__Icons__Special__Commands__Move To.png",
+   "id": "is_moving",
+   "name": "Is Moving",
+   "sample": null,
+   "var_args": false
+  },
+  {
+   "altnames": [],
+   "args": [],
+   "category": "Units",
+   "desc": "Shuts down the power of the Unit",
+   "exec_arg": null,
+   "explain": "",
+   "icon": "icons/skin__Icons__Common__56x56__Power.png",
+   "id": "shutdown",
+   "name": "Turn Off",
+   "sample": null,
+   "var_args": false
+  },
+  {
+   "altnames": [],
+   "args": [],
+   "category": "Units",
+   "desc": "Turns on the power of the Unit",
+   "exec_arg": null,
+   "explain": "",
+   "icon": "icons/skin__Icons__Common__56x56__Power.png",
+   "id": "turnon",
+   "name": "Turn On",
+   "sample": null,
+   "var_args": false
+  },
+  {
+   "altnames": [],
+   "args": [
+    {
+     "desc": "",
+     "kind": "in",
+     "name": "To",
+     "type": "any"
+    },
+    {
+     "desc": "",
+     "kind": "in",
+     "name": "Num",
+     "type": "coord_num"
+    },
+    {
+     "desc": "",
+     "kind": "out",
+     "name": "Result",
+     "type": null
+    }
+   ],
+   "category": "Values",
+   "desc": "Adds a number or coordinate to another number or coordinate",
+   "exec_arg": null,
+   "explain": "Adds two values together and returns the result.",
+   "icon": "icons/skin__Icons__Special__Commands__Add Numbers.png",
+   "id": "add",
+   "name": "Add",
+   "sample": "4n3YxVw80sfebZ3FYilH1mhyfZ1aqqXJ3mEgt61mSlGp1lR1A02pEzn83JGOGx2yjtHI03dj7c393Dme48tMBM0oR9Wf3gYKqo4Ir13P0oIFCO1kWMsT3Fqfg00LjJLm4bI1Jf2giIcU4BzdP64d1urc15VNyW2ReA392sJGaE32eOpU00IptM4J1AVYH",
+   "var_args": false
+  },
+  {
+   "altnames": [],
+   "args": [
+    {
+     "desc": "First value (or value for NOT)",
+     "kind": "in",
+     "name": "A",
+     "type": "num"
+    },
+    {
+     "desc": "Second value (ignored for NOT)",
+     "kind": "in",
+     "name": "B",
+     "type": "num"
+    },
+    {
+     "desc": "Bitwise operation result",
+     "kind": "out",
+     "name": "Result",
+     "type": null
+    }
+   ],
+   "category": "Values",
+   "desc": "Performs a bitwise operation on two values",
+   "exec_arg": null,
+   "explain": "Performs bitwise logic on two numbers.",
+   "icon": "icons/skin__Icons__Special__Commands__Compare Values.png",
+   "id": "bitwise_op",
+   "name": "Bitwise Op",
+   "sample": null,
+   "var_args": false
+  },
+  {
+   "altnames": [],
+   "args": [
+    {
+     "desc": "Execution path if bit is clear",
+     "kind": "exec",
+     "name": "Bit Clear",
+     "type": null
+    },
+    {
+     "desc": "The number to check",
+     "kind": "in",
+     "name": "Value",
+     "type": "num"
+    },
+    {
+     "desc": "Bit index (1 = least significant)",
+     "kind": "in",
+     "name": "Bit Index",
+     "type": "num"
+    }
+   ],
+   "category": "Values",
+   "desc": "Checks if a specific bit is set in a number",
+   "exec_arg": {
+    "desc": "Execution path if bit is set",
+    "name": "Bit Set"
+   },
+   "explain": "Checks whether the bit at a specific index is set in the input <hl>Value</>. The index is 1-based (1 = least significant bit).\n\nIf the bit is set (1), execution jumps to the <hl>Bit Set</> path.\nIf the bit is clear (0), execution jumps to the <hl>Bit Clear</> path.",
+   "icon": "icons/skin__Icons__Special__Commands__Compare Values.png",
+   "id": "check_bit",
+   "name": "Check Bit",
+   "sample": null,
+   "var_args": false
+  },
+  {
+   "altnames": [
+    "Combine Coordinate",
+    "Set Data",
+    "Set Number"
+   ],
+   "args": [
+    {
+     "desc": "",
+     "kind": "in",
+     "name": "Number",
+     "type": "num"
+    },
+    {
+     "desc": "",
+     "kind": "in",
+     "name": "Data",
+     "type": "data"
+    },
+    {
+     "desc": "",
+     "kind": "out",
+     "name": "Result",
+     "type": null
+    },
+    {
+     "desc": "",
+     "kind": "in",
+     "name": "X",
+     "type": "num"
+    },
+    {
+     "desc": "",
+     "kind": "in",
+     "name": "Y",
+     "type": "num"
+    }
+   ],
+   "category": "Values",
+   "desc": "Combine to make a register from separate parameters",
+   "exec_arg": null,
+   "explain": "Creates a register from individual parts: Number and data (identifier, target reference or coordinate) or separate coordinate X and Y.\n\nNote: A Register can hold a number and one of the following: Identifier, target reference, coordinate.",
+   "icon": "icons/skin__Icons__Special__Commands__Compare Values.png",
+   "id": "combine_register",
+   "name": "Combine",
+   "sample": null,
+   "var_args": false
+  },
+  {
+   "altnames": [
+    "Assign",
+    "Set"
+   ],
+   "args": [
+    {
+     "desc": "",
+     "kind": "in",
+     "name": "Value",
+     "type": "any"
+    },
+    {
+     "desc": "",
+     "kind": "out",
+     "name": "Target",
+     "type": null
+    }
+   ],
+   "category": "Values",
+   "desc": "Copy a value to a base register, parameter or variable",
+   "exec_arg": null,
+   "explain": "Copies a value from one register to another.\n\nThe <hl>Value</> can be a constant register or a value passed via a <bl>parameter</> or <bl>variable</>.\nThe <hl>Target</> can be any <bl>parameter</> or <bl>variable</>.",
+   "icon": "icons/skin__Icons__Special__Commands__Set Register.png",
+   "id": "set_reg",
+   "name": "Copy",
+   "sample": "3W3bEIye46U9yq3NmKKR12zdfK0kGNlX0yMA8M1sAjR732tz0E0OauG50T7oyz1j5YIq2gViSb24q4jh1UWD624cqTiE2H2sxW27unYF000qIO0f0uTP1",
+   "var_args": false
+  },
+  {
+   "altnames": [],
+   "args": [
+    {
+     "desc": "Target unit or coordinate",
+     "kind": "in",
+     "name": "Target",
+     "type": "coord"
+    },
+    {
+     "desc": "Unit and its distance in the numerical part of the value",
+     "kind": "out",
+     "name": "Distance",
+     "type": null
+    },
+    {
+     "desc": "The unit or coordinate to start from (if not self)",
+     "kind": "in",
+     "name": "Source",
+     "type": "coord"
+    }
+   ],
+   "category": "Values",
+   "desc": "Get the distance between units or coordinates",
+   "exec_arg": null,
+   "explain": "Measures the distance between two units or coordinates.\n\nIf <hl>Source</> is empty, the unit running the behavior is used. If either side is not a coordinate or visible unit, <hl>Distance</> receives the infinite value.\n\nThe numerical part contains the distance. The data part is set to the target unit when the target is a unit, otherwise to the source unit when using self as the source.",
+   "icon": "icons/skin__Icons__Special__Commands__Closest Enemy.png",
+   "id": "get_distance",
+   "name": "Distance",
+   "sample": null,
+   "var_args": false
+  },
+  {
+   "altnames": [
+    "Modulo"
+   ],
+   "args": [
+    {
+     "desc": "",
+     "kind": "in",
+     "name": "From",
+     "type": "any"
+    },
+    {
+     "desc": "",
+     "kind": "in",
+     "name": "Num",
+     "type": "coord_num"
+    },
+    {
+     "desc": "",
+     "kind": "out",
+     "name": "Result",
+     "type": null
+    },
+    {
+     "desc": "",
+     "kind": "out",
+     "name": "Remainder",
+     "type": null
+    }
+   ],
+   "category": "Values",
+   "desc": "Divides a number or coordinate by another number or coordinate, optionally also returning the remainder",
+   "exec_arg": null,
+   "explain": "Divides the value in <hl>From</> by the value in <hl>Num</> and stores the integer result rounded by the selected method. Optionally the remainder can also be returned.",
+   "icon": "icons/skin__Icons__Special__Commands__Divide Numbers.png",
+   "id": "div",
+   "name": "Divide",
+   "sample": null,
+   "var_args": false
+  },
+  {
+   "altnames": [
+    "Get Unit Type"
+   ],
+   "args": [
+    {
+     "desc": "",
+     "kind": "in",
+     "name": "Item/Unit",
+     "type": null
+    },
+    {
+     "desc": "",
+     "kind": "out",
+     "name": "Type",
+     "type": null
+    }
+   ],
+   "category": "Values",
+   "desc": "Gets the type from an item or unit",
+   "exec_arg": null,
+   "explain": "Puts the <hl>Type</> of an <hl>Item</> or <hl>Unit</> into a register.",
+   "icon": "icons/skin__Icons__Common__56x56__Processing.png",
+   "id": "get_type",
+   "name": "Get Type",
+   "sample": "2h3bEIye3Ws2zI1vrccS1GoXMX07HSFF1bRCNE17PfAn12QQs91US35J2fs4Ba0n7R081Dqt8l2ONsvP1XxBYI001eT232ZeBCh",
+   "var_args": false
+  },
+  {
+   "altnames": [],
+   "args": [
+    {
+     "desc": "",
+     "kind": "in",
+     "name": "To",
+     "type": "any"
+    },
+    {
+     "desc": "",
+     "kind": "in",
+     "name": "Num",
+     "type": "coord_num"
+    },
+    {
+     "desc": "",
+     "kind": "out",
+     "name": "Result",
+     "type": null
+    }
+   ],
+   "category": "Values",
+   "desc": "Multiplies a number or coordinate from another number or coordinate",
+   "exec_arg": null,
+   "explain": "Multiplies two values and returns the result.",
+   "icon": "icons/skin__Icons__Special__Commands__Mul Numbers.png",
+   "id": "mul",
+   "name": "Multiply",
+   "sample": null,
+   "var_args": false
+  },
+  {
+   "altnames": [],
+   "args": [
+    {
+     "desc": "Value to check",
+     "kind": "in",
+     "name": "Value",
+     "type": null
+    },
+    {
+     "desc": "Max value to get percentage of",
+     "kind": "in",
+     "name": "Max Value",
+     "type": null
+    },
+    {
+     "desc": "Percent",
+     "kind": "out",
+     "name": "Number",
+     "type": null
+    }
+   ],
+   "category": "Values",
+   "desc": "Calculate the percentage that value is of max value",
+   "exec_arg": null,
+   "explain": "Calculates a percentage-based value from an input number.",
+   "icon": "icons/skin__Icons__Special__Commands__Compare Values.png",
+   "id": "percent_value",
+   "name": "Percent",
+   "sample": null,
+   "var_args": false
+  },
+  {
+   "altnames": [],
+   "args": [
+    {
+     "desc": "The unit or coordinate to start from (if not use 0,0)",
+     "kind": "in",
+     "name": "Source",
+     "type": "coord"
+    },
+    {
+     "desc": "Radius range from source",
+     "kind": "in",
+     "name": "Range",
+     "type": "posnum"
+    },
+    {
+     "desc": "",
+     "kind": "out",
+     "name": "Result",
+     "type": null
+    }
+   ],
+   "category": "Values",
+   "desc": "Returns a random coordinate from a location within a specified range",
+   "exec_arg": null,
+   "explain": "Generates a random coordinate within a certain range, which can include inaccessible coordinates.",
+   "icon": "icons/skin__Icons__Special__Commands__Count Item.png",
+   "id": "random_coordinate",
+   "name": "Random Coordinate",
+   "sample": "4n3YxVw80sfebZ3FYilH1mhyfZ1aqqXJ3mEgt61mSlGp1lR1A02pEzn83JGOGx2yjtHI03dj7c393Dme48tMBM0oR9Wf3gYKqo4Ir13P0oIFCO1kWMsT3Fqfg00LjJLm4bI1Jf2giIcU4BzdP64d1urc15VNyW2ReA392sJGaE32eOpU00IptM4J1AVYH",
+   "var_args": false
+  },
+  {
+   "altnames": [],
+   "args": [
+    {
+     "desc": "",
+     "kind": "in",
+     "name": "Min",
+     "type": "num"
+    },
+    {
+     "desc": "",
+     "kind": "in",
+     "name": "Max",
+     "type": "num"
+    },
+    {
+     "desc": "",
+     "kind": "out",
+     "name": "Result",
+     "type": null
+    }
+   ],
+   "category": "Values",
+   "desc": "Returns a random number value between a min and max value",
+   "exec_arg": null,
+   "explain": "Generates a random number between and including the specified minimum and maximum numbers.",
+   "icon": "icons/skin__Icons__Special__Commands__Count Item.png",
+   "id": "random_number",
+   "name": "Random Number",
+   "sample": null,
+   "var_args": false
+  },
+  {
+   "altnames": [],
+   "args": [
+    {
+     "desc": "Value to Remap",
+     "kind": "in",
+     "name": "Value",
+     "type": null
+    },
+    {
+     "desc": "Low value for input",
+     "kind": "in",
+     "name": "Input Low",
+     "type": null
+    },
+    {
+     "desc": "High value for input",
+     "kind": "in",
+     "name": "Input High",
+     "type": null
+    },
+    {
+     "desc": "Low value for target",
+     "kind": "in",
+     "name": "Target Low",
+     "type": null
+    },
+    {
+     "desc": "High value for target",
+     "kind": "in",
+     "name": "Target high",
+     "type": null
+    },
+    {
+     "desc": "Remapped value",
+     "kind": "out",
+     "name": "Result",
+     "type": null
+    }
+   ],
+   "category": "Values",
+   "desc": "Remaps a value between two ranges",
+   "exec_arg": null,
+   "explain": "Maps a number from one value range to another.",
+   "icon": "icons/skin__Icons__Special__Commands__Compare Values.png",
+   "id": "remap_value",
+   "name": "Remap",
+   "sample": null,
+   "var_args": false
+  },
+  {
+   "altnames": [
+    "Separate Coordinate"
+   ],
+   "args": [
+    {
+     "desc": "",
+     "kind": "in",
+     "name": "Register",
+     "type": "any"
+    },
+    {
+     "desc": "",
+     "kind": "out",
+     "name": "Number",
+     "type": null
+    },
+    {
+     "desc": "",
+     "kind": "out",
+     "name": "Target Reference",
+     "type": null
+    },
+    {
+     "desc": "",
+     "kind": "out",
+     "name": "Identifier",
+     "type": null
+    },
+    {
+     "desc": "",
+     "kind": "out",
+     "name": "X",
+     "type": null
+    },
+    {
+     "desc": "",
+     "kind": "out",
+     "name": "Y",
+     "type": null
+    },
+    {
+     "desc": "",
+     "kind": "out",
+     "name": "Coordinate",
+     "type": null
+    },
+    {
+     "desc": "",
+     "kind": "out",
+     "name": "Data",
+     "type": null
+    }
+   ],
+   "category": "Values",
+   "desc": "Split a register into separate parameters",
+   "exec_arg": null,
+   "explain": "Splits a register into its individual parts: Number, identifier, target reference, coordinate x and y.",
+   "icon": "icons/skin__Icons__Special__Commands__Compare Values.png",
+   "id": "separate_register",
+   "name": "Separate",
+   "sample": null,
+   "var_args": false
+  },
+  {
+   "altnames": [],
+   "args": [
+    {
+     "desc": "Simulation Tick",
+     "kind": "out",
+     "name": "Tick",
+     "type": null
+    }
+   ],
+   "category": "Values",
+   "desc": "Returns the current Simulation Tick",
+   "exec_arg": null,
+   "explain": "Writes the current simulation tick to <hl>Tick</>.\n\nThe value increases as the map simulation runs and can be used for timers, rate limits, or comparing when something last happened. There are 5 simulation ticks per second.",
+   "icon": "icons/skin__Icons__Special__Commands__Compare Values.png",
+   "id": "simulation_tick",
+   "name": "Simulation Tick",
+   "sample": null,
+   "var_args": false
+  },
+  {
+   "altnames": [
+    "Sqrt"
+   ],
+   "args": [
+    {
+     "desc": "",
+     "kind": "in",
+     "name": "Num",
+     "type": "num"
+    },
+    {
+     "desc": "",
+     "kind": "out",
+     "name": "Result",
+     "type": null
+    }
+   ],
+   "category": "Values",
+   "desc": "Get the square root of a number",
+   "exec_arg": null,
+   "explain": "Calculates the integer square root of <hl>Num</> and writes it to <hl>Result</>.\n\nThe result keeps the original register data part and replaces only the numerical part. Negative inputs return the infinite value.",
+   "icon": "icons/skin__Icons__Special__Commands__Compare Values.png",
+   "id": "sqrt",
+   "name": "Square Root",
+   "sample": null,
+   "var_args": false
+  },
+  {
+   "altnames": [],
+   "args": [
+    {
+     "desc": "",
+     "kind": "in",
+     "name": "From",
+     "type": "any"
+    },
+    {
+     "desc": "",
+     "kind": "in",
+     "name": "Num",
+     "type": "coord_num"
+    },
+    {
+     "desc": "",
+     "kind": "out",
+     "name": "Result",
+     "type": null
+    }
+   ],
+   "category": "Values",
+   "desc": "Subtracts a number or coordinate from another number or coordinate",
+   "exec_arg": null,
+   "explain": "Subtracts the value in <hl>Num</> from the value in <hl>From</> and stores the result.",
+   "icon": "icons/skin__Icons__Special__Commands__Substact Numbers.png",
+   "id": "sub",
+   "name": "Subtract",
+   "sample": null,
+   "var_args": false
+  },
+  {
+   "altnames": [],
+   "args": [
+    {
+     "desc": "The unit or coordinate to check for (if not self)",
+     "kind": "in",
+     "name": "Target",
+     "type": "coord"
+    },
+    {
+     "desc": "Where to continue if the unit or coordinate is in a valley",
+     "kind": "exec",
+     "name": "Valley",
+     "type": null
+    },
+    {
+     "desc": "Where to continue if the unit or coordinate is on a plateau",
+     "kind": "exec",
+     "name": "Plateau",
+     "type": null
+    }
+   ],
+   "category": "World",
+   "desc": "Divert program depending on the altitude at a unit or coordinate",
+   "exec_arg": {
+    "desc": "No visibility on target",
+    "name": "No Visibility"
+   },
+   "explain": "Branches execution based on the altitude at a location.\n\n<img image=\"Main/textures/behaviors/check_altitude.png\"/>\n\nOptional parameter <hl>Target</> can specify a different unit or a specific coordinate to check.",
+   "icon": "icons/skin__Icons__Special__Commands__Compare Values.png",
+   "id": "check_altitude",
+   "name": "Check Altitude",
+   "sample": null,
+   "var_args": false
+  },
+  {
+   "altnames": [],
+   "args": [
+    {
+     "desc": "The unit or coordinate to check for (if not self)",
+     "kind": "in",
+     "name": "Target",
+     "type": "coord"
+    },
+    {
+     "desc": "Where to continue if the unit or coordinate is in the blight",
+     "kind": "exec",
+     "name": "Blight",
+     "type": null
+    },
+    {
+     "desc": "Where to continue if the unit or coordinate is outside the blight",
+     "kind": "exec",
+     "name": "Outside",
+     "type": null
+    }
+   ],
+   "category": "World",
+   "desc": "Divert program depending on the blightness at a unit or coordinate",
+   "exec_arg": {
+    "desc": "No visibility on target",
+    "name": "No Visibility"
+   },
+   "explain": "Branches execution depending on whether a location is inside the <hl>blight</>.\n\nOptional parameter <hl>Target</> can specify a different unit or a specific coordinate to check.",
+   "icon": "icons/skin__Icons__Special__Commands__Compare Values.png",
+   "id": "check_blight",
+   "name": "Check Blight",
+   "sample": null,
+   "var_args": false
+  },
+  {
+   "altnames": [],
+   "args": [
+    {
+     "desc": "Where to continue if it is nighttime",
+     "kind": "exec",
+     "name": "Day",
+     "type": null
+    },
+    {
+     "desc": "Where to continue if it is daytime",
+     "kind": "exec",
+     "name": "Night",
+     "type": null
+    }
+   ],
+   "category": "World",
+   "desc": "Divert program depending on the time of day",
+   "exec_arg": null,
+   "explain": "Checks whether it is currently day or night in the world.",
+   "icon": "icons/skin__Icons__Special__Commands__Compare Values.png",
+   "id": "is_daynight",
+   "name": "Check Day/Night",
+   "sample": null,
+   "var_args": false
+  },
+  {
+   "altnames": [],
+   "args": [
+    {
+     "desc": "Where to continue if it is winter",
+     "kind": "exec",
+     "name": "Winter",
+     "type": null
+    },
+    {
+     "desc": "Where to continue if it is spring",
+     "kind": "exec",
+     "name": "Spring",
+     "type": null
+    },
+    {
+     "desc": "Where to continue if it is summer",
+     "kind": "exec",
+     "name": "Summer",
+     "type": null
+    },
+    {
+     "desc": "Where to continue if it is fall",
+     "kind": "exec",
+     "name": "Fall",
+     "type": null
+    }
+   ],
+   "category": "World",
+   "desc": "Divert program depending on season",
+   "exec_arg": null,
+   "explain": "Returns the current season and diverts logic depending on the season.",
+   "icon": "icons/skin__Icons__Special__Commands__Compare Values.png",
+   "id": "get_season",
+   "name": "Check Season",
+   "sample": null,
+   "var_args": false
+  },
+  {
+   "altnames": [],
+   "args": [
+    {
+     "desc": "Target unit considers you an ally",
+     "kind": "exec",
+     "name": "Ally",
+     "type": null
+    },
+    {
+     "desc": "Target unit considers you neutral",
+     "kind": "exec",
+     "name": "Neutral",
+     "type": null
+    },
+    {
+     "desc": "Target unit considers you an enemy",
+     "kind": "exec",
+     "name": "Enemy",
+     "type": null
+    },
+    {
+     "desc": "Target Unit",
+     "kind": "in",
+     "name": "Unit",
+     "type": "entity"
+    }
+   ],
+   "category": "World",
+   "desc": "Divert program depending on the trust level of a unit's faction towards you",
+   "exec_arg": {
+    "desc": "No Unit Passed",
+    "name": "No Unit"
+   },
+   "explain": "Returns the trust of the unit passed towards your own faction and diverts logic according to the result.",
+   "icon": "icons/skin__Icons__Common__56x56__Question.png",
+   "id": "gettrust",
+   "name": "Check Trust",
+   "sample": null,
+   "var_args": false
+  },
+  {
+   "altnames": [],
+   "args": [
+    {
+     "desc": "Factions home unit",
+     "kind": "out",
+     "name": "Result",
+     "type": null
+    }
+   ],
+   "category": "World",
+   "desc": "Gets the factions home unit",
+   "exec_arg": null,
+   "explain": "Returns the designated home or base location of the unit.",
+   "icon": "icons/skin__Icons__Common__56x56__Question.png",
+   "id": "gethome",
+   "name": "Get Home",
+   "sample": null,
+   "var_args": false
+  },
+  {
+   "altnames": [],
+   "args": [
+    {
+     "desc": "Resource Node to check",
+     "kind": "in",
+     "name": "Resource",
+     "type": "entity"
+    },
+    {
+     "desc": "",
+     "kind": "out",
+     "name": "Result",
+     "type": null
+    }
+   ],
+   "category": "World",
+   "desc": "Gets the amount of resource",
+   "exec_arg": null,
+   "explain": "Returns the quantity of resource remaining in a resource deposit.",
+   "icon": "icons/skin__Icons__Special__Commands__Notify.png",
+   "id": "get_resource_num",
+   "name": "Get Resource Amount",
+   "sample": null,
+   "var_args": false
+  },
+  {
+   "altnames": [],
+   "args": [
+    {
+     "desc": "Resource Deposit",
+     "kind": "in",
+     "name": "Resource Deposit",
+     "type": "entity"
+    },
+    {
+     "desc": "Resource Type",
+     "kind": "out",
+     "name": "Resource",
+     "type": null
+    },
+    {
+     "desc": "Continue here if it wasn't a resource deposit",
+     "kind": "exec",
+     "name": "Not Resource",
+     "type": null
+    }
+   ],
+   "category": "World",
+   "desc": "Gets the resource type from a resource deposit",
+   "exec_arg": null,
+   "explain": "Returns the resource type from the resource deposit. Diverts logic if the passed variable isn't a resource deposit.",
+   "icon": "icons/skin__Icons__Special__Commands__Notify.png",
+   "id": "get_resource_item",
+   "name": "Get Resource Type",
+   "sample": null,
+   "var_args": false
+  },
+  {
+   "altnames": [],
+   "args": [
+    {
+     "desc": "Stability",
+     "kind": "out",
+     "name": "Number",
+     "type": null
+    }
+   ],
+   "category": "World",
+   "desc": "Gets the current world stability",
+   "exec_arg": null,
+   "explain": "Returns the current world stability as a number.",
+   "icon": "icons/skin__Icons__Special__Commands__Compare Values.png",
+   "id": "get_stability",
+   "name": "Get Stability",
+   "sample": null,
+   "var_args": false
+  },
+  {
+   "altnames": [],
+   "args": [
+    {
+     "desc": "Structure to read the key for",
+     "kind": "in",
+     "name": "Explorable",
+     "type": "entity"
+    },
+    {
+     "desc": "Number key of structure",
+     "kind": "out",
+     "name": "Key",
+     "type": null
+    }
+   ],
+   "category": "World",
+   "desc": "Attempts to read the internal key of the unit",
+   "exec_arg": null,
+   "explain": "Reads a value from a configuration or storage key.",
+   "icon": "icons/skin__Icons__Special__Commands__Read Key.png",
+   "id": "readkey",
+   "name": "Read Key",
+   "sample": null,
+   "var_args": false
+  },
+  {
+   "altnames": [],
+   "args": [
+    {
+     "desc": "Explorable to solve",
+     "kind": "in",
+     "name": "Target",
+     "type": "entity"
+    },
+    {
+     "desc": "Missing repair item, scanner component or Unpowered",
+     "kind": "out",
+     "name": "Missing",
+     "type": null
+    },
+    {
+     "desc": "Missing item, component, or power to scan",
+     "kind": "exec",
+     "name": "Failed",
+     "type": null
+    }
+   ],
+   "category": "World",
+   "desc": "Attempt to solve an explorable",
+   "exec_arg": null,
+   "explain": "Will attempt to solve the next item on an unsolved explorable. <hl>Missing</> will contain the required item if failed to solve it. Diverts logic if solving fails.",
+   "icon": "icons/skin__Icons__Special__Commands__Drop Items.png",
+   "id": "solve",
+   "name": "Solve Explorable",
+   "sample": null,
+   "var_args": false
+  }
+ ]
+};

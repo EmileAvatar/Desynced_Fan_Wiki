@@ -172,6 +172,23 @@
   .prow .outs { display: flex; flex-wrap: wrap; gap: 4px; padding-top: 2px; }
   .chip.txt { padding: 5px 10px; cursor: default; }   /* text-only chips: sockets and storage */
   .chip.txt:hover { border-color: var(--line); }
+  /* Behaviours tab */
+  #subs.typerow { flex-wrap: wrap; }
+  .bcat { padding: 4px 10px 4px 4px; }
+  .bcat img { width: 24px; height: 24px; }
+  .noico { display: grid; place-items: center; width: 46px; height: 46px; flex: none; background: #24333f; }
+  .noico svg { width: 28px; height: 28px; }
+  .noico.big { width: 72px; height: 72px; } .noico.big svg { width: 44px; height: 44px; }
+  .nodebig { width: 160px !important; height: 160px !important; padding: 18px; }
+  .ntab { border-collapse: collapse; width: 100%; font-size: 13px; }
+  .ntab td { padding: 6px 10px 6px 0; border-bottom: 1px solid #ffffff12; vertical-align: top; color: #c3d0da; }
+  .ntab td.nn { color: var(--text); font-weight: 600; white-space: nowrap; width: 1%; }
+  .ntab .hl { color: #f2b84b; } .ntab .bl { color: var(--glow); }
+  .note { color: var(--muted); font-size: 12px; margin: 6px 0 0; }
+  .codebox { display: flex; gap: 8px; align-items: stretch; }
+  .codebox textarea { flex: 1; min-width: 0; background: var(--bg); color: #c3d0da; border: 1px solid var(--line); padding: 8px; font: 12px/1.4 Consolas, monospace; resize: vertical; word-break: break-all; }
+  .copybtn { padding: 0 16px; background: var(--box); border: 1px solid var(--glow); color: var(--text); }
+  .copybtn:hover { background: var(--box2); }
   .simtop { display: flex; align-items: center; gap: 12px; margin: 12px 0 4px; }
   .simtop .ent { width: 260px; }
   .simtop .note { color: var(--muted); font-size: 12px; }
@@ -768,7 +785,16 @@ function typesList() {
 // ---------- mode switch: "Types" or one of the research branches ----------
 const TYPES_ICON = `<svg viewBox="0 0 24 24" fill="#63d3ea"><rect x="3" y="3" width="8" height="8" rx="1"/><rect x="13" y="3" width="8" height="8" rx="1" opacity=".7"/><rect x="3" y="13" width="8" height="8" rx="1" opacity=".7"/><rect x="13" y="13" width="8" height="8" rx="1" opacity=".45"/></svg>`;
 const TREE_ICON = `<svg viewBox="0 0 24 24" fill="none" stroke="#63d3ea" stroke-width="2"><rect x="9" y="2" width="6" height="5" rx="1"/><rect x="2" y="16" width="6" height="5" rx="1"/><rect x="16" y="16" width="6" height="5" rx="1"/><path d="M12 7v4M5 16v-3h14v3"/></svg>`;
+function renderHeader() {
+  // header: [Behaviours] [Types] + faction branches; only one is active
+  $("#branches").innerHTML =
+    `<button class="modebtn${state.top === "behav" ? " on" : ""}" data-behav-top="1">${BEHAV_ICON}Behaviours</button>` +
+    `<button class="modebtn${state.top === "all" ? " on" : ""}" data-mode="types">${TYPES_ICON}Types</button>` +
+    TECH.branches.map(b => `<button class="branch${b.icon ? "" : " noimg"}${b.name === state.top ? " on" : ""}" data-branch="${esc(b.name)}">
+      ${b.icon ? `<img class="ico" src="${src(b.icon)}" alt="">` : ""}${esc(b.name)}</button>`).join("");
+}
 function renderBranches() {
+  if (state.top === "behav") { behavNav(); renderHeader(); return; }
   const all = state.top === "all", fac = FACTION[state.top];
   if (!all && !fac) state.mode = "research";            // "Story & Start" has only a research tree
   if (all) state.mode = "types";                        // the Types tab has no research tree
@@ -786,12 +812,10 @@ function renderBranches() {
   // row 3: research sub-categories or the Type's sub-tabs
   $("#subs2").innerHTML = state.mode === "research" ? researchSubs : subtypeTabs();
   renderFilters();
-  // header: [Types] + faction branches; only one is active
-  $("#branches").innerHTML = `<button class="modebtn${all ? " on" : ""}" data-mode="types">${TYPES_ICON}Types</button>` +
-    TECH.branches.map(b => `<button class="branch${b.icon ? "" : " noimg"}${b.name === state.top ? " on" : ""}" data-branch="${esc(b.name)}">
-      ${b.icon ? `<img class="ico" src="${src(b.icon)}" alt="">` : ""}${esc(b.name)}</button>`).join("");
+  renderHeader();
 }
 function renderTree() {
+  if (state.top === "behav") { $("#treeWrap").className = "types"; return behavList(); }
   const types = state.mode === "types";
   $("#treeWrap").className = types ? "types" : "research";
   types ? typesList() : researchTree();
@@ -805,6 +829,7 @@ function goToTech(techId) {
 }
 function select(id, jump) {
   if (!byId[id]) return;
+  if (state.top === "behav") { state.top = "all"; state.mode = "types"; }   // an item was picked (e.g. search): leave Behaviours
   state.selected = id; state.chainIds = chainSet(id);
   if (jump && state.mode === "types" && CLS[id] && !visible(id)) {
     if (CLS[id].enemy) state.enemies = true;
@@ -858,7 +883,117 @@ document.addEventListener("change", ev => {
   if (ev.target.id === "enemies") { state.enemies = ev.target.checked; renderBranches(); renderTree(); }
 });
 
-// test/deep links: ?Robots (faction Types view), ?Robots&tree (faction research tree)
+// ================= Behaviours tab: reference for the visual-programming nodes =================
+const BEHAV = window.DESYNCED_BEHAVIOR || { instructions: [], examples: [] };
+const BEHAV_ICON = `<svg viewBox="0 0 24 24" fill="none" stroke="#63d3ea" stroke-width="2"><rect x="2" y="3" width="7" height="6" rx="1"/><rect x="15" y="9" width="7" height="6" rx="1"/><rect x="2" y="15" width="7" height="6" rx="1"/><path d="M9 6h3v12H9M12 12h3"/></svg>`;
+const BCAT_ORDER = ["Flow", "Logic", "Loops", "Values", "Memory", "Movement", "Units", "Inventory", "Components", "Production", "Logistics", "Communication", "World", "AutoBase"];
+const BCATS = [...BCAT_ORDER.filter(c => BEHAV.instructions.some(i => i.category === c)),
+  ...[...new Set(BEHAV.instructions.map(i => i.category))].filter(c => !BCAT_ORDER.includes(c))];
+const nodeById = Object.fromEntries(BEHAV.instructions.map(i => [i.id, i]));
+const nodeIcon = i => i?.icon ? encodeURI(src(i.icon)) : "";          // icon file names contain spaces
+// argument value types used by the game's nodes
+const ARG_TYPE = { num: "Number", posnum: "Positive number", posinfnum: "Number or ∞", radar: "Filter", entity: "Unit", coord: "Coordinate",
+  coord_num: "Coordinate / number", item: "Item", item_num: "Item + amount", comp: "Component", comp_num: "Component + amount",
+  frame: "Frame", frame_num: "Frame + amount", frame_item: "Frame / item", resource_num: "Resource + amount", any: "Any value",
+  data: "Data", tech: "Tech" };
+const CODES = [];                                                      // share strings shown on the panel (for Copy)
+Object.assign(state, { bcat: "All", node: null });
+
+function behavNav() {
+  const count = c => c === "All" ? BEHAV.instructions.length : BEHAV.instructions.filter(i => i.category === c).length;
+  const catIcon = c => nodeIcon(BEHAV.instructions.find(i => i.category === c && i.icon));
+  $("#subs").innerHTML = ["All", ...BCATS].map(c => `<button class="typebtn bcat${c === state.bcat ? " on" : ""}" data-bcat="${esc(c)}">
+      ${c !== "All" && catIcon(c) ? `<img class="ico" src="${catIcon(c)}" alt="">` : ""}${esc(c)} <span>${count(c)}</span></button>`).join("")
+    + `<button class="typebtn bcat${state.bcat === "Examples" ? " on" : ""}" data-bcat="Examples">${BEHAV_ICON.replace("<svg", '<svg style="width:22px;height:22px"')}Example programs <span>${BEHAV.examples.length}</span></button>`;
+  $("#subs").classList.add("typerow");
+  $("#subs2").innerHTML = "";
+  $("#filters").innerHTML = `<span class="lbl">The nodes you place in the game's behaviour editor to program bots and buildings. Click a node to see its inputs, outputs and how it works.</span>`;
+}
+function nodeCard(i) {
+  const n = k => i.args.filter(a => a.kind === k).length;
+  const ex = n("exec") + (i.exec_arg ? 1 : 0);
+  return `<div class="ent${i.id === state.node ? " on" : ""}" data-node="${esc(i.id)}" title="${esc(plain(i.desc))}">
+    ${i.icon ? `<img class="ico" src="${nodeIcon(i)}" alt="">` : `<span class="noico">${BEHAV_ICON}</span>`}
+    <div style="min-width:0"><div class="nm">${esc(i.name)}</div><div class="bd">
+      ${state.bcat === "All" ? `<span class="pill">${esc(i.category)}</span>` : ""}
+      ${n("in") ? `<span class="pill">${n("in")} in</span>` : ""}${n("out") ? `<span class="pill">${n("out")} out</span>` : ""}
+      ${ex ? `<span class="pill t">${ex} exec</span>` : ""}${i.sample ? `<span class="pill special">example</span>` : ""}</div></div></div>`;
+}
+function behavList() {
+  if (state.bcat === "Examples") {
+    $("#list").innerHTML = `<p class="typecard-desc">Example programs that ship with the game. Each one is a share string: copy it and paste it into the game's behaviour editor.</p><div class="grid" style="margin-top:12px">` +
+      BEHAV.examples.map((x, n) => `<div class="ent${state.node === "ex:" + n ? " on" : ""}" data-node="ex:${n}"><span class="noico">${BEHAV_ICON}</span>
+        <div style="min-width:0"><div class="nm">${esc(x.name)}</div><div class="bd"><span class="pill special">example program</span></div></div></div>`).join("") + `</div>`;
+    return;
+  }
+  let html = `<p class="typecard-desc">Behaviour nodes by category, as in the game's editor. "in" / "out" are the node's value inputs and outputs, "exec" its extra paths the program can jump to.</p>`;
+  for (const c of state.bcat === "All" ? BCATS : [state.bcat]) {
+    const list = BEHAV.instructions.filter(i => i.category === c);
+    html += `<div class="tierhead"><b>${esc(c)}</b><span>${list.length} nodes</span></div><div class="grid">${list.map(nodeCard).join("")}</div>`;
+  }
+  $("#list").innerHTML = html;
+}
+function codeBox(code) {
+  const n = CODES.push(code) - 1;
+  return `<div class="codebox"><textarea readonly rows="3">${esc(code)}</textarea><button class="copybtn" data-copy="${n}">Copy</button></div>`;
+}
+function nodePanel() {
+  CODES.length = 0;
+  const id = state.node || "";
+  if (id.startsWith("ex:")) {
+    const x = BEHAV.examples[+id.slice(3)];
+    $("#panel").innerHTML = x ? `<div class="phead"><span class="noico big">${BEHAV_ICON}</span><div><h2>${esc(x.name)}</h2><div class="meta">example program · from the game files</div></div></div>
+      <p class="desc">One of the example behaviours that ship with Desynced. Copy the share string below and paste it into the behaviour editor in-game to load the program.</p>
+      <h3>Share string</h3>${codeBox(x.code)}
+      <p class="note">The node graph itself isn't drawn here yet: the game decodes these strings inside its engine, not in the Lua files.</p>` : "";
+    return;
+  }
+  const i = nodeById[id];
+  if (!i) { $("#panel").innerHTML = `<p class="empty">Click a node to see what it does.</p>`; return; }
+  const ins = i.args.filter(a => a.kind === "in"), outs = i.args.filter(a => a.kind === "out");
+  const exs = i.args.filter(a => a.kind === "exec").concat(i.exec_arg ? [i.exec_arg] : []);
+  const table = (title, rows, note = "") => rows.length ? `<h3>${title}</h3><table class="ntab">${rows.map(a => `<tr>
+      <td class="nn">${esc(a.name || "–")}</td><td>${a.type ? `<span class="pill">${esc(ARG_TYPE[a.type] || a.type)}</span>` : ""}</td><td>${rich(a.desc)}</td></tr>`).join("")}</table>${note}` : "";
+  const pic = cls => i.icon ? `<img class="ico ${cls}" src="${nodeIcon(i)}" alt="">` : `<span class="noico ${cls === "bigimg" ? "big" : ""}">${BEHAV_ICON}</span>`;
+  $("#panel").innerHTML = `
+    <div class="pinfo"><div>
+      <div class="phead">${pic("")}<div><h2>${esc(i.name)}</h2><div class="meta">behaviour node · ${esc(i.category)}${i.altnames.length ? ` · also called ${esc(i.altnames.join(", "))}` : ""}</div></div></div>
+      ${i.desc ? `<p class="desc">${rich(i.desc)}</p>` : ""}
+    </div>${i.icon ? pic("bigimg nodebig") : ""}</div>
+    ${i.explain ? `<h3>How it works</h3><p class="desc">${rich(i.explain)}</p>` : ""}
+    ${table("Inputs", ins, i.var_args ? `<p class="note">This node can take a variable number of inputs.</p>` : "")}
+    ${table("Outputs", outs)}
+    ${table("Exec paths", exs, `<p class="note">Besides these, the program continues to the next connected node as normal.</p>`)}
+    ${!ins.length && !outs.length && !exs.length ? `<p class="note">No inputs or outputs.</p>` : ""}
+    ${i.sample ? `<h3>Example program</h3><p class="note" style="margin-top:0">A small program from the game that shows this node in use. Copy it and paste it into the behaviour editor.</p>${codeBox(i.sample)}` : ""}
+    <h3>Internal id</h3><code>${esc(i.id)}</code>`;
+}
+// the right-side panel shows a behaviour node on the Behaviours tab, an item everywhere else
+const itemPanel = renderPanel;
+renderPanel = function () { return state.top === "behav" ? nodePanel() : itemPanel(); };
+
+function copyCode(btn) {
+  const text = CODES[+btn.dataset.copy] || "";
+  const done = () => { btn.textContent = "Copied!"; setTimeout(() => (btn.textContent = "Copy"), 1500); };
+  const fallback = () => { const ta = btn.parentElement.querySelector("textarea"); ta.select(); document.execCommand("copy"); done(); };
+  navigator.clipboard?.writeText ? navigator.clipboard.writeText(text).then(done, fallback) : fallback();
+}
+function openBehaviours() {
+  state.top = "behav";
+  if (!state.node) state.node = BEHAV.instructions.find(i => i.category === BCATS[0])?.id;
+  renderBranches(); renderTree(); renderPanel();
+}
+document.addEventListener("click", ev => {
+  if (ev.target.closest("[data-behav-top]")) { openBehaviours(); return; }
+  const c = ev.target.closest("[data-bcat]");
+  if (c) { state.bcat = c.dataset.bcat; renderBranches(); renderTree(); return; }
+  const n = ev.target.closest("[data-node]");
+  if (n) { state.node = n.dataset.node; renderTree(); renderPanel(); return; }
+  const cp = ev.target.closest("[data-copy]");
+  if (cp) copyCode(cp);
+});
+
+// test/deep links: ?Robots (faction Types view), ?Robots&tree (faction research tree), ?behav (Behaviours)
 const qs = decodeURIComponent(location.search.slice(1)).split("&");
 if (FACTION[qs[0]] || qs[0] === "Story & Start") { state.top = qs[0]; state.mode = qs.includes("tree") ? "research" : "types"; }
 const tq = qs.find(x => TYPE_BY_KEY[x]); if (tq) state.type = tq;            // e.g. ?prod or ?Human&prod
@@ -871,6 +1006,12 @@ const start = location.hash.slice(1);
 if (byId[start]) select(start, true);
 else if (!location.search || state.top === "all") select(SITE_DEFAULT, false);
 else openTabSelection();
+if (qs[0] === "behav") {                                 // ?behav, ?behav&Examples, #node id e.g. ?behav#for_entities_in_range
+  if (qs[1]) state.bcat = qs[1];
+  if (nodeById[start]) { state.node = start; state.bcat = nodeById[start].category; }
+  if (state.bcat === "Examples") state.node = "ex:0";
+  openBehaviours();
+}
 if (location.hash) history.replaceState(null, "", location.pathname + location.search);
 </script>
 </body>

@@ -11,6 +11,7 @@
 
 A single-page reference for Desynced research and production chains:
 
+- **Behaviours** (top-right tab): a reference for the visual-programming nodes, all 171 in the game's 14 categories. Each node shows its inputs, outputs and exec paths, the game's explanation, and, where available, an example program to copy and paste in-game. It also lists the 10 example programs that ship with the game.
 - **Types** (top-right tab): everything sorted into **Raw Resources, Materials, Components, Buildings, Bots, Research Data, Production** and **Simulator**, with sub-tabs (e.g. Simple / Advanced / Hi-Tech).
   - Lists are in **crafting order**: an item never appears above something it's made from.
   - **Production** lists every machine with everything it makes, in research order (Robot first, then Virus, Blight, Alien, Human). Built-in units show as their building, e.g. "Refinery (human)".

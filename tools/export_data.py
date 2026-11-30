@@ -233,6 +233,46 @@ def main():
     branches.append({"name": "Story & Start", "icon": None,
                      "subs": [{"name": "Story", "icon": None}, {"name": "Start", "icon": None}]})
 
+    # ---- Behaviours: the visual-programming instruction set + the game's example programs ----
+    # Instructions without a category are legacy nodes the game converts to newer ones: skipped.
+    instructions = []
+    for key, ins in data["instructions"].items():
+        ins = tbl(ins)
+        if not ins or not ins["category"] or not ins["name"]:
+            continue
+        args = []
+        for _, a in (tbl(ins["args"]) or {}).items():
+            a = tbl(a)
+            if a:
+                args.append({"kind": str(a[1]), "name": str(a[2] or ""), "desc": str(a[3] or ""),
+                             "type": str(a[4]) if a[4] else None})
+        ex = tbl(ins["exec_arg"])  # the node's own exec output, e.g. "No Match"
+        instructions.append({
+            "id": str(key),
+            "name": str(ins["name"]),
+            "category": str(ins["category"]),
+            "icon": copy_texture(ins["icon"]),
+            "desc": str(ins["desc"] or ""),
+            "explain": str(ins["explain"] or ""),
+            "args": args,
+            "exec_arg": {"name": str(ex[2] or ""), "desc": str(ex[3] or "")} if ex else None,
+            "var_args": ins["var_args"] is not None,
+            "altnames": sorted(str(v) for v in values(ins["altnames"])),
+            "sample": str(ins["sample"]) if ins["sample"] else None,
+        })
+    instructions.sort(key=lambda i: (i["category"], i["name"], i["id"]))
+    # example programs: data.behaviors is a list of share strings, each preceded by a "-- Name" comment
+    examples = []
+    with open(os.path.join(GAME_DATA, "data", "behaviors.lua"), encoding="utf-8") as bf:
+        name = None
+        for line in bf:
+            s = line.strip()
+            if s.startswith("--"):
+                name = s.lstrip("-").strip()
+            elif s.startswith('"'):
+                examples.append({"name": name or f"Example {len(examples) + 1}", "code": s.strip('",')})
+                name = None
+
     # Lua tables have no stable iteration order: sort everything so re-exports give identical files
     for e in entries.values():
         if "techs" in e:
@@ -246,6 +286,8 @@ def main():
         json.dump({"branches": branches, "techs": techs}, f, indent=1, sort_keys=True)
         f.write(";\nwindow.DESYNCED_RESIM = ")
         json.dump({"upgrades": resim_upgrades, "charges": resim_charges}, f, indent=1, sort_keys=True)
+        f.write(";\nwindow.DESYNCED_BEHAVIOR = ")
+        json.dump({"instructions": instructions, "examples": examples}, f, indent=1, sort_keys=True)
         f.write(";\n")
 
     with_icon = sum(1 for e in entries.values() if e["icon"])
