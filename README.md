@@ -1,5 +1,7 @@
 # Desynced Fan Wiki (unofficial)
 
+### 👉 Open the site: **[emileavatar.github.io/Desynced_Fan_Wiki](https://emileavatar.github.io/Desynced_Fan_Wiki/)**
+
 > **Unofficial fan tool. Not an official Desynced product.**
 > This is a free, non-commercial reference tool. It is not affiliated with, endorsed or sponsored by Stage Games, Inc., Forklift Interactive or Gamersky Games.
 >
