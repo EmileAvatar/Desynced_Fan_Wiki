@@ -202,6 +202,69 @@
   .scost { display: flex; align-items: center; gap: 8px; font-size: 12px; color: var(--muted); line-height: 1.35; }
   .facthead { display: flex; align-items: center; gap: 6px; margin: 12px 0 4px; font-size: 11px; text-transform: uppercase; letter-spacing: .1em; color: var(--muted); }
   .facthead i { width: 8px; height: 8px; border-radius: 50%; }
+
+  /* ---------- phones & small tablets (desktop layout above is unchanged) ----------
+     The page scrolls normally, rows wrap, the research tree is a one-column list,
+     and the info panel opens as a full-screen pop-up with a × to close. */
+  .closepanel, .tech .req { display: none; }
+  @media (max-width: 900px) {
+    html, body { height: auto; }
+    body { display: block; overflow: visible; }   /* the browser itself scrolls the page: pinch-zoom and panning work normally */
+    header { flex-wrap: wrap; gap: 8px; padding: 10px 12px; }
+    header h1 { width: 100%; margin: 0; font-size: 15px; }
+    .search { width: 100%; }
+    .branches { margin-left: 0; flex-wrap: wrap; gap: 6px; }
+    .modebtn { margin-right: 0; padding: 3px 10px 3px 5px; }
+    .modebtn svg { width: 22px; height: 22px; }
+    .branch { padding: 3px 9px 3px 3px; }
+    .branch img { width: 24px; height: 24px; }
+    .subs { flex-wrap: wrap; padding: 0 8px; }
+    #subs.typerow { padding: 6px 8px; gap: 6px; }
+    .typebtn { padding: 3px 9px 3px 3px; gap: 6px; font-size: 13px; }
+    .typebtn img { width: 24px; height: 24px; }
+    .sub { padding: 7px 10px; }
+    main { display: block; }
+    /* list / tree first */
+    #treeWrap { border-right: 0; overflow: visible; }
+    #treeWrap.types { padding: 0 12px 16px; }
+    /* research tree: one box under the other (flex column), no lines */
+    #treeWrap.research { padding: 12px; }
+    #tree { display: flex; flex-direction: column; gap: 12px; width: auto; padding: 10px; }
+    #links { display: none; }
+    /* blue line across between branches (e.g. after Nanobots, before Basic Structures) */
+    .tech.newbranch { margin-top: 16px; }
+    .tech.newbranch::before { content: ""; position: absolute; left: -11px; right: -11px; top: -17px; border-top: 2px solid var(--glow); box-shadow: 0 0 6px #63d3ea88; }
+    .tech .req { display: block; font-size: 11px; color: var(--muted); margin: -2px 0 6px; }
+    .tech .tname { font-size: 14px; }
+    .grid { grid-template-columns: repeat(auto-fill, minmax(200px, 1fr)); }
+    #filters { padding: 8px 0; }
+    #filters label { margin-left: 0; }
+    /* info panel: hidden until something is tapped, then a full-screen pop-up that scrolls on its own */
+    #panel { display: none; position: fixed; inset: 0; z-index: 50; overflow-y: auto; overscroll-behavior: contain;
+      background: var(--bg); padding: 16px 14px 60px; -webkit-overflow-scrolling: touch; }
+    body.sheet { overflow: hidden; }
+    body.sheet #panel { display: block; }
+    body.sheet .closepanel { display: grid; place-items: center; position: fixed; top: 10px; right: 10px; z-index: 51;
+      width: 40px; height: 40px; border-radius: 50%; border: 1px solid var(--glow); background: var(--bg2);
+      color: var(--glow); font-size: 26px; line-height: 1; box-shadow: 0 2px 10px #000a; cursor: pointer; }
+    #panel .phead { padding-right: 46px; }   /* keep the title clear of the × */
+    .pinfo { grid-template-columns: 1fr; gap: 12px; }
+    .bigimg, .nodebig { width: 150px !important; height: 150px !important; }
+    .phead img { width: 56px; height: 56px; }
+    .phead h2 { font-size: 19px; }
+    .card { min-width: 0; }
+    .link { flex-wrap: wrap; gap: 10px; margin-left: 14px; padding-left: 14px; }
+    .mach { min-width: 0; }
+    .prow { grid-template-columns: 1fr; gap: 4px; }
+    .srow { grid-template-columns: minmax(0, 1fr) 22px minmax(0, 1fr); }
+    .srow .scost { grid-column: 1 / -1; padding-left: 4px; }
+    .simtop { flex-wrap: wrap; }
+    .simtop .ent { width: auto; flex: 1 1 220px; }
+    .codebox { flex-direction: column; }
+    .copybtn { padding: 8px; }
+    .ntab td { padding-right: 6px; }
+    footer .links { margin-left: 0; }
+  }
 </style>
 </head>
 <body>
@@ -214,6 +277,7 @@
 <nav class="subs" id="subs2"></nav>
 <main>
   <div id="treeWrap"><div id="filters"></div><div id="list"></div><div id="tree"></div></div>
+  <button class="closepanel" id="closepanel" type="button" aria-label="Close">×</button><!-- phones only -->
   <section id="panel"></section>
 </main>
 <footer>
@@ -286,6 +350,7 @@ function researchNav() {
   }).join("");
 }
 
+const isPhone = () => matchMedia("(max-width: 900px)").matches;   // same width as the phone CSS
 function layout(sub) {
   const ts = TECH.techs.filter(t => t.category === sub)
     .sort((a, b) => (a.order ?? 99) - (b.order ?? 99) || a.name.localeCompare(b.name));
@@ -313,11 +378,16 @@ function slot(id, n, cls = "") {
 
 function researchTree() {
   const { ts, pos, ids } = layout(state.sub);
-  const tree = $("#tree");
-  tree.innerHTML = `<svg id="links"></svg>` + ts.map(t => {
+  const tree = $("#tree"), phone = isPhone();
+  // phones: one column, branch by branch (Basic Signals → Behaviors → Nanobots, then the next branch)
+  const order = phone ? [...ts].sort((a, b) => pos[a.id].col - pos[b.id].col || pos[a.id].row - pos[b.id].row) : ts;
+  tree.innerHTML = `<svg id="links"></svg>` + order.map((t, i) => {
     const p = pos[t.id];
     const hit = state.selected && t.unlocks.includes(state.selected) ? " hit" : "";
-    return `<div class="tech${hit}" data-tech="${t.id}" style="grid-column:${p.col + 1};grid-row:${p.row + 1}" title="${esc(plain(t.desc))}">
+    const req = t.requires.filter(r => ids.has(r) && r !== t.id).map(r => esc(techById[r].name)).join(", ");
+    const newBranch = phone && i > 0 && p.col !== pos[order[i - 1].id].col ? " newbranch" : "";   // blue divider above
+    return `<div class="tech${hit}${newBranch}" data-tech="${t.id}" style="${phone ? "" : `grid-column:${p.col + 1};grid-row:${p.row + 1}`}" title="${esc(plain(t.desc))}">
+      ${phone && req ? `<div class="req">after ${req}</div>` : ""}
       <div class="top">
         <img class="timg" src="${src(t.icon)}" alt="">
         <div>
@@ -329,7 +399,7 @@ function researchTree() {
       <div class="unl">${t.unlocks.length ? t.unlocks.map(u => slot(u)).join("") : `<span class="none">No items unlocked</span>`}</div>
     </div>`;
   }).join("");
-  requestAnimationFrame(() => drawLinks(ts, ids));
+  if (!phone) requestAnimationFrame(() => drawLinks(ts, ids));
 }
 
 function drawLinks(ts, ids) {
@@ -346,7 +416,9 @@ function drawLinks(ts, ids) {
   }
   svg.innerHTML = `<g stroke="#63d3ea" stroke-width="2" fill="none" opacity=".8">${paths}</g>`;
 }
-addEventListener("resize", () => renderTree());
+// redraw on real width changes only: phones fire resize while scrolling (address bar shows/hides)
+let lastWidth = innerWidth;
+addEventListener("resize", () => { if (innerWidth !== lastWidth) { lastWidth = innerWidth; renderTree(); } });
 
 // ================= production chain =================
 const RACE_RANK = { robot: 0, "": 1, human: 2, alien: 3, virus: 4, blight: 5 };
@@ -1005,6 +1077,22 @@ document.addEventListener("click", ev => {
   const cp = ev.target.closest("[data-copy]");
   if (cp) copyCode(cp);
 });
+
+// ---------- phones: the details open as a full-screen pop-up over the list ----------
+// Tapping something in the list, tree or search results opens it; × (or Esc) closes it.
+// Links inside the pop-up just change what it shows; "researched in …" closes it and shows the tree.
+const sheet = open => document.body.classList.toggle("sheet", open);
+document.addEventListener("click", ev => {
+  if (!isPhone()) return;
+  if (ev.target.closest("#closepanel")) return sheet(false);
+  if (ev.target.closest("[data-tech-link]")) {
+    sheet(false);
+    return setTimeout(() => (document.querySelector(".tech .slot.on") || $("#treeWrap"))
+      .scrollIntoView({ behavior: "smooth", block: "center" }), 0);
+  }
+  if (ev.target.closest("#treeWrap [data-id], #treeWrap [data-node], #results [data-id]")) sheet(true);
+}, true);   // capture: check the tapped element before the list re-renders and replaces it
+addEventListener("keydown", ev => { if (ev.key === "Escape") sheet(false); });
 
 // test/deep links: ?Robots (faction Types view), ?Robots&tree (faction research tree), ?behav (Behaviours)
 const qs = decodeURIComponent(location.search.slice(1)).split("&");
