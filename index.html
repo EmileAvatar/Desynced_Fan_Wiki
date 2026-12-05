@@ -84,6 +84,19 @@
   .tech .unl .slot { width: 40px; height: 40px; background: #24333f; }
   .tech .unl .slot img { width: 34px; height: 34px; }
   .tech .none { font-size: 12px; color: var(--muted); font-style: italic; }
+  /* Start & story band: centred above the first row of the faction's first tree, blue line under it */
+  .band { position: relative; z-index: 1; display: flex; flex-direction: column; align-items: center; gap: 10px;
+    padding-bottom: 22px; border-bottom: 2px solid var(--glow); box-shadow: 0 6px 6px -6px #63d3ea88; }
+  .bandsep { height: 2px; align-self: center; background: var(--glow); box-shadow: 0 0 6px #63d3ea88; }
+  .bandlbl { font-size: 11px; letter-spacing: .1em; text-transform: uppercase; color: var(--muted); font-weight: 600; }
+  .bandrow { display: flex; flex-wrap: wrap; justify-content: center; align-items: flex-start; gap: 16px 40px; }
+  .band .tech { width: 252px; box-sizing: border-box; }
+  .chainrow { display: flex; flex-wrap: wrap; justify-content: center; align-items: center; }
+  .chainrow .arrow { position: relative; width: 34px; height: 2px; background: #63d3eacc; }
+  .chainrow .arrow::after { content: ""; position: absolute; right: -1px; top: -4px; border: 5px solid transparent; border-left: 7px solid #63d3eacc; border-right: 0; }
+  .ttag { margin-left: 6px; padding: 0 5px; border-radius: 3px; font-size: 10px; line-height: 15px; display: inline-block; vertical-align: 1px;
+    background: #63d3ea22; color: var(--glow); white-space: nowrap; }
+  .ttag.story { background: #d4a25e26; color: #e2b878; }
 
   /* ---------- chain panel ---------- */
   #panel { overflow-y: auto; padding: 22px 26px 60px; }
@@ -117,6 +130,15 @@
   .mach .t { color: var(--muted); }
   .mach .alt { display: block; font-size: 11px; color: var(--muted); }
   .mach [data-id] { cursor: pointer; }
+  /* mining: other miners under the raw card, "Mined by" / "Can mine" lists */
+  .card small .alt { display: block; font-size: 11px; margin-top: 2px; }
+  .card small [data-id], .minelist [data-id].lk { color: var(--mach); cursor: pointer; }
+  .card small [data-id]:hover, .minelist [data-id].lk:hover { text-decoration: underline; }
+  .card small .t, .minelist .t { color: var(--muted); }
+  .minelist { display: flex; flex-direction: column; gap: 6px; }
+  .minelist .mrow { display: flex; flex-wrap: wrap; align-items: center; gap: 6px; }
+  .minelist .secs { min-width: 44px; color: var(--glow); font-weight: 600; }
+  .minelist .via { font-size: 12px; color: var(--muted); }
   .sides { display: flex; flex-direction: column; gap: 6px; }
   .sides .card { min-width: 0; padding: 4px 12px 4px 4px; }
   .sides .card img { width: 30px; height: 30px; }
@@ -235,6 +257,7 @@
     .tech.newbranch { margin-top: 16px; }
     .tech.newbranch::before { content: ""; position: absolute; left: -11px; right: -11px; top: -17px; border-top: 2px solid var(--glow); box-shadow: 0 0 6px #63d3ea88; }
     .tech .req { display: block; font-size: 11px; color: var(--muted); margin: -2px 0 6px; }
+    .bandlbl { text-align: center; margin-bottom: -4px; }
     .tech .tname { font-size: 14px; }
     .grid { grid-template-columns: repeat(auto-fill, minmax(200px, 1fr)); }
     #filters { padding: 8px 0; }
@@ -318,6 +341,42 @@ if (!window.DESYNCED_DATA || !window.DESYNCED_TECH) {
 const ITEMS = window.DESYNCED_DATA, TECH = window.DESYNCED_TECH;
 const byId = Object.fromEntries(ITEMS.map(e => [e.id, e]));
 const techById = Object.fromEntries(TECH.techs.map(t => [t.id, t]));
+// "Story & Start" research has no faction of its own: each one is placed in its faction, either
+//   - in the band above the faction's first research tree (default; side by side, story chains with an arrow),
+//   - in the band at a fixed tree column, one under the other (col: 1-based column, row: 0, 1, ...), or
+//   - on its own extra research sub-tab (tab: name), added after the faction's other sub-tabs.
+// tag: shown on the box; tells the two same-named "Alien/Human Technology" apart.
+const BAND = {
+  t_robot_tech_basic: { branch: "Robots", tag: "Start", col: 2, row: 0 },
+  t_assembly: { branch: "Robots", tag: "Start", col: 2, row: 1 },
+  t_robots_discovery: { branch: "Robots", tag: "Story", tab: "Robot Discovery" },
+  t_robots_ai: { branch: "Robots", tag: "Story", tab: "Robot Discovery" },
+  t_human_tech_basic: { branch: "Human", tag: "Starter", tab: "Human Technology" },
+  t_human_faction_npc: { branch: "Human", tag: "NPC faction", tab: "Human Technology" },
+  t_robots_human_discovery: { branch: "Human", tag: "Story", col: 2, row: 0 },
+  t_human_intel: { branch: "Human", tag: "Story", col: 2, row: 1 },
+  t_alien_tech_basic: { branch: "Alien", tag: "Starter", tab: "Alien Technology" },
+  t_alien_faction_npc: { branch: "Alien", tag: "NPC faction", tab: "Alien Technology" },
+  t_robots_alien_discovery: { branch: "Alien", tag: "Story" },
+  t_robots_alien_research: { branch: "Alien", tag: "Story" },
+  t_robotics_virus_discovery: { branch: "Virus", tag: "Story" },
+  t_robots_virus: { branch: "Virus", tag: "Story" },
+  t_robots_blight_discovery: { branch: "Blight", tag: "Story" },
+  t_blight_research: { branch: "Blight", tag: "Story" },
+};
+TECH.branches = TECH.branches.filter(b => b.name !== "Story & Start");   // no separate tab any more
+for (const [id, p] of Object.entries(BAND)) {
+  const t = techById[id], br = TECH.branches.find(b => b.name === p.branch);
+  if (!t || !br) continue;
+  if (p.tab && !br.subs.some(s => s.name === p.tab)) br.subs.push({ name: p.tab });
+  Object.assign(t, { home: p.tab || br.subs[0].name, band: !p.tab, branch: p.branch, tag: p.tag, col: p.col, brow: p.row });
+}
+// any Story/Start research the map above doesn't know yet (a game update): fall back to the Robots band
+for (const t of TECH.techs) if ((t.category === "Story" || t.category === "Start") && !t.home)
+  Object.assign(t, { home: "Basic", band: true, branch: "Robots", tag: t.category });
+const subOf = t => t.home ?? t.category;                 // the research sub-tab a tech is shown on
+// "Unlocked by" label: the sub-tab (e.g. "Basic"), or for band research its faction + tag (e.g. "Human NPC faction")
+const techLabel = t => t.home ? `${t.branch} ${t.tag === "NPC faction" ? t.tag : t.tag.toLowerCase()}` : t.category;
 const subToBranch = {};
 TECH.branches.forEach(b => b.subs.forEach(s => subToBranch[s.name] = b.name));
 
@@ -345,14 +404,14 @@ function researchNav() {
       ${b.icon ? `<img class="ico" src="${src(b.icon)}" alt="">` : ""}${esc(b.name)}</button>`).join("");
   const br = TECH.branches.find(b => b.name === state.branch);
   $("#subs").innerHTML = br.subs.map(s => {
-    const n = TECH.techs.filter(t => t.category === s.name).length;
+    const n = TECH.techs.filter(t => subOf(t) === s.name).length;
     return `<button class="sub${s.name === state.sub ? " on" : ""}" data-sub="${esc(s.name)}">${esc(s.name)}<span>${n}</span></button>`;
   }).join("");
 }
 
 const isPhone = () => matchMedia("(max-width: 900px)").matches;   // same width as the phone CSS
 function layout(sub) {
-  const ts = TECH.techs.filter(t => t.category === sub)
+  const ts = TECH.techs.filter(t => subOf(t) === sub && !t.band)   // band research is drawn separately
     .sort((a, b) => (a.order ?? 99) - (b.order ?? 99) || a.name.localeCompare(b.name));
   const ids = new Set(ts.map(t => t.id));
   const kids = {}, roots = [];
@@ -376,37 +435,82 @@ function slot(id, n, cls = "") {
   return `<span class="slot ${cls}${on}" data-id="${esc(id)}" title="${esc(nameOf(id))}"><img class="ico" src="${iconOf(id)}" alt="">${n != null ? `<b>${n}</b>` : ""}</span>`;
 }
 
-function researchTree() {
-  const { ts, pos, ids } = layout(state.sub);
-  const tree = $("#tree"), phone = isPhone();
-  // phones: one column, branch by branch (Basic Signals → Behaviors → Nanobots, then the next branch)
-  const order = phone ? [...ts].sort((a, b) => pos[a.id].col - pos[b.id].col || pos[a.id].row - pos[b.id].row) : ts;
-  tree.innerHTML = `<svg id="links"></svg>` + order.map((t, i) => {
-    const p = pos[t.id];
-    const hit = state.selected && t.unlocks.includes(state.selected) ? " hit" : "";
-    const req = t.requires.filter(r => ids.has(r) && r !== t.id).map(r => esc(techById[r].name)).join(", ");
-    const newBranch = phone && i > 0 && p.col !== pos[order[i - 1].id].col ? " newbranch" : "";   // blue divider above
-    return `<div class="tech${hit}${newBranch}" data-tech="${t.id}" style="${phone ? "" : `grid-column:${p.col + 1};grid-row:${p.row + 1}`}" title="${esc(plain(t.desc))}">
-      ${phone && req ? `<div class="req">after ${req}</div>` : ""}
+// one research box. cls: extra classes, style: grid placement, req: "after …" note (phones)
+function techBox(t, { cls = "", style = "", req = "" } = {}) {
+  const hit = state.selected && t.unlocks.includes(state.selected) ? " hit" : "";
+  return `<div class="tech${hit}${cls}" data-tech="${t.id}" style="${style}" title="${esc(plain(t.desc))}">
+      ${req ? `<div class="req">after ${req}</div>` : ""}
       <div class="top">
         <img class="timg" src="${src(t.icon)}" alt="">
         <div>
-          <div class="tname">${esc(t.name)}</div>
+          <div class="tname">${esc(t.name)}${t.tag ? `<span class="ttag${t.tag === "Story" ? " story" : ""}">${esc(t.tag)}</span>` : ""}</div>
           <div class="cost">${Object.entries(t.cost).map(([k, n]) => slot(k, n)).join("")}</div>
           ${t.seconds ? `<div class="time">⏱ ${fmt(t.seconds)}s</div>` : ""}
         </div>
       </div>
       <div class="unl">${t.unlocks.length ? t.unlocks.map(u => slot(u)).join("") : `<span class="none">No items unlocked</span>`}</div>
     </div>`;
-  }).join("");
-  if (!phone) requestAnimationFrame(() => drawLinks(ts, ids));
+}
+// the Start & story research shown above this sub-tab's tree: start boxes, then each story chain (Discovery → follow-up)
+// placed: boxes with a fixed column (one under the other); starts / chains: the rest, side by side
+function bandOf(sub) {
+  const band = TECH.techs.filter(t => t.band && t.home === sub);
+  const placed = band.filter(t => t.col).sort((a, b) => a.col - b.col || a.brow - b.brow);
+  const free = band.filter(t => !t.col);
+  const tagRank = { Start: 0, Starter: 0, "NPC faction": 1 };
+  const starts = free.filter(t => t.tag !== "Story").sort((a, b) => tagRank[a.tag] - tagRank[b.tag] || b.unlocks.length - a.unlocks.length);
+  const story = free.filter(t => t.tag === "Story"), sids = new Set(story.map(t => t.id));
+  const chains = story.filter(t => !t.requires.some(r => sids.has(r))).map(root => {
+    const chain = [root];
+    for (let k; (k = story.find(t => t.requires.includes(chain[chain.length - 1].id) && !chain.includes(t)));) chain.push(k);
+    return chain;
+  });
+  return { placed, starts, chains, all: band };
 }
 
-function drawLinks(ts, ids) {
+function researchTree() {
+  const { ts, pos, ids } = layout(state.sub);
+  const tree = $("#tree"), phone = isPhone();
+  const { placed, starts, chains, all: band } = bandOf(state.sub);
+  const bandIds = new Set(band.map(t => t.id));
+  const reqOf = t => t.requires.filter(r => r !== t.id && (ids.has(r) || bandIds.has(r))).map(r => esc(techById[r].name)).join(", ");
+  // phones: one column, branch by branch (Basic Signals → Behaviors → Nanobots, then the next branch)
+  const order = phone ? [...ts].sort((a, b) => pos[a.id].col - pos[b.id].col || pos[a.id].row - pos[b.id].row) : ts;
+  const cols = Math.max(1, ...ts.map(t => pos[t.id].col + 1));
+  let bandHtml = "", shift = 1;                            // shift: grid row of the tree's first row
+  if (band.length) {
+    const lbl = `<div class="bandlbl">Start &amp; story research</div>`;
+    if (phone) bandHtml = lbl + [...placed, ...starts, ...chains.flat()].map(t => techBox(t, { req: reqOf(t) })).join("");
+    else if (placed.length) {
+      // boxes in fixed tree columns: label on row 1, boxes from row 2 down, blue line, then the tree
+      const rows = Math.max(...placed.map(t => t.brow)) + 1;
+      bandHtml = `<div class="bandlbl" style="grid-column:1 / span ${cols};grid-row:1;justify-self:center">Start &amp; story research</div>` +
+        placed.map(t => techBox(t, { style: `grid-column:${Math.min(t.col, cols)};grid-row:${t.brow + 2}` })).join("") +
+        `<div class="bandsep" style="grid-column:1 / span ${cols};grid-row:${rows + 2}"></div>`;
+      shift = rows + 3;
+    } else {
+      // side by side: row 1 start research, row 2 story chain(s)
+      bandHtml = `<div class="band" style="grid-column:1 / span ${cols};grid-row:1">${lbl}
+        ${starts.length ? `<div class="bandrow">${starts.map(t => techBox(t)).join("")}</div>` : ""}
+        ${chains.length ? `<div class="bandrow">${chains.map(c => `<div class="chainrow">${c.map(t => techBox(t)).join(`<span class="arrow" aria-hidden="true"></span>`)}</div>`).join("")}</div>` : ""}
+      </div>`;
+      shift = 2;
+    }
+  }
+  tree.innerHTML = `<svg id="links"></svg>` + bandHtml + order.map((t, i) => {
+    const p = pos[t.id];
+    const newBranch = phone && (i > 0 ? p.col !== pos[order[i - 1].id].col : band.length > 0) ? " newbranch" : "";   // blue divider above
+    return techBox(t, { cls: newBranch, style: phone ? "" : `grid-column:${p.col + 1};grid-row:${p.row + shift}`, req: phone ? reqOf(t) : "" });
+  }).join("");
+  // lines within the tree, and within the column-placed band boxes (e.g. Human Discovery → Human Intel); none between the two
+  if (!phone) requestAnimationFrame(() => drawLinks([[ts, ids], [placed, new Set(placed.map(t => t.id))]]));
+}
+
+function drawLinks(groups) {
   const tree = $("#tree"), svg = $("#links"), base = tree.getBoundingClientRect();
   const box = id => tree.querySelector(`[data-tech="${id}"]`)?.getBoundingClientRect();
   let paths = "";
-  for (const t of ts) for (const r of t.requires) {
+  for (const [ts, ids] of groups) for (const t of ts) for (const r of t.requires) {
     if (!ids.has(r) || r === t.id) continue;
     const a = box(r), b = box(t.id); if (!a || !b) continue;
     const x1 = a.left + a.width / 2 - base.left, y1 = a.bottom - base.top;
@@ -453,6 +557,30 @@ for (const f of ITEMS) for (const c of f.builtin || []) {
 }
 const machineEntity = id => HOST[id]?.id ?? id;
 const machName = id => { const m = machineEntity(id), r = byId[m]?.race; return esc(nameOf(m)) + (r && r !== "robot" ? ` (${esc(r)})` : ""); };
+
+// ---------- integrated components + mining ----------
+// INTEG: component → every frame (bot / building) that has it built in. A frame isn't a component itself,
+// it has an integrated one (e.g. the Drill Spike has an integrated alien Miner).
+const isEnemyFrame = f => f.race === "virus" || ["Virus", "Hive"].includes(f.size);
+const INTEG = {};
+for (const f of ITEMS) for (const c of f.builtin || []) (INTEG[c] ||= []).push(f);
+// frames to show for a component: player frames, plus enemy ones when "show enemies" is ticked
+const hostsOf = c => (INTEG[c] || []).filter(f => !isEnemyFrame(f) || state.enemies).map(f => f.id);
+const isEnemyPart = c => byId[c]?.race === "virus" || ((INTEG[c] || []).length > 0 && byId[c]?.category === "hidden" && INTEG[c].every(isEnemyFrame));
+// MINES: mining component → [{ id: resource, s: seconds }]
+const MINES = {};
+for (const e of ITEMS) for (const [c, s] of Object.entries(e.mining || {})) (MINES[c] ||= []).push({ id: e.id, s });
+const raceTag = c => { const r = byId[c]?.race; return r && r !== "robot" ? `, ${esc(r)}` : ""; };
+const linkTo = id => `<span data-id="${esc(id)}">${esc(nameOf(id))}</span>`;
+// one mining option as inline text: "Laser Mining Tool 3s" or, for an integrated-only part, "Miner Mech / Human Miner Mech (integrated, human) 4s"
+function minerText(c, s) {
+  if (byId[c]?.category === "hidden") {
+    const hs = hostsOf(c);
+    return `${hs.length ? hs.map(linkTo).join(" / ") : esc(nameOf(c))} <span class="t">(integrated${raceTag(c)})</span> ${fmt(s)}s`;
+  }
+  return `${linkTo(c)}${raceTag(c) ? ` <span class="t">(${esc(byId[c].race)})</span>` : ""} ${fmt(s)}s`;
+}
+const minersOf = e => pickMachine(e?.mining, e?.race).filter(m => !isEnemyPart(m.id) || state.enemies);
 function rawTotals(id, mult, acc, seen) {
   const r = recipeOf(id);
   if (!r || seen.has(id)) { acc[id] = (acc[id] || 0) + mult; return; }
@@ -517,8 +645,9 @@ function renderPanel() {
     const se = byId[s.id];
     let sub;
     if (i === 0) {
-      const ms = pickMachine(se?.mining, se?.race);
-      sub = ms.length ? `Raw resource · mined by <span data-id="${esc(machineEntity(ms[0].id))}">${machName(ms[0].id)}</span> (${fmt(ms[0].s)}s)` : `Raw · ${howMade(s.id)}`;
+      const ms = minersOf(se);
+      sub = ms.length ? `Raw resource · mined by ${minerText(ms[0].id, ms[0].s)}` +
+        (ms.length > 1 ? `<span class="alt">also: ${ms.slice(1).map(m => minerText(m.id, m.s)).join(" · ")}</span>` : "") : `Raw · ${howMade(s.id)}`;
     } else {
       const r = s.r, ins = Object.entries(r.inputs).map(([k, n]) => `${n} ${esc(nameOf(k))}`).join(" + ");
       sub = `${ins} → ${r.amount || 1}`;
@@ -536,10 +665,11 @@ function renderPanel() {
     <div class="pinfo"><div>
     <div class="phead"><img class="ico" src="${iconOf(id)}" alt=""><div><h2>${esc(e.name)}</h2><div class="meta">${esc(meta)}</div></div></div>
     ${e.desc ? `<p class="desc">${rich(e.desc)}</p>` : ""}
-    ${(e.techs || []).length ? `<div class="techs">Unlocked by: ${e.techs.map(t => `<span class="tlink" data-tech-link="${t}">${esc(techById[t].name)} <span style="color:var(--muted)">· ${esc(techById[t].category)}</span></span>`).join("")}</div>` : ""}
+    ${(e.techs || []).length ? `<div class="techs">Unlocked by: ${e.techs.map(t => `<span class="tlink" data-tech-link="${t}">${esc(techById[t].name)} <span style="color:var(--muted)">· ${esc(techLabel(techById[t]))}</span></span>`).join("")}</div>` : ""}
     </div><img class="ico bigimg" src="${iconOf(id)}" alt="${esc(e.name)}"></div>
     ${typeof statsInfo === "function" ? statsInfo(id) : ""}
     ${typeof frameInfo === "function" ? frameInfo(id) : ""}
+    ${typeof mineInfo === "function" ? mineInfo(id) : ""}
     ${hasTotals ? `<h3>Base resources per 1 ${esc(e.name)}</h3><div class="chips">${Object.entries(totals).sort((a, b) => b[1] - a[1]).map(([k, n]) => `<span class="chip" data-id="${esc(k)}"><img class="ico" src="${iconOf(k)}" alt=""><b>${fmt(n)}×</b>${esc(nameOf(k))}</span>`).join("")}</div>` : ""}
     ${typeof simInfo === "function" ? simInfo(id) : ""}
     <h3>Production chain</h3>
@@ -712,6 +842,33 @@ function frameInfo(id) {
       ${built.map(c => `<span class="chip" data-id="${esc(c)}"><img class="ico" src="${iconOf(c)}" alt="">${esc(nameOf(c))}</span>`).join("")}</div>` : ""}`;
 }
 
+// right-side panel: "Mined by" on raw resources (every mining component, fastest race-match first, plus the
+// bots / buildings that have it integrated) and "Can mine" on mining components and frames with one integrated
+function mineInfo(id) {
+  const e = byId[id];
+  let html = "";
+  if (e?.mining) {
+    const all = pickMachine(e.mining, e.race), ms = minersOf(e), hidden = all.length - ms.length;
+    html += `<h3>Mined by (${ms.length})</h3><div class="minelist">` + ms.map(m => {
+      const hs = hostsOf(m.id);
+      if (byId[m.id]?.category === "hidden")      // integrated-only part: show the frames you actually build
+        return `<div class="mrow"><span class="secs">${fmt(m.s)}s</span>${hs.map(f => chipOf(f)).join("")}
+          <span class="via">integrated ${esc(nameOf(m.id))}${raceTag(m.id) ? ` (${esc(byId[m.id].race)})` : ""}</span></div>`;
+      return `<div class="mrow"><span class="secs">${fmt(m.s)}s</span>${chipOf(m.id)}${raceTag(m.id) ? `<span class="via">${esc(byId[m.id].race)}</span>` : ""}
+        ${hs.length ? `<span class="via">also integrated in</span>${hs.map(f => chipOf(f)).join("")}` : ""}</div>`;
+    }).join("") + `</div>` +
+      (hidden ? `<p class="note">+ ${hidden} enemy part${hidden > 1 ? "s" : ""}: tick "Show enemies &amp; built-in parts" to see ${hidden > 1 ? "them" : "it"}.</p>` : "");
+  }
+  // components this entry mines with: itself (a mining component) or its integrated parts (a bot / building)
+  const comps = (e?.group === "frame" ? (e.builtin || []) : [id]).filter(c => MINES[c]);
+  for (const c of comps) {
+    const via = c === id ? "" : ` <span class="via" style="text-transform:none;letter-spacing:0">· integrated ${esc(nameOf(c))}</span>`;
+    html += `<h3>Can mine${via}</h3><div class="chips">${MINES[c].sort((a, b) => a.s - b.s)
+      .map(r => chipOf(r.id, fmt(r.s) + "s")).join("")}</div>`;
+  }
+  return html;
+}
+
 // right-side panel: shown for items that are an upgrade, or can be upgraded
 function simInfo(id) {
   const rows = RESIM.upgrades.filter(u => u.to === id || u.from === id);
@@ -735,10 +892,14 @@ function visible(id) {
 // keyed by the machine you actually build/place (built-in units → their building)
 const PROD = {};
 function addOut(machine, out, s, mine) {
-  const id = machineEntity(machine);
-  const p = (PROD[id] ||= { id, raw: [], outs: {} });
-  if (!p.raw.includes(machine)) p.raw.push(machine);
-  if (!p.outs[out] || s < p.outs[out].s) p.outs[out] = { s, mine };
+  // an integrated (hidden) part counts for every player frame that has it (e.g. both human miner mechs),
+  // falling back to its one host (machineEntity) when only enemy frames have it
+  const players = byId[machine]?.category === "hidden" ? (INTEG[machine] || []).filter(f => !isEnemyFrame(f)).map(f => f.id) : [];
+  for (const id of players.length ? players : [machineEntity(machine)]) {
+    const p = (PROD[id] ||= { id, raw: [], outs: {} });
+    if (!p.raw.includes(machine)) p.raw.push(machine);
+    if (!p.outs[out] || s < p.outs[out].s) p.outs[out] = { s, mine };
+  }
 }
 for (const e of ITEMS) {
   if (e.category === "hidden") continue;
@@ -881,7 +1042,6 @@ function renderHeader() {
 function renderBranches() {
   if (state.top === "behav") { behavNav(); renderHeader(); return; }
   const all = state.top === "all", fac = FACTION[state.top];
-  if (!all && !fac) state.mode = "research";            // "Story & Start" has only a research tree
   if (all) state.mode = "types";                        // the Types tab has no research tree
   let researchSubs = "";
   if (!all) {
@@ -907,7 +1067,7 @@ function renderTree() {
 }
 function goToTech(techId) {
   const t = techById[techId]; if (!t) return;
-  state.mode = "research"; state.sub = t.category; state.branch = subToBranch[t.category] ?? state.branch;
+  state.mode = "research"; state.sub = subOf(t); state.branch = subToBranch[subOf(t)] ?? state.branch;
   state.top = state.branch;
   if (state.selected) state.lastSel[state.top] = state.selected;
   renderBranches();
@@ -923,8 +1083,8 @@ function select(id, jump) {
   }
   if (jump && state.mode === "research") {
     const ts = byId[id].techs || [];
-    const vis = ts.find(t => techById[t].category === state.sub) || ts.find(t => subToBranch[techById[t].category]);
-    if (vis && techById[vis].category !== state.sub) goToTech(vis);
+    const vis = ts.find(t => subOf(techById[t]) === state.sub) || ts.find(t => subToBranch[subOf(techById[t])]);
+    if (vis && subOf(techById[vis]) !== state.sub) goToTech(vis);
   }
   state.lastSel[state.top] = id;                        // each header tab remembers its own selection
   renderBranches(); renderTree(); renderPanel();
@@ -1096,7 +1256,7 @@ addEventListener("keydown", ev => { if (ev.key === "Escape") sheet(false); });
 
 // test/deep links: ?Robots (faction Types view), ?Robots&tree (faction research tree), ?behav (Behaviours)
 const qs = decodeURIComponent(location.search.slice(1)).split("&");
-if (FACTION[qs[0]] || qs[0] === "Story & Start") { state.top = qs[0]; state.mode = qs.includes("tree") ? "research" : "types"; }
+if (FACTION[qs[0]]) { state.top = qs[0]; state.mode = qs.includes("tree") ? "research" : "types"; }
 const tq = qs.find(x => TYPE_BY_KEY[x]); if (tq) state.type = tq;            // e.g. ?prod or ?Human&prod
 // first open / refresh: Robots tab → research tree (Basic) with Circuit Board selected.
 // Circuit Board is the cost of the very first research, "Basic Signals", so new players see where the game starts.
