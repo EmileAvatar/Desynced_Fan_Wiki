@@ -1273,7 +1273,40 @@ if (qs[0] === "behav") {                                 // ?behav, ?behav&Examp
   if (state.bcat === "Examples") state.node = "ex:0";
   openBehaviours();
 }
-if (location.hash) history.replaceState(null, "", location.pathname + location.search);
+// ---------- browser Back / Forward: step through what you looked at instead of leaving the site ----------
+// After every click / change, the view (tab, sub-tab, type, selected item, pop-up) is compared with the
+// current history entry; a different view adds a step. The address bar is not changed, so a refresh
+// still opens the defaults. Phones: opening the pop-up adds its own step, so Back closes it first.
+const VIEW_KEYS = ["top", "mode", "branch", "sub", "type", "subtype", "race", "enemies", "selected", "bcat", "node"];
+const snap = () => { const s = { sheet: document.body.classList.contains("sheet") }; for (const k of VIEW_KEYS) s[k] = state[k] ?? null; return s; };
+const sameView = (a, b) => !!a && !!b && VIEW_KEYS.every(k => a[k] === b[k]);
+let restoring = false;
+function recordStep() {
+  if (restoring) return;
+  const now = snap(), cur = history.state;
+  if (!cur) return history.replaceState(now, "");
+  if (sameView(now, cur)) {
+    if (now.sheet === cur.sheet) return;
+    if (now.sheet) return history.pushState({ ...now, pair: true }, "");   // pop-up opened on the same item
+    return cur.pair ? history.back() : history.replaceState(now, "");     // × / Esc: same as pressing Back
+  }
+  // pop-up opened together with a new item: first the item without the pop-up, so Back closes the pop-up first.
+  // A link followed inside an open pop-up is one step: Back shows the previous item in the pop-up.
+  if (now.sheet && !cur.sheet) { history.pushState({ ...now, sheet: false }, ""); history.pushState({ ...now, pair: true }, ""); }
+  else history.pushState(now, "");
+}
+for (const t of ["click", "change", "keydown"]) document.addEventListener(t, () => setTimeout(recordStep, 0));
+addEventListener("popstate", ev => {
+  const s = ev.state; if (!s) return;
+  restoring = true;
+  for (const k of VIEW_KEYS) if (s[k] !== null) state[k] = s[k];
+  state.chainIds = state.selected ? chainSet(state.selected) : new Set();
+  renderBranches(); renderTree(); renderPanel();
+  sheet(!!s.sheet && isPhone());
+  $(state.top === "behav" ? ".ent.on" : state.mode === "types" ? ".ent.on" : ".tech .slot.on")?.scrollIntoView({ block: "nearest", inline: "nearest" });
+  restoring = false;
+});
+history.replaceState(snap(), "", location.pathname + location.search);   // first step; also drops a #item from the address
 </script>
 </body>
 </html>
