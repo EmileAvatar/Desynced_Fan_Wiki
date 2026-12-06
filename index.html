@@ -225,6 +225,74 @@
   .facthead { display: flex; align-items: center; gap: 6px; margin: 12px 0 4px; font-size: 11px; text-transform: uppercase; letter-spacing: .1em; color: var(--muted); }
   .facthead i { width: 8px; height: 8px; border-radius: 50%; }
 
+  /* ---------- Production tab: planner ---------- */
+  /* the "choose" menu spans the whole top bar (left area), never wider than it */
+  .ptarget { position: relative; }
+  .ptarget > .bpddwrap { position: static; }
+  .bpddwrap .smenu.pickmenu { display: grid; grid-template-columns: repeat(auto-fill, minmax(210px, 1fr)); left: 0; right: 0; width: auto; max-width: none; max-height: 60vh; margin-top: 4px; }
+  .chip.on { border-color: var(--glow); background: #335468; box-shadow: 0 0 8px #63d3ea66; }
+  .ptarget { display: flex; align-items: center; gap: 10px; flex-wrap: wrap; width: 100%; }
+  .ptarget img { width: 40px; height: 40px; cursor: pointer; }
+  .ptarget .nm { font-size: 16px; font-weight: 600; cursor: pointer; }
+  .qtybox { display: flex; align-items: center; gap: 2px; }
+  .qtybox button { width: 26px; height: 26px; padding: 0; background: var(--box); border: 1px solid var(--line); }
+  .qtybox input { width: 54px; height: 26px; text-align: center; background: var(--bg); color: var(--text); border: 1px solid var(--line); font: inherit; }
+  .praw { display: flex; flex-wrap: wrap; gap: 6px; align-items: center; width: 100%; }
+  .praw .chip { border-color: #d4a25e99; }
+  .socks { display: grid; grid-template-columns: repeat(auto-fill, minmax(280px, 1fr)); gap: 6px 14px; }
+  .sock { position: relative; display: flex; align-items: center; gap: 8px; }
+  .sock label { width: 72px; font-size: 12px; color: var(--muted); }
+  /* socket icon with its size letter in the corner: S M L, I = internal */
+  .sslot { position: relative; width: 36px; height: 36px; flex: none; display: grid; place-items: center; background: var(--box2); border: 1px solid #ffffff14; cursor: pointer; }
+  .sslot img { width: 30px; height: 30px; }
+  .sslot b { position: absolute; right: 1px; bottom: -2px; font-size: 10px; font-weight: 700; color: var(--glow); text-shadow: 0 0 3px #000, 0 0 2px #000; }
+  .sslot.mini { width: 26px; height: 26px; }
+  .sslot.mini img { width: 22px; height: 22px; }
+  .sslot.mini b { font-size: 9px; }
+  .sslot.empty { opacity: .45; }
+  .sbtn { flex: 1; min-width: 0; display: flex; align-items: center; gap: 6px; padding: 6px 8px; background: var(--box); border: 1px solid var(--line); text-align: left; }
+  .sbtn:hover, .sbtn.open { border-color: var(--glow); }
+  .sbtn span { flex: 1; min-width: 0; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
+  .sbtn .dim { color: var(--muted); }
+  .smenu { position: absolute; top: 100%; left: 80px; right: 0; z-index: 30; max-height: 340px; overflow-y: auto; background: var(--bg2); border: 1px solid var(--glow); box-shadow: 0 6px 18px #000a; }
+  .sopt { display: flex; align-items: center; gap: 8px; padding: 4px 8px; cursor: pointer; }
+  .sopt:hover { background: var(--box2); }
+  .sopt.on { background: #335468; }
+  .sopt img { width: 30px; height: 30px; }
+  .sopt .dim { color: var(--muted); font-style: italic; padding: 6px 0; }
+  .steps { display: flex; flex-direction: column; gap: 4px; }
+  .stepcol { display: grid; grid-template-columns: repeat(auto-fill, minmax(250px, 1fr)); gap: 8px; }
+  .stepcol .sh { grid-column: 1 / -1; font-size: 11px; text-transform: uppercase; letter-spacing: .1em; color: var(--muted); font-weight: 600; }
+  .steparrow { align-self: center; color: var(--glow); font-size: 20px; line-height: 1; }
+  .bpslots { display: flex; flex-wrap: wrap; gap: 2px; margin-top: 2px; }
+  .bpddwrap { position: relative; }
+  .bpdd { flex: none; max-width: 340px; gap: 8px; }
+  .bpdd:disabled { opacity: .45; cursor: default; border-color: var(--line); }
+  .bpddwrap .smenu { left: 0; right: auto; min-width: 100%; width: max-content; max-width: 420px; }
+  .bpddwrap .sopt .bpslots { margin-top: 3px; }
+  .bpx { align-self: flex-start; padding: 0 4px; color: var(--muted); background: none; border: 0; font-size: 16px; line-height: 1; }
+  .bpx:hover { color: #ff7a7a; }
+  .pbox { background: var(--box); border: 1px solid var(--line); padding: 7px 9px; cursor: pointer; }
+  .pbox:hover { border-color: var(--glow); }
+  .pbox.final { border-color: var(--glow); }
+  .pbox.on { border-color: var(--glow); background: #335468; box-shadow: 0 0 10px #63d3ea66; }
+  .pbox .ph { display: flex; align-items: center; gap: 8px; }
+  .pbox .ph img { width: 34px; height: 34px; flex: none; }
+  .pbox .ph b { font-weight: 600; font-size: 13px; line-height: 1.2; }
+  .pbox .qty { margin-left: auto; padding-left: 8px; color: var(--glow); font-weight: 600; white-space: nowrap; }
+  .pbox .pm { color: var(--mach); font-size: 12px; margin-top: 4px; }
+  .pbox .pi { color: var(--muted); font-size: 12px; }
+  .bprow { display: flex; flex-wrap: wrap; gap: 6px; align-items: center; }
+  .bprow input { padding: 5px 8px; background: var(--bg); color: var(--text); border: 1px solid var(--line); font: inherit; width: 220px; }
+  .bpbtn { padding: 5px 12px; background: var(--box); border: 1px solid var(--glow); }
+  .bpbtn:hover { background: var(--box2); }
+  .bp { display: flex; align-items: center; gap: 6px; padding: 3px 0 3px 3px; background: var(--box); border: 1px solid var(--line); font-size: 13px; cursor: pointer; }
+  .bp:hover, .bp.on { border-color: var(--glow); }
+  .bp img { width: 24px; height: 24px; }
+  .bp small { color: var(--muted); }
+  .bp .x { padding: 0 8px; color: var(--muted); background: none; border: 0; font-size: 15px; }
+  .bp .x:hover { color: #ff7a7a; }
+
   /* ---------- phones & small tablets (desktop layout above is unchanged) ----------
      The page scrolls normally, rows wrap, the research tree is a one-column list,
      and the info panel opens as a full-screen pop-up with a × to close. */
@@ -287,6 +355,11 @@
     .copybtn { padding: 8px; }
     .ntab td { padding-right: 6px; }
     footer .links { margin-left: 0; }
+    .stepcol { grid-template-columns: 1fr; }
+    .smenu { left: 0; }
+    .bprow input { width: 100%; }
+    #filters:has(.ptarget) { position: static; }
+    .bpddwrap .smenu.pickmenu { position: fixed; left: 8px; right: 8px; top: 20vh; width: auto; min-width: 0; max-height: 70vh; grid-template-columns: 1fr; }   /* planner top bar: too tall to stick on a phone */
   }
 </style>
 </head>
@@ -1035,12 +1108,14 @@ function renderHeader() {
   // header: [Behaviours] [Types] + faction branches; only one is active
   $("#branches").innerHTML =
     `<button class="modebtn${state.top === "behav" ? " on" : ""}" data-behav-top="1">${BEHAV_ICON}Behaviours</button>` +
+    `<button class="modebtn${state.top === "prod" ? " on" : ""}" data-prod-top="1">${PROD_ICON}Production</button>` +
     `<button class="modebtn${state.top === "all" ? " on" : ""}" data-mode="types">${TYPES_ICON}Types</button>` +
     TECH.branches.map(b => `<button class="branch${b.icon ? "" : " noimg"}${b.name === state.top ? " on" : ""}" data-branch="${esc(b.name)}">
       ${b.icon ? `<img class="ico" src="${src(b.icon)}" alt="">` : ""}${esc(b.name)}</button>`).join("");
 }
 function renderBranches() {
   if (state.top === "behav") { behavNav(); renderHeader(); return; }
+  if (state.top === "prod") { planNav(); renderHeader(); return; }
   const all = state.top === "all", fac = FACTION[state.top];
   if (all) state.mode = "types";                        // the Types tab has no research tree
   let researchSubs = "";
@@ -1061,6 +1136,7 @@ function renderBranches() {
 }
 function renderTree() {
   if (state.top === "behav") { $("#treeWrap").className = "types"; return behavList(); }
+  if (state.top === "prod") { $("#treeWrap").className = "types"; return planRender(); }
   const types = state.mode === "types";
   $("#treeWrap").className = types ? "types" : "research";
   types ? typesList() : researchTree();
@@ -1075,6 +1151,7 @@ function goToTech(techId) {
 function select(id, jump) {
   if (!byId[id]) return;
   if (state.top === "behav") { state.top = "all"; state.mode = "types"; }   // an item was picked (e.g. search): leave Behaviours
+  if (state.top === "prod") jump = false;               // Production tab: only the Info Box changes
   state.selected = id; state.chainIds = chainSet(id);
   if (jump && state.mode === "types" && CLS[id] && !visible(id)) {
     if (CLS[id].enemy) state.enemies = true;
@@ -1238,6 +1315,264 @@ document.addEventListener("click", ev => {
   if (cp) copyCode(cp);
 });
 
+// ================= Production tab: plan a bot, building, component or material =================
+// Pick a target (and, for bots / buildings, a component per socket). The bar at the top shows the raw
+// resources for the whole build; below it one box per item to craft, in step columns (step = crafting
+// steps from raw, the same "Tier" as the Types view). Loadouts can be saved in the browser (localStorage).
+const PROD_ICON = `<svg viewBox="0 0 24 24" fill="none" stroke="#63d3ea" stroke-width="2"><rect x="2" y="9" width="5" height="6" rx="1"/><rect x="10" y="3" width="5" height="6" rx="1"/><rect x="10" y="15" width="5" height="6" rx="1"/><rect x="18" y="9" width="4" height="6" rx="1"/><path d="M7 12h3M15 6h1.5v6H18M15 18h1.5v-6"/></svg>`;
+const PLAN_TYPES = [
+  { key: "bots", name: "Bots", icon: "f_bot_1s_a" },
+  { key: "build", name: "Buildings", icon: "f_building1x1a" },
+  { key: "comp", name: "Components", icon: "c_fabricator" },
+  { key: "mat", name: "Materials", icon: "metalplate" },
+];
+const PLAN_FACTIONS = [["robot", "Robots"], ["human", "Human"], ["alien", "Alien"], ["blight", "Blight"], ["virus", "Virus"]];
+const plannable = id => { const c = CLS[id]; return !!c && !c.enemy && c.sub !== "Built-in" && !!recipeOf(id) && PLAN_TYPES.some(t => t.key === c.type); };
+const raceOf = id => byId[id]?.race || "";
+// one faction at a time; shared (no-race) items show in every faction
+const planList = (type, fac) => ITEMS.map(e => e.id)
+  .filter(id => plannable(id) && CLS[id].type === type && (raceOf(id) === fac || raceOf(id) === "")).sort(byProgress);
+const sockList = id => { const s = byId[id]?.sockets || {}, out = []; for (const k of SOCKET_ORDER) for (let i = 0; i < (s[k] || 0); i++) out.push(k); return out; };
+const compsFor = (size, race) => ITEMS.filter(e => e.group === "component" && e.category === size && recipeOf(e.id) && !CLS[e.id]?.enemy
+  && (raceOf(e.id) === race || raceOf(e.id) === "")).map(e => e.id).sort(byProgress);
+const loadArr = () => { const a = state.pload ? state.pload.split(",") : []; return sockList(state.ptarget).map((_, i) => a[i] || ""); };
+const SOCK_LETTER = { Small: "S", Medium: "M", Large: "L", Internal: "I" };
+// a socket icon with its size letter in the corner (empty socket: dimmed)
+const sockSlot = (size, c, cls = "", attrs = "") => `<span class="sslot ${cls}${c ? "" : " empty"}" ${attrs} title="${esc(size)}${c ? ": " + esc(nameOf(c)) : " (empty)"}">${c ? `<img class="ico" src="${iconOf(c)}" alt="">` : ""}<b>${SOCK_LETTER[size] || "?"}</b></span>`;
+let sockOpen = null;                                     // index of the socket whose menu is open (not in history)
+let bpMenuOpen = false;                                  // "saved loadouts for this item" dropdown open
+let pickOpen = false;                                    // "choose what to plan" dropdown open
+
+Object.assign(state, { ptype: "bots", pfac: "robot", ptarget: null, pqty: 1, pload: "", pbp: null, pname: "" });
+const planLast = {};                                     // last target per type + faction (not in history)
+
+function setTarget(id, load = "", bp = null) {
+  state.ptarget = id; state.pload = load; state.pbp = bp; state.pname = ""; sockOpen = null; bpMenuOpen = false; pickOpen = false;
+  state.selected = id; state.chainIds = chainSet(id);
+  planLast[state.ptype + "|" + state.pfac] = id;
+}
+function pickDefault() {
+  const l = planList(state.ptype, state.pfac);
+  setTarget(planLast[state.ptype + "|" + state.pfac] ?? l[0] ?? null);
+}
+function openProduction(target) {
+  state.top = "prod";
+  if (target) { state.ptype = CLS[target].type; state.pfac = raceOf(target) || state.pfac; setTarget(target); }
+  else if (!state.ptarget) pickDefault();
+  else { state.selected = state.ptarget; state.chainIds = chainSet(state.ptarget); }
+  renderBranches(); renderTree(); renderPanel();
+}
+
+function planNav() {
+  $("#subs").innerHTML = PLAN_TYPES.map(t => `<button class="typebtn${t.key === state.ptype ? " on" : ""}" data-ptype="${t.key}">
+      <img class="ico" src="${iconOf(t.icon)}" alt="">${esc(t.name)} <span>${planList(t.key, state.pfac).length}</span></button>`).join("") +
+    `<button class="typebtn${state.ptype === "saved" ? " on" : ""}" data-ptype="saved" style="padding-left:8px">${SAVED_ICON}Loadouts <span>${bpAll().length}</span></button>`;
+  $("#subs").classList.add("typerow");
+  $("#subs2").innerHTML = state.ptype === "saved" ? "" : PLAN_FACTIONS.map(([f, n]) => [f, n, planList(state.ptype, f).filter(id => raceOf(id) === f).length])
+    .filter(x => x[2] > 0).map(([f, n, c]) =>
+      `<button class="sub${f === state.pfac ? " on" : ""}" data-pfac="${f}"><i class="race-${f}" style="display:inline-block;width:8px;height:8px;border-radius:50%;margin-right:6px"></i>${n}<span>${c}</span></button>`).join("");
+}
+
+// total needed of every item in the build (exact amounts, like "Base resources" in the Info Box)
+function planNeeds() {
+  const need = {}, add = (id, n, stack) => {
+    need[id] = (need[id] || 0) + n;
+    const r = recipeOf(id); if (!r || stack.has(id)) return;
+    stack.add(id);
+    for (const [k, c] of Object.entries(r.inputs)) add(k, n * c / (r.amount || 1), stack);
+    stack.delete(id);
+  };
+  if (state.ptarget) add(state.ptarget, state.pqty, new Set());
+  for (const c of loadArr()) if (c) add(c, state.pqty, new Set());
+  return need;
+}
+// how an item is made: machine (or construction site) + seconds per craft
+function planHow(id) {
+  const r = recipeOf(id);
+  if (r.kind !== "production") { const n = r.kind === "construction" ? "Construction site" : "Uplink"; return { key: n, html: esc(n), s: r.seconds || 0 }; }
+  const m = pickMachine(r.producers, byId[id].race)[0];
+  if (!m) return { key: "?", html: `<span class="t">no machine listed</span>`, s: 0 };
+  const me = machineEntity(m.id);
+  return { key: me, html: `<span data-id="${esc(me)}">${machName(m.id)}</span>`, s: m.s };
+}
+function planBox(id, n, final) {
+  const r = recipeOf(id), how = planHow(id), crafts = n / (r.amount || 1);
+  const ins = Object.entries(r.inputs).map(([k, c]) => `${c} ${esc(nameOf(k))}`).join(" + ");
+  return `<div class="pbox${final ? " final" : ""}${id === state.selected ? " on" : ""}" data-id="${esc(id)}">
+    <div class="ph"><img class="ico" src="${iconOf(id)}" alt=""><b>${esc(nameOf(id))}</b><span class="qty">×${fmt(n)}</span></div>
+    <div class="pm">${how.html} · ${fmt(how.s)}s${(r.amount || 1) > 1 ? ` · ${fmt(crafts)} craft${crafts === 1 ? "" : "s"}` : ""}</div>
+    <div class="pi">${ins} → ${r.amount || 1}</div></div>`;
+}
+
+// ---------- saved loadouts (browser localStorage; later: blueprints) ----------
+const BP_KEY = "desyncedFanWiki.loadouts";
+const bpAll = () => { try { return JSON.parse(localStorage.getItem(BP_KEY)) || []; } catch { return []; } };
+const bpPut = l => { try { localStorage.setItem(BP_KEY, JSON.stringify(l)); } catch { alert("Couldn't save: this browser blocks local storage."); } };
+const uuid = () => crypto.randomUUID ? crypto.randomUUID()
+  : "10000000-1000-4000-8000-100000000000".replace(/[018]/g, c => (c ^ crypto.getRandomValues(new Uint8Array(1))[0] & 15 >> c / 4).toString(16));
+const SAVED_ICON = `<svg viewBox="0 0 24 24" fill="none" stroke="#63d3ea" stroke-width="2" style="width:28px;height:28px"><path d="M5 3h11l3 3v15H5z"/><path d="M8 3v5h7V3M8 21v-7h8v7"/></svg>`;
+// a saved loadout: { id (GUID), name (duplicates allowed), target, load: [component per socket], saved (date) }. No quantity.
+function bpCurrent(id, name) {
+  return { id, name: name || nameOf(state.ptarget), target: state.ptarget, load: loadArr(), saved: new Date().toISOString() };
+}
+function bpLoad(id) {
+  const b = bpAll().find(x => x.id === id); if (!b || !byId[b.target]) return;
+  state.ptype = CLS[b.target]?.type || "bots"; state.pfac = raceOf(b.target) || state.pfac;
+  state.pqty = 1;
+  setTarget(b.target, (b.load || []).join(","), b.id);
+  state.pname = b.name;
+}
+const bpSlots = b => sockList(b.target).length
+  ? `<span class="bpslots">${sockList(b.target).map((s, i) => sockSlot(s, (b.load || [])[i] || "", "mini")).join("")}</span>` : "";
+
+// Loadouts page: every saved loadout, grouped by Bots / Buildings / Components / Materials; click one to plan it
+function savedRender() {
+  const bps = bpAll();
+  $("#filters").innerHTML = `<span class="lbl">Loadouts saved in this browser. Click one to open it in the planner.</span>`;
+  let html = "";
+  for (const t of PLAN_TYPES) {
+    const list = bps.filter(b => (CLS[b.target]?.type || "bots") === t.key && byId[b.target])
+      .sort((a, b) => a.name.localeCompare(b.name) || byProgress(a.target, b.target));
+    if (!list.length) continue;
+    html += `<div class="tierhead"><b>${esc(t.name)}</b><span>${list.length}</span></div><div class="grid">` + list.map(b => {
+      const r = raceOf(b.target) || "neutral";
+      return `<div class="ent${b.id === state.pbp ? " on" : ""}" data-bp-load="${esc(b.id)}" title="${esc(nameOf(b.target))} · saved ${esc((b.saved || "").slice(0, 10))}">
+        <img class="ico" src="${iconOf(b.target)}" alt=""><div style="min-width:0;flex:1"><div class="nm">${esc(b.name)}</div>
+        <div class="bd">${b.name !== nameOf(b.target) ? `<span class="pill">${esc(nameOf(b.target))}</span>` : ""}<span class="pill"><i class="race-${r}" style="display:inline-block;width:7px;height:7px;border-radius:50%;margin-right:4px"></i>${r}</span></div>
+        ${bpSlots(b) ? `<div class="bd">${bpSlots(b)}</div>` : ""}</div>
+        <button class="bpx" data-bp-del="${esc(b.id)}" title="Delete">×</button></div>`;
+    }).join("") + `</div>`;
+  }
+  $("#list").innerHTML = html || `<p class="empty" style="margin-top:14px">No saved loadouts yet. Plan something, then press “Save as new”.</p>`;
+}
+
+function planRender() {
+  if (state.ptype === "saved") return savedRender();
+  const id = state.ptarget, e = byId[id];
+  if (!e) { $("#filters").innerHTML = ""; $("#list").innerHTML = `<p class="empty">Nothing to plan for this faction.</p>`; return; }
+  const need = planNeeds(), load = loadArr(), socks = sockList(id);
+  // top bar: target + quantity, raw resources for everything
+  const raw = Object.entries(need).filter(([k]) => !recipeOf(k)).sort((a, b) => b[1] - a[1]);
+  $("#filters").innerHTML = `<div class="ptarget" data-stay>
+      <img class="ico" src="${iconOf(id)}" alt="" data-id="${esc(id)}"><span class="nm" data-id="${esc(id)}">${esc(e.name)}</span>
+      <span class="qtybox"><button data-pstep="-1" title="One less">−</button><input id="pqty" type="number" min="1" max="999" value="${state.pqty}"><button data-pstep="1" title="One more">+</button></span>
+      ${(() => {   // pick what to plan: dropdown with icons (this type + faction)
+        const list = planList(state.ptype, state.pfac), tn = PLAN_TYPES.find(t => t.key === state.ptype).name;
+        return `<span class="bpddwrap"><button class="sbtn bpdd${pickOpen ? " open" : ""}" data-pickmenu="1"><span>Choose from ${list.length} ${esc(tn)}</span>▾</button>
+          ${pickOpen ? `<div class="smenu pickmenu">${list.map(x => `<div class="sopt${x === id ? " on" : ""}" data-plan="${esc(x)}"><img class="ico" src="${iconOf(x)}" alt="">${esc(nameOf(x))}</div>`).join("")}</div>` : ""}</span>`;
+      })()}
+      ${load.some(Boolean) ? `<span class="lbl">+ ${load.filter(Boolean).length} component${load.filter(Boolean).length > 1 ? "s" : ""} each</span>` : ""}</div>
+    <div class="praw" data-stay><span class="lbl">Raw resources:</span>${raw.map(([k, n]) => chipOf(k, fmt(n) + "×")).join("") || `<span class="lbl">none</span>`}</div>`;
+
+  let html = "";
+
+  // loadout: one dropdown per socket; built-in parts are fixed and already in the frame's cost
+  const built = (e.builtin || []).filter(c => byId[c]);
+  if (socks.length || built.length) {
+    const count = {};
+    html += `<h3>Loadout${socks.length ? ` · ${socks.length} socket${socks.length > 1 ? "s" : ""}` : ""}</h3><div class="socks" data-stay>` + socks.map((s, i) => {
+      count[s] = (count[s] || 0) + 1;
+      const c = load[i], open = sockOpen === i;
+      const menu = open ? `<div class="smenu"><div class="sopt${c ? "" : " on"}" data-sset="${i}:"><span class="dim">– empty –</span></div>` +
+        compsFor(s, raceOf(id) || state.pfac).map(o => `<div class="sopt${o === c ? " on" : ""}" data-sset="${i}:${esc(o)}"><img class="ico" src="${iconOf(o)}" alt="">${esc(nameOf(o))}</div>`).join("") + `</div>` : "";
+      return `<div class="sock"><label>${s} ${count[s]}</label>${sockSlot(s, c, "", `data-sopen="${i}"`)}
+        <button class="sbtn${open ? " open" : ""}" data-sopen="${i}"><span${c ? "" : ` class="dim"`}>${c ? esc(nameOf(c)) : "– empty –"}</span>▾</button>${menu}</div>`;
+    }).join("") + `</div>` +
+      (built.length ? `<div class="chips" style="margin-top:8px;align-items:center" data-stay><span class="lbl" style="color:var(--muted);font-size:12px">Built-in (fixed, included in the frame's cost):</span>${built.map(c => chipOf(c)).join("")}</div>` : "");
+  }
+
+  // saved loadouts
+  const bps = bpAll(), cur = bps.find(b => b.id === state.pbp);
+  html += `<h3>Save loadout (this browser)</h3><div class="bprow" data-stay>
+      <input id="pname" placeholder="${esc(e.name)}" value="${esc(state.pname)}" maxlength="60">
+      <button class="bpbtn" data-bp-new="1">Save as new</button>
+      ${cur ? `<button class="bpbtn" data-bp-upd="1">Update “${esc(cur.name)}”</button>` : ""}
+      ${(() => {   // dropdown: the saved loadouts of the item on the page (greyed out when there are none)
+        const mine = bps.filter(b => b.target === id).sort((a, b) => a.name.localeCompare(b.name));
+        if (!mine.length) { bpMenuOpen = false; return `<button class="sbtn bpdd" disabled><span>No saved loadouts for ${esc(e.name)}</span>▾</button>`; }
+        return `<span class="bpddwrap"><button class="sbtn bpdd${bpMenuOpen ? " open" : ""}" data-bpmenu="1"><span>${mine.length} saved loadout${mine.length > 1 ? "s" : ""} for ${esc(e.name)}</span>▾</button>
+          ${bpMenuOpen ? `<div class="smenu">${mine.map(b => `<div class="sopt${b.id === state.pbp ? " on" : ""}" data-bp-load="${esc(b.id)}">
+            <img class="ico" src="${iconOf(b.target)}" alt=""><span style="flex:1;min-width:0">${esc(b.name)}${bpSlots(b)}</span></div>`).join("")}</div>` : ""}</span>`;
+      })()}
+      <span class="note" style="margin:0">${bps.length ? `${bps.length} saved · open them from <b>Loadouts</b> above` : "Saved loadouts appear under <b>Loadouts</b> above"}</span></div>`;
+
+  // production steps: one box per item to craft, columns by crafting step
+  // the final build: the target + each chosen part (how many of each go into the build)
+  const fin = {};
+  for (const k of [id, ...load.filter(Boolean)]) fin[k] = (fin[k] || 0) + state.pqty;
+  // steps: everything crafted *for* the final build. A final part that's also an ingredient elsewhere
+  // stays in its step with just the extra amount.
+  const cols = {};
+  for (const [k, n] of Object.entries(need)) {
+    const extra = n - (fin[k] || 0);
+    if (recipeOf(k) && extra > 1e-9) (cols[depth(k)] ||= []).push([k, extra]);
+  }
+  const steps = Object.keys(cols).map(Number).sort((a, b) => a - b);
+  // machines: crafts and time per machine (one machine, back to back)
+  const mach = {};
+  for (const [k, n] of Object.entries(need)) {
+    const r = recipeOf(k); if (!r) continue;
+    const how = planHow(k), crafts = n / (r.amount || 1), m = (mach[how.key] ||= { html: how.html, crafts: 0, s: 0 });
+    m.crafts += crafts; m.s += crafts * how.s;
+  }
+  const ms = Object.entries(mach).sort((a, b) => b[1].s - a[1].s);
+  html += `<h3>Machines</h3><div class="chips" data-stay>${ms.map(([k, m]) =>
+    `<span class="chip"${byId[k] ? ` data-id="${esc(k)}"` : ""}>${byId[k] ? `<img class="ico" src="${iconOf(k)}" alt="">` : ""}<b>${fmt(m.s)}s</b>${byId[k] ? esc(nameOf(k)) : m.html} · ${fmt(m.crafts)} craft${m.crafts === 1 ? "" : "s"}</span>`).join("")}</div>
+    <p class="note">Time if one machine of each kind does all its crafts back to back. Total: ${fmt(ms.reduce((t, [, m]) => t + m.s, 0))}s.</p>`;
+
+  // production steps, top to bottom
+  html += `<h3>Production steps</h3><div class="steps" data-stay>` + steps.map(d =>
+    `<div class="stepcol"><span class="sh">Step ${d}</span>${cols[d].sort((a, b) => byProgress(a[0], b[0])).map(([k, n]) => planBox(k, n, false)).join("")}</div><span class="steparrow">↓</span>`).join("") +
+    `<div class="stepcol"><span class="sh">Final · put together</span>${Object.entries(fin).map(([k, n]) => planBox(k, n, true)).join("")}</div></div>`;
+  $("#list").innerHTML = html;
+}
+
+document.addEventListener("click", ev => {
+  if (ev.target.closest("[data-prod-top]")) { openProduction(); return; }
+  if (state.top !== "prod") return;
+  // socket menus: open / pick / close when clicking anywhere else
+  const so = ev.target.closest("[data-sopen]"), ss = ev.target.closest("[data-sset]");
+  if (so) { sockOpen = sockOpen === +so.dataset.sopen ? null : +so.dataset.sopen; renderTree(); return; }
+  if (ss) {
+    const [i, c] = ss.dataset.sset.split(":"), a = loadArr();
+    a[+i] = c; state.pload = a.join(","); sockOpen = null;
+    if (c) { state.selected = c; state.chainIds = chainSet(c); }   // show the chosen part in the Info Box
+    renderTree(); renderPanel(); return;
+  }
+  if (ev.target.closest("[data-pickmenu]")) { pickOpen = !pickOpen; bpMenuOpen = false; sockOpen = null; renderTree(); return; }
+  if (pickOpen && !ev.target.closest(".smenu")) { pickOpen = false; renderTree(); }
+  if (ev.target.closest("[data-bpmenu]")) { bpMenuOpen = !bpMenuOpen; sockOpen = null; renderTree(); return; }
+  if (bpMenuOpen && !ev.target.closest(".smenu")) { bpMenuOpen = false; renderTree(); }
+  if (sockOpen !== null && !ev.target.closest(".smenu")) { sockOpen = null; renderTree(); }
+  const del = ev.target.closest("[data-bp-del]");
+  if (del) {
+    const b = bpAll().find(x => x.id === del.dataset.bpDel);
+    if (b && confirm(`Delete the saved loadout “${b.name}”?`)) { bpPut(bpAll().filter(x => x.id !== b.id)); if (state.pbp === b.id) state.pbp = null; renderBranches(); renderTree(); }
+    return;
+  }
+  const pt = ev.target.closest("[data-ptype]"), pf = ev.target.closest("[data-pfac]"), pl = ev.target.closest("[data-plan]");
+  const st = ev.target.closest("[data-pstep]"), bl = ev.target.closest("[data-bp-load]");
+  if (pt) { state.ptype = pt.dataset.ptype; if (state.ptype !== "saved") pickDefault(); }
+  else if (pf) { state.pfac = pf.dataset.pfac; pickDefault(); }
+  else if (pl) setTarget(pl.dataset.plan);
+  else if (st) state.pqty = Math.min(999, Math.max(1, state.pqty + +st.dataset.pstep));
+  else if (bl) bpLoad(bl.dataset.bpLoad);
+  else if (ev.target.closest("[data-bp-new]")) { const b = bpCurrent(uuid(), state.pname.trim()); bpPut([...bpAll(), b]); state.pbp = b.id; state.pname = b.name; }
+  else if (ev.target.closest("[data-bp-upd]")) { bpPut(bpAll().map(x => x.id === state.pbp ? bpCurrent(x.id, state.pname.trim() || x.name) : x)); }
+  else return;
+  renderBranches(); renderTree(); renderPanel();
+});
+// search: picking something plannable while on this tab makes it the target
+document.addEventListener("click", ev => {
+  const r = state.top === "prod" && ev.target.closest("#results [data-id]");
+  if (r && plannable(r.dataset.id)) { const id = r.dataset.id; state.ptype = CLS[id].type; state.pfac = raceOf(id) || state.pfac; setTarget(id); }
+}, true);
+document.addEventListener("change", ev => {
+  if (state.top !== "prod") return;
+  if (ev.target.id === "pqty") { state.pqty = Math.min(999, Math.max(1, Math.round(+ev.target.value) || 1)); renderTree(); }
+});
+document.addEventListener("input", ev => { if (ev.target.id === "pname") state.pname = ev.target.value; });
+
 // ---------- phones: the details open as a full-screen pop-up over the list ----------
 // Tapping something in the list, tree or search results opens it; × (or Esc) closes it.
 // Links inside the pop-up just change what it shows; "researched in …" closes it and shows the tree.
@@ -1273,11 +1608,13 @@ if (qs[0] === "behav") {                                 // ?behav, ?behav&Examp
   if (state.bcat === "Examples") state.node = "ex:0";
   openBehaviours();
 }
+if (qs[0] === "plan") openProduction(byId[start] && plannable(start) ? start : null);   // ?plan, ?plan#f_bot_1s_a
 // ---------- browser Back / Forward: step through what you looked at instead of leaving the site ----------
 // After every click / change, the view (tab, sub-tab, type, selected item, pop-up) is compared with the
 // current history entry; a different view adds a step. The address bar is not changed, so a refresh
 // still opens the defaults. Phones: opening the pop-up adds its own step, so Back closes it first.
-const VIEW_KEYS = ["top", "mode", "branch", "sub", "type", "subtype", "race", "enemies", "selected", "bcat", "node"];
+const VIEW_KEYS = ["top", "mode", "branch", "sub", "type", "subtype", "race", "enemies", "selected", "bcat", "node",
+  "ptype", "pfac", "ptarget", "pqty", "pload", "pbp"];
 const snap = () => { const s = { sheet: document.body.classList.contains("sheet") }; for (const k of VIEW_KEYS) s[k] = state[k] ?? null; return s; };
 const sameView = (a, b) => !!a && !!b && VIEW_KEYS.every(k => a[k] === b[k]);
 let restoring = false;
@@ -1299,7 +1636,7 @@ for (const t of ["click", "change", "keydown"]) document.addEventListener(t, () 
 addEventListener("popstate", ev => {
   const s = ev.state; if (!s) return;
   restoring = true;
-  for (const k of VIEW_KEYS) if (s[k] !== null) state[k] = s[k];
+  for (const k of VIEW_KEYS) if (s[k] !== null || k === "pbp") state[k] = s[k];
   state.chainIds = state.selected ? chainSet(state.selected) : new Set();
   renderBranches(); renderTree(); renderPanel();
   sheet(!!s.sheet && isPhone());
