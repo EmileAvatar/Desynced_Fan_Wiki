@@ -460,6 +460,7 @@ const src = p => p ? BASE + p : "";
 const rich = s => esc(s)
   .replace(/&lt;hl&gt;([\s\S]*?)&lt;\/&gt;/g, '<b class="hl">$1</b>')
   .replace(/&lt;bl&gt;([\s\S]*?)&lt;\/&gt;/g, '<b class="bl">$1</b>');
+const Race = r => r ? r[0].toUpperCase() + r.slice(1) : "";        // "human" → "Human" (shown text only)
 const plain = s => String(s ?? "").replace(/<\/?[a-z]*>/g, "");
 const nameOf = id => byId[id]?.name ?? id;
 const iconOf = id => src(byId[id]?.icon);
@@ -629,7 +630,7 @@ for (const f of ITEMS) for (const c of f.builtin || []) {
   if (byId[c]?.category === "hidden" && (!HOST[c] || (!enemy && HOST[c].enemy))) HOST[c] = { id: f.id, enemy };
 }
 const machineEntity = id => HOST[id]?.id ?? id;
-const machName = id => { const m = machineEntity(id), r = byId[m]?.race; return esc(nameOf(m)) + (r && r !== "robot" ? ` (${esc(r)})` : ""); };
+const machName = id => { const m = machineEntity(id), r = byId[m]?.race; return esc(nameOf(m)) + (r && r !== "robot" ? ` (${esc(Race(r))})` : ""); };
 
 // ---------- integrated components + mining ----------
 // INTEG: component → every frame (bot / building) that has it built in. A frame isn't a component itself,
@@ -643,7 +644,7 @@ const isEnemyPart = c => byId[c]?.race === "virus" || ((INTEG[c] || []).length >
 // MINES: mining component → [{ id: resource, s: seconds }]
 const MINES = {};
 for (const e of ITEMS) for (const [c, s] of Object.entries(e.mining || {})) (MINES[c] ||= []).push({ id: e.id, s });
-const raceTag = c => { const r = byId[c]?.race; return r && r !== "robot" ? `, ${esc(r)}` : ""; };
+const raceTag = c => { const r = byId[c]?.race; return r && r !== "robot" ? `, ${esc(Race(r))}` : ""; };
 const linkTo = id => `<span data-id="${esc(id)}">${esc(nameOf(id))}</span>`;
 // one mining option as inline text: "Laser Mining Tool 3s" or, for an integrated-only part, "Miner Mech / Human Miner Mech (integrated, human) 4s"
 function minerText(c, s) {
@@ -651,7 +652,7 @@ function minerText(c, s) {
     const hs = hostsOf(c);
     return `${hs.length ? hs.map(linkTo).join(" / ") : esc(nameOf(c))} <span class="t">(integrated${raceTag(c)})</span> ${fmt(s)}s`;
   }
-  return `${linkTo(c)}${raceTag(c) ? ` <span class="t">(${esc(byId[c].race)})</span>` : ""} ${fmt(s)}s`;
+  return `${linkTo(c)}${raceTag(c) ? ` <span class="t">(${esc(Race(byId[c].race))})</span>` : ""} ${fmt(s)}s`;
 }
 const minersOf = e => pickMachine(e?.mining, e?.race).filter(m => !isEnemyPart(m.id) || state.enemies);
 function rawTotals(id, mult, acc, seen) {
@@ -732,7 +733,7 @@ function renderPanel() {
   const totals = {}; rawTotals(id, 1, totals, new Set());
   const hasTotals = recipeOf(id);
   const uses = (usedIn[id] || []).sort((a, b) => nameOf(a.id).localeCompare(nameOf(b.id)));
-  const meta = [e.group, e.category?.replace(/_/g, " "), e.race, e.stack && `stack ${e.stack}`].filter(Boolean).join(" · ");
+  const meta = [e.group, e.category?.replace(/_/g, " "), Race(e.race), e.stack && `stack ${e.stack}`].filter(Boolean).join(" · ");
 
   $("#panel").innerHTML = `
     <div class="pinfo"><div>
@@ -926,8 +927,8 @@ function mineInfo(id) {
       const hs = hostsOf(m.id);
       if (byId[m.id]?.category === "hidden")      // integrated-only part: show the frames you actually build
         return `<div class="mrow"><span class="secs">${fmt(m.s)}s</span>${hs.map(f => chipOf(f)).join("")}
-          <span class="via">integrated ${esc(nameOf(m.id))}${raceTag(m.id) ? ` (${esc(byId[m.id].race)})` : ""}</span></div>`;
-      return `<div class="mrow"><span class="secs">${fmt(m.s)}s</span>${chipOf(m.id)}${raceTag(m.id) ? `<span class="via">${esc(byId[m.id].race)}</span>` : ""}
+          <span class="via">integrated ${esc(nameOf(m.id))}${raceTag(m.id) ? ` (${esc(Race(byId[m.id].race))})` : ""}</span></div>`;
+      return `<div class="mrow"><span class="secs">${fmt(m.s)}s</span>${chipOf(m.id)}${raceTag(m.id) ? `<span class="via">${esc(Race(byId[m.id].race))}</span>` : ""}
         ${hs.length ? `<span class="via">also integrated in</span>${hs.map(f => chipOf(f)).join("")}` : ""}</div>`;
     }).join("") + `</div>` +
       (hidden ? `<p class="note">+ ${hidden} enemy part${hidden > 1 ? "s" : ""}: tick "Show enemies &amp; built-in parts" to see ${hidden > 1 ? "them" : "it"}.</p>` : "");
@@ -1078,7 +1079,7 @@ function entCard(id) {
   else if (state.subtype === "All") pills.push(`<span class="pill">${esc(c.sub)}</span>`);
   if (e.group !== "item" && e.size && !pills.join("").includes(e.size)) pills.push(`<span class="pill">${esc(e.size)}</span>`);
   const race = e.race || "neutral";
-  pills.push(`<span class="pill"><i class="race-${race}" style="display:inline-block;width:7px;height:7px;border-radius:50%;margin-right:4px"></i>${race}</span>`);
+  pills.push(`<span class="pill"><i class="race-${race}" style="display:inline-block;width:7px;height:7px;border-radius:50%;margin-right:4px"></i>${Race(race)}</span>`);
   return `<div class="ent${on}" data-id="${esc(id)}" title="${esc(plain(e.desc))}"><img class="ico" src="${iconOf(id)}" alt="">
     <div style="min-width:0"><div class="nm">${esc(e.name)}</div><div class="bd">${pills.join("")}</div></div></div>`;
 }
@@ -1438,7 +1439,7 @@ function savedRender() {
       const r = raceOf(b.target) || "neutral";
       return `<div class="ent${b.id === state.pbp ? " on" : ""}" data-bp-load="${esc(b.id)}" title="${esc(nameOf(b.target))} · saved ${esc((b.saved || "").slice(0, 10))}">
         <img class="ico" src="${iconOf(b.target)}" alt=""><div style="min-width:0;flex:1"><div class="nm">${esc(b.name)}</div>
-        <div class="bd">${b.name !== nameOf(b.target) ? `<span class="pill">${esc(nameOf(b.target))}</span>` : ""}<span class="pill"><i class="race-${r}" style="display:inline-block;width:7px;height:7px;border-radius:50%;margin-right:4px"></i>${r}</span></div>
+        <div class="bd">${b.name !== nameOf(b.target) ? `<span class="pill">${esc(nameOf(b.target))}</span>` : ""}<span class="pill"><i class="race-${r}" style="display:inline-block;width:7px;height:7px;border-radius:50%;margin-right:4px"></i>${Race(r)}</span></div>
         ${bpSlots(b) ? `<div class="bd">${bpSlots(b)}</div>` : ""}</div>
         <button class="bpx" data-bp-del="${esc(b.id)}" title="Delete">×</button></div>`;
     }).join("") + `</div>`;
