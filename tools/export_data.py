@@ -213,12 +213,18 @@ def main():
                 e["builtin"] = sorted(builtin)
             # component sockets come from the frame's visual: {name, size} with size Small/Medium/Large/Internal
             visual = data["visuals"][obj["visual"]] if obj["visual"] else None
-            sockets = {}
-            for _, s in ((tbl(visual["sockets"]) if visual else None) or {}).items():
-                if tbl(s) and s[2]:
-                    sockets[str(s[2])] = sockets.get(str(s[2]), 0) + 1
+            sockets, socket_list = {}, []
+            vsock = (tbl(visual["sockets"]) if visual else None) or {}
+            for i in sorted(k for k in vsock.keys() if isinstance(k, int)):
+                s = vsock[i]
+                size = str(s[2]) if tbl(s) and s[2] else ""
+                if size:
+                    sockets[size] = sockets.get(size, 0) + 1
+                socket_list.append(size)  # keep empty entries so the indices still match the game's
             if sockets:
                 e["sockets"] = sockets
+                # in the game's own order: a blueprint's socket index is the 1-based position in this list
+                e["socket_list"] = socket_list
             # inventory slots: storage, plus special ones (anomaly, gas, virus, garage, bughole)
             slots = {str(k): int(v) for k, v in (tbl(obj["slots"]) or {}).items() if v}
             if slots:

@@ -15,6 +15,8 @@ A single-page reference for Desynced research and production chains:
 
 - **Behaviours** (top-right tab): a reference for the visual-programming nodes, all 171 in the game's 14 categories. Each node shows its inputs, outputs and exec paths, the game's explanation, and, where available, an example program to copy and paste in-game. It also lists the 10 example programs that ship with the game.
 - **Production** (top-right tab): a production planner. Pick a bot, building, component or material per faction, set a quantity and choose a component for each socket. It shows the raw resources for the whole build, the machines and time, and one box per item to craft, step by step down to a "Final · put together" section. Loadouts can be named and saved in your browser (local storage only) and reopened from the **Loadouts** page.
+  - **Copy to game:** each bot or building loadout gives a blueprint string (`DSB…`) with its name, frame and components. In the game, open the Library and press **Paste Item**.
+  - **Import from game:** paste a blueprint string copied in the game (hover a unit and press Ctrl+C, or copy one in the Library) on the Loadouts page to save it as a loadout. Behaviours and settings aren't kept.
 - **Types** (top-right tab): everything sorted into **Raw Resources, Materials, Components, Buildings, Bots, Research Data, Production** and **Simulator**, with sub-tabs (e.g. Simple / Advanced / Hi-Tech).
   - Lists are in **crafting order**: an item never appears above something it's made from.
   - **Production** lists every machine with everything it makes, in research order (Robot first, then Virus, Blight, Alien, Human). Built-in units show as their building, e.g. "Refinery (human)".
@@ -73,6 +75,7 @@ Notes:
 ## Credits
 
 - **Data extraction:** [Desynced-Wiki-Scripts](https://github.com/Mazorlion/Desynced-Wiki-Scripts) by [Mazorlion](https://github.com/Mazorlion) (MIT License, © 2023 Mazorlion). These are the scripts used to export game data for the Desynced community wiki. Our exporter uses its Lua loader to read the game's data files. See [NOTICE](NOTICE).
+- **Blueprint string format:** from Stage Games' share-string decoder [dsconvert.js](https://github.com/ribrdb/DesyncedJavaScriptUtils) (MIT License, © 2023 Stage Games Inc.). The encoder and decoder in `index.html` were written for this site following that format and checked against strings copied from the game. See [NOTICE](NOTICE).
 - **Project:** EmileAvatar.
 
 ## AI disclosure

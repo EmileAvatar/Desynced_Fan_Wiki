@@ -272,6 +272,12 @@
   .bpddwrap .sopt .bpslots { margin-top: 3px; }
   .bpx { align-self: flex-start; padding: 0 4px; color: var(--muted); background: none; border: 0; font-size: 16px; line-height: 1; }
   .bpx:hover { color: #ff7a7a; }
+  .bpacts { display: flex; flex-direction: column; align-items: flex-end; gap: 4px; align-self: stretch; }
+  .bpacts .bpx { order: -1; }
+  .bpcp { margin-top: auto; padding: 2px 6px; font-size: 11px; background: var(--box2); border: 1px solid var(--line); color: var(--muted); white-space: nowrap; }
+  .bpcp:hover { border-color: var(--glow); color: var(--text); }
+  .improw { margin-top: 6px; flex-basis: 100%; width: 100%; }
+  .improw input { flex: 1; min-width: 200px; max-width: 520px; width: auto; font: 12px Consolas, monospace; }
   .pbox { background: var(--box); border: 1px solid var(--line); padding: 7px 9px; cursor: pointer; }
   .pbox:hover { border-color: var(--glow); }
   .pbox.final { border-color: var(--glow); }
@@ -391,7 +397,8 @@
     <div class="full">
       <p><b>Unofficial fan tool. Not an official Desynced product.</b> This is a free, non-commercial reference tool. It is not affiliated with, endorsed or sponsored by Stage Games, Inc., Forklift Interactive or Gamersky Games.</p>
       <p><i>Desynced</i> and all game data, text, icons and images shown here are © Stage Games, Inc. All rights belong to their respective owners. The data was read from the game's own mod files (<code>mods/main.zip</code>) in a legally purchased copy of the game, for reference only. See the <a href="https://store.steampowered.com/eula/1450900_eula_0" target="_blank" rel="noopener">Desynced EULA</a>.</p>
-      <p>This tool was created independently by EmileAvatar. Game data is extracted with the help of <a href="https://github.com/Mazorlion/Desynced-Wiki-Scripts" target="_blank" rel="noopener">Desynced-Wiki-Scripts</a> by <a href="https://github.com/Mazorlion" target="_blank" rel="noopener">Mazorlion</a> (MIT License, © 2023 Mazorlion), the scripts used to export data for the Desynced community wiki. Its Lua loader reads the game's data files.</p>
+      <p>This tool was created independently by EmileAvatar. Game data is extracted with the help of <a href="https://github.com/Mazorlion/Desynced-Wiki-Scripts" target="_blank" rel="noopener">Desynced-Wiki-Scripts</a> by <a href="https://github.com/Mazorlion" target="_blank" rel="noopener">Mazorlion</a> (MIT License, © 2023 Mazorlion), the scripts used to export data for the Desynced community wiki. Its Lua loader reads the game's data files.
+        The blueprint strings (Production → Copy to game / Import from game) follow the format of Stage Games' own share-string decoder, <a href="https://github.com/ribrdb/DesyncedJavaScriptUtils" target="_blank" rel="noopener">dsconvert.js</a> (MIT License, © 2023 Stage Games Inc.).</p>
       <p><b>AI disclosure:</b> this project was built with the help of AI: <a href="https://www.anthropic.com/claude" target="_blank" rel="noopener">Claude</a> (Anthropic), working in Claude Code. Directed and reviewed by EmileAvatar, Claude:</p>
       <ul style="margin:4px 0 8px 18px;padding:0">
         <li>wrote the data exporter (<code>tools/export_data.py</code>), which reads items, recipes and the research tree from the game files using the Desynced-Wiki-Scripts loader and copies the icons;</li>
@@ -1316,6 +1323,135 @@ document.addEventListener("click", ev => {
   if (cp) copyCode(cp);
 });
 
+// ---------- Desynced share strings ("DSB…" blueprints) ----------
+// Format from Stage Games' own decoder (dsconvert.js, MIT, © 2023 Stage Games Inc.,
+// github.com/ribrdb/DesyncedJavaScriptUtils), checked against a blueprint copied from the game:
+// "DS" + type letter + base-31 length + base-62 data + 1 checksum character. The data is a zlib stream of a
+// msgpack-like dump of the Lua table. Tables are stored slot by slot as Lua lays them out in memory, so the
+// encoder copies the layout the game itself writes for a blueprint: frame in hash slot 1, components in slot 2.
+const DS = (() => {
+  const A = "0123456789ABCDEFGHIJKLMNOPQRSTUVWXYZabcdefghijklmnopqrstuvwxyz";
+  const utf8 = s => [...new TextEncoder().encode(s)];
+  const str = s => { const b = utf8(s); return b.length < 32 ? [0xa0 | b.length, ...b] : [0xd9, b.length, ...b]; };
+  const int = n => n >= 0 && n < 128 ? [n] : [0xcd, n & 255, n >> 8 & 255];   // socket numbers are small
+  // a Lua array (array part only); size rounded up to a power of 2 (min 4) like the game's tables, unused slots marked vacant
+  const arr = items => {
+    let size = 4; while (size < items.length) size *= 2;
+    const out = size < 16 ? [0x90 | size] : [0xdc, size & 255, size >> 8];
+    for (let i = 0; i < size; i += 8) {
+      let vac = 0; for (let j = 0; j < 8 && i + j < size; j++) if (i + j >= items.length) vac |= 1 << j;
+      out.push(vac); for (let j = i; j < Math.min(size, i + 8, items.length); j++) out.push(...items[j]);
+    }
+    return out;
+  };
+  const adler32 = b => { let a = 1, c = 0; for (const x of b) { a = (a + x) % 65521; c = (c + a) % 65521; } return [c >>> 8, c & 255, a >>> 8, a & 255]; };
+  // zlib with "stored" (uncompressed) deflate blocks: valid zlib that any inflater reads, no library needed
+  function zlibStore(b) {
+    const out = [0x78, 0x01];
+    for (let i = 0; ; i += 65535) {
+      const n = Math.min(65535, b.length - i), last = i + 65535 >= b.length;
+      out.push(last ? 1 : 0, n & 255, n >> 8, ~n & 255, ~n >> 8 & 255, ...b.slice(i, i + n));
+      if (last) break;
+    }
+    return [...out, ...adler32(b)];
+  }
+  function wrap(type, raw) {
+    const data = zlibStore(raw);
+    let n = raw.length, len = A[n % 31 + 31];              // base-31 length, last digit + 31
+    for (n = Math.floor(n / 31); n; n = Math.floor(n / 31)) len = A[n % 31] + len;
+    let body = "", sum = 0;
+    for (let i = 0; i < data.length;) {                    // 4 bytes → 6 chars, 3 → 5, 2 → 3, 1 → 2
+      const k = Math.min(4, data.length - i), chars = [0, 2, 3, 5, 6][k];
+      let v = 0; for (let j = k - 1; j >= 0; j--) v = v * 256 + data[i + j];
+      sum = (sum + v) % 4294967296;
+      let s = ""; for (let j = 0; j < chars; j++) { s = A[v % 62] + s; v = Math.floor(v / 62); }
+      body += s; i += k;
+    }
+    return "DS" + type + len + body + A[sum % 62];
+  }
+  // blueprint: frame id + [[component id, socket number (1-based, game order)], …] + optional name.
+  // Both layouts are copied from blueprints the game wrote (and they paste back into the game).
+  function encodeBlueprint(frame, comps, name) {
+    const fr = [...str(frame), ...str("frame"), 0x00];
+    const cs = [...arr(comps.map(([c, i]) => arr([str(c), int(i)]))), ...str("components"), 0x00];
+    if (!name) return wrap("B", [0x84, 0x08, 0x09, ...fr, ...cs]);        // 4 slots: frame in 1, components in 2
+    return wrap("B", [0x86, 0x0c, 0x73, ...cs, ...fr,                     // 8 slots: components in 2, frame in 3,
+      ...str(utf8(name).length > 255 ? name.slice(0, 80) : name), ...str("name"), 0x06]);   // name in 7
+  }
+
+  async function unpack(s) {
+    s = s.replace(/\s+/g, "");
+    if (!/^DS[A-Z][0-9A-Za-z]+$/.test(s)) throw new Error("this isn't a Desynced share string (they start with DS)");
+    let p = 3, len = 0;
+    for (;;) { if (p >= s.length) throw new Error("the string is cut short"); const d = A.indexOf(s[p++]); len = len * 31 + d % 31; if (d >= 31) break; }
+    const body = s.slice(p, -1), bytes = []; let sum = 0;
+    for (let i = 0; i < body.length;) {
+      const n = Math.min(6, body.length - i), k = { 6: 4, 5: 3, 3: 2, 2: 1 }[n];
+      if (!k) throw new Error("the string is cut short");
+      let v = 0; for (let j = 0; j < n; j++) v = v * 62 + A.indexOf(body[i + j]);
+      sum = (sum + v) % 4294967296;
+      for (let j = 0; j < k; j++) { bytes.push(v % 256); v = Math.floor(v / 256); }
+      i += n;
+    }
+    if (A[sum % 62] !== s.slice(-1)) throw new Error("the checksum doesn't match: the string was changed or cut short");
+    let buf = new Uint8Array(bytes);
+    if (len) buf = new Uint8Array(await new Response(new Blob([buf]).stream().pipeThrough(new DecompressionStream("deflate"))).arrayBuffer());
+    return { type: s[2], buf };
+  }
+  // read the Lua table back (enough for blueprints). If a value can't be read, the keys read so far are kept.
+  function parse(buf) {
+    const v = new DataView(buf.buffer, buf.byteOffset, buf.byteLength), td = new TextDecoder();
+    let p = 0;
+    const packed = () => { let r = 0, c = 0, b; do { b = buf[p++]; r += (b >> 1) * 2 ** (7 * c++); } while (b & 1); return r; };
+    const text = n => td.decode(buf.subarray(p, p += n));
+    function table(sz, isMap) {
+      let nodes = 0, size = sz;
+      if (isMap) { nodes = 1 << (sz >> 1); size = sz & 1 ? packed() : 0; packed(); }
+      const t = isMap ? {} : [];
+      try {
+        for (let i = 0, total = size + nodes; i < total;) {
+          const vac = buf[p++];
+          for (let end = Math.min(total, i + 8), m = 1; i < end; i++, m <<= 1) {
+            if (vac & m) continue;
+            const val = one();
+            if (i < size) { t[i] = val; continue; }
+            if (buf[p] === 0xc5) { p++; packed(); continue; }   // dead key
+            t[one()] = val; packed();
+          }
+        }
+      } catch (e) { e.partial ??= t; throw e; }
+      return t;
+    }
+    function one() {
+      const b = buf[p++];
+      if (b < 0x80) return b;
+      if (b < 0x90) return table(b - 0x80, true);
+      if (b < 0xa0) return table(b - 0x90, false);
+      if (b < 0xc0) return text(b - 0xa0);
+      if (b > 0xdf) return b - 256;
+      switch (b) {
+        case 0xc0: return null; case 0xc2: return false; case 0xc3: return true;
+        case 0xca: p += 4; return v.getFloat32(p - 4, true); case 0xcb: p += 8; return v.getFloat64(p - 8, true);
+        case 0xcc: return buf[p++]; case 0xcd: p += 2; return v.getUint16(p - 2, true); case 0xce: p += 4; return v.getUint32(p - 4, true);
+        case 0xd0: p += 1; return v.getInt8(p - 1); case 0xd1: p += 2; return v.getInt16(p - 2, true); case 0xd2: p += 4; return v.getInt32(p - 4, true);
+        case 0xd9: return text(buf[p++]); case 0xda: p += 2; return text(v.getUint16(p - 2, true));
+        case 0xdc: p += 2; return table(v.getUint16(p - 2, true), false);
+        case 0xde: p += 2; return table(v.getUint16(p - 2, true), true);
+        case 0xc1: {   // game object (seen in registers): type 2 = a value {item/number, entity}, type 3 = an entity
+          const ut = packed();
+          if (ut === 2) return [one(), one()];
+          if (ut === 3) return { entity: packed() };
+          throw new Error("unknown game object type " + ut);
+        }
+      }
+      throw new Error("unknown data type " + b.toString(16));
+    }
+    try { return one(); } catch (e) { if (e.partial && typeof e.partial === "object") return e.partial; throw e; }
+  }
+  async function decode(s) { const { type, buf } = await unpack(s); return { type, data: parse(buf) }; }
+  return { encodeBlueprint, decode };
+})();
+
 // ================= Production tab: plan a bot, building, component or material =================
 // Pick a target (and, for bots / buildings, a component per socket). The bar at the top shows the raw
 // resources for the whole build; below it one box per item to craft, in step columns (step = crafting
@@ -1426,10 +1562,52 @@ function bpLoad(id) {
 const bpSlots = b => sockList(b.target).length
   ? `<span class="bpslots">${sockList(b.target).map((s, i) => sockSlot(s, (b.load || [])[i] || "", "mini")).join("")}</span>` : "";
 
+// ---------- to and from the game ----------
+// The planner lists sockets Small → Medium → Large → Internal; the game numbers them in the frame's own order
+// (socket_list). The 2nd Small socket here is the 2nd Small socket in the game's list, and so on.
+const isFrame = id => ["bots", "build"].includes(CLS[id]?.type);
+const gameSocks = id => byId[id]?.socket_list || sockList(id);
+function nthOf(list, size, k) { for (let i = 0, seen = 0; i < list.length; i++) if (list[i] === size && seen++ === k) return i; return -1; }
+function toGameSock(id, i) { const s = sockList(id); const j = nthOf(gameSocks(id), s[i], s.slice(0, i).filter(x => x === s[i]).length); return j < 0 ? 0 : j + 1; }
+function fromGameSock(id, n) { const g = gameSocks(id), size = g[n - 1]; return size ? nthOf(sockList(id), size, g.slice(0, n - 1).filter(x => x === size).length) : -1; }
+const bpString = (target, load, name) => DS.encodeBlueprint(target,
+  (load || []).map((c, i) => c && byId[c] ? [c, toGameSock(target, i)] : null).filter(x => x && x[1]), (name || "").trim() || nameOf(target));
+const GAME_HOWTO = `In the game: open the <b>Library</b> and press <b>Paste Item</b>. It saves the blueprint there with this name, ready to build or to pick in a factory.
+  The name, frame and components are included (no behaviour or settings).`;
+let impMsg = "", impText = "";                           // result of the last import (Loadouts page); text kept if it failed
+// a "DSB…" string from the game → a saved loadout here
+async function bpImport(text) {
+  const { type, data } = await DS.decode(text);
+  if (type !== "B") throw new Error(type === "C" ? "that's a behaviour string (DSC…). Paste a blueprint (DSB…)" : "that isn't a blueprint string (DSB…)");
+  const frame = data?.frame;
+  if (!byId[frame]) throw new Error(frame ? `the frame “${frame}” isn't in this wiki's data` : "the blueprint has no frame");
+  if (!isFrame(frame)) throw new Error(`“${nameOf(frame)}” isn't a bot or building the planner can plan`);
+  const load = sockList(frame).map(() => ""), skipped = [];
+  for (const c of Object.values(data.components || {})) {
+    const [cid, n] = Array.isArray(c) ? c : Object.values(c || {});
+    const i = fromGameSock(frame, n);
+    if (byId[cid] && i >= 0 && !load[i]) load[i] = cid; else skipped.push(byId[cid] ? nameOf(cid) : String(cid));
+  }
+  const b = { id: uuid(), name: (typeof data.name === "string" && data.name.trim()) || nameOf(frame), target: frame, load, saved: new Date().toISOString() };
+  bpPut([...bpAll(), b]);
+  state.pbp = b.id;
+  const extra = Object.keys(data).filter(k => !["frame", "components", "name"].includes(k));
+  return `Imported “${esc(b.name)}” (${esc(nameOf(frame))}, ${load.filter(Boolean).length} component${load.filter(Boolean).length === 1 ? "" : "s"}).`
+    + (skipped.length ? ` Left out: ${esc(skipped.join(", "))}.` : "")
+    + (extra.length ? ` Not kept (the planner only stores parts): ${esc(extra.join(", "))}.` : "");
+}
+function copyText(btn, text) {
+  const was = btn.textContent, done = () => { btn.textContent = "Copied!"; setTimeout(() => (btn.textContent = was), 1500); };
+  navigator.clipboard?.writeText ? navigator.clipboard.writeText(text).then(done, () => prompt("Copy this:", text)) : prompt("Copy this:", text);
+}
+
 // Loadouts page: every saved loadout, grouped by Bots / Buildings / Components / Materials; click one to plan it
 function savedRender() {
   const bps = bpAll();
-  $("#filters").innerHTML = `<span class="lbl">Loadouts saved in this browser. Click one to open it in the planner.</span>`;
+  $("#filters").innerHTML = `<span class="lbl">Loadouts saved in this browser. Click one to open it in the planner.</span>
+    <div class="bprow improw" data-stay><input id="bpimp" placeholder="Paste a blueprint string from the game (DSB…)" spellcheck="false" value="${esc(impText)}">
+      <button class="bpbtn" data-bp-import="1">Import from game</button></div>
+    ${impMsg ? `<p class="note" style="margin:6px 0 0">${impMsg}</p>` : `<p class="note" style="margin:6px 0 0">In the game, hover a bot or building and press Ctrl+C, or copy a blueprint in the Library. Then paste it here.</p>`}`;
   let html = "";
   for (const t of PLAN_TYPES) {
     const list = bps.filter(b => (CLS[b.target]?.type || "bots") === t.key && byId[b.target])
@@ -1441,7 +1619,8 @@ function savedRender() {
         <img class="ico" src="${iconOf(b.target)}" alt=""><div style="min-width:0;flex:1"><div class="nm">${esc(b.name)}</div>
         <div class="bd">${b.name !== nameOf(b.target) ? `<span class="pill">${esc(nameOf(b.target))}</span>` : ""}<span class="pill"><i class="race-${r}" style="display:inline-block;width:7px;height:7px;border-radius:50%;margin-right:4px"></i>${Race(r)}</span></div>
         ${bpSlots(b) ? `<div class="bd">${bpSlots(b)}</div>` : ""}</div>
-        <button class="bpx" data-bp-del="${esc(b.id)}" title="Delete">×</button></div>`;
+        <span class="bpacts">${isFrame(b.target) ? `<button class="bpcp" data-bp-copy="${esc(b.id)}" title="Copy as a game blueprint (DSB…)">Copy for game</button>` : ""}
+        <button class="bpx" data-bp-del="${esc(b.id)}" title="Delete">×</button></span></div>`;
     }).join("") + `</div>`;
   }
   $("#list").innerHTML = html || `<p class="empty" style="margin-top:14px">No saved loadouts yet. Plan something, then press “Save as new”.</p>`;
@@ -1497,6 +1676,9 @@ function planRender() {
       })()}
       <span class="note" style="margin:0">${bps.length ? `${bps.length} saved · open them from <b>Loadouts</b> above` : "Saved loadouts appear under <b>Loadouts</b> above"}</span></div>`;
 
+  // the loadout as a game blueprint string, to paste into the game
+  if (isFrame(id)) html += `<h3>Copy to game</h3><div data-stay><span id="bpcode">${codeBox(bpString(id, load, state.pname))}</span><p class="note">${GAME_HOWTO}</p></div>`;
+
   // production steps: one box per item to craft, columns by crafting step
   // the final build: the target + each chosen part (how many of each go into the build)
   const fin = {};
@@ -1545,6 +1727,15 @@ document.addEventListener("click", ev => {
   if (ev.target.closest("[data-bpmenu]")) { bpMenuOpen = !bpMenuOpen; sockOpen = null; renderTree(); return; }
   if (bpMenuOpen && !ev.target.closest(".smenu")) { bpMenuOpen = false; renderTree(); }
   if (sockOpen !== null && !ev.target.closest(".smenu")) { sockOpen = null; renderTree(); }
+  const cp = ev.target.closest("[data-bp-copy]");
+  if (cp) { const b = bpAll().find(x => x.id === cp.dataset.bpCopy); if (b) copyText(cp, bpString(b.target, b.load, b.name)); return; }
+  if (ev.target.closest("[data-bp-import]")) {
+    const inp = $("#bpimp"), text = inp.value.trim();
+    if (!text) { inp.focus(); return; }
+    bpImport(text).then(m => { impMsg = m; impText = ""; }, e => { impMsg = `<span style="color:#ff9a7a">Couldn't import: ${esc(e.message)}.</span>`; impText = text; })
+      .then(() => { renderBranches(); renderTree(); });
+    return;
+  }
   const del = ev.target.closest("[data-bp-del]");
   if (del) {
     const b = bpAll().find(x => x.id === del.dataset.bpDel);
@@ -1572,7 +1763,16 @@ document.addEventListener("change", ev => {
   if (state.top !== "prod") return;
   if (ev.target.id === "pqty") { state.pqty = Math.min(999, Math.max(1, Math.round(+ev.target.value) || 1)); renderTree(); }
 });
-document.addEventListener("input", ev => { if (ev.target.id === "pname") state.pname = ev.target.value; });
+document.addEventListener("input", ev => {
+  if (ev.target.id !== "pname") return;
+  state.pname = ev.target.value;
+  const box = $("#bpcode");   // the game string carries the name: update it as you type
+  if (box) {
+    const s = bpString(state.ptarget, loadArr(), state.pname);
+    box.querySelector("textarea").value = s; CODES[+box.querySelector("[data-copy]").dataset.copy] = s;   // the Copy button too
+  }
+});
+document.addEventListener("keydown", ev => { if (ev.key === "Enter" && ev.target.id === "bpimp") document.querySelector("[data-bp-import]")?.click(); });
 
 // ---------- phones: the details open as a full-screen pop-up over the list ----------
 // Tapping something in the list, tree or search results opens it; × (or Esc) closes it.

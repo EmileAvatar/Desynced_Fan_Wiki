@@ -8773,6 +8773,12 @@ window.DESYNCED_DATA = [
    "storage": 5,
    "virus": 3
   },
+  "socket_list": [
+   "Internal",
+   "Internal",
+   "Internal",
+   "Internal"
+  ],
   "sockets": {
    "Internal": 4
   },
@@ -8830,6 +8836,10 @@ window.DESYNCED_DATA = [
   "slots": {
    "storage": 4
   },
+  "socket_list": [
+   "Internal",
+   "Internal"
+  ],
   "sockets": {
    "Internal": 2
   },
@@ -8914,6 +8924,10 @@ window.DESYNCED_DATA = [
   "slots": {
    "storage": 1
   },
+  "socket_list": [
+   "Internal",
+   "Internal"
+  ],
   "sockets": {
    "Internal": 2
   },
@@ -9008,6 +9022,9 @@ window.DESYNCED_DATA = [
    "anomaly": 1,
    "storage": 3
   },
+  "socket_list": [
+   "Internal"
+  ],
   "sockets": {
    "Internal": 1
   },
@@ -9061,6 +9078,9 @@ window.DESYNCED_DATA = [
    "anomaly": 1,
    "storage": 2
   },
+  "socket_list": [
+   "Internal"
+  ],
   "sockets": {
    "Internal": 1
   },
@@ -9120,6 +9140,10 @@ window.DESYNCED_DATA = [
    "anomaly": 1,
    "storage": 3
   },
+  "socket_list": [
+   "Internal",
+   "Internal"
+  ],
   "sockets": {
    "Internal": 2
   },
@@ -9176,6 +9200,9 @@ window.DESYNCED_DATA = [
    "garage": 5,
    "storage": 12
   },
+  "socket_list": [
+   "Internal"
+  ],
   "sockets": {
    "Internal": 1
   },
@@ -9232,6 +9259,9 @@ window.DESYNCED_DATA = [
    "anomaly": 1,
    "storage": 2
   },
+  "socket_list": [
+   "Internal"
+  ],
   "sockets": {
    "Internal": 1
   },
@@ -9286,6 +9316,9 @@ window.DESYNCED_DATA = [
   "slots": {
    "storage": 8
   },
+  "socket_list": [
+   "Internal"
+  ],
   "sockets": {
    "Internal": 1
   },
@@ -9364,6 +9397,9 @@ window.DESYNCED_DATA = [
   "slots": {
    "storage": 1
   },
+  "socket_list": [
+   "Internal"
+  ],
   "sockets": {
    "Internal": 1
   },
@@ -9415,6 +9451,11 @@ window.DESYNCED_DATA = [
    "storage": 8,
    "virus": 3
   },
+  "socket_list": [
+   "Internal",
+   "Internal",
+   "Internal"
+  ],
   "sockets": {
    "Internal": 3
   },
@@ -9469,6 +9510,9 @@ window.DESYNCED_DATA = [
    "anomaly": 2,
    "storage": 4
   },
+  "socket_list": [
+   "Internal"
+  ],
   "sockets": {
    "Internal": 1
   },
@@ -9575,6 +9619,11 @@ window.DESYNCED_DATA = [
   "slots": {
    "storage": 1
   },
+  "socket_list": [
+   "Large",
+   "Internal",
+   "Internal"
+  ],
   "sockets": {
    "Internal": 2,
    "Large": 1
@@ -9615,6 +9664,11 @@ window.DESYNCED_DATA = [
   "slots": {
    "storage": 2
   },
+  "socket_list": [
+   "Medium",
+   "Internal",
+   "Internal"
+  ],
   "sockets": {
    "Internal": 2,
    "Medium": 1
@@ -9655,6 +9709,11 @@ window.DESYNCED_DATA = [
   "slots": {
    "storage": 4
   },
+  "socket_list": [
+   "Small",
+   "Internal",
+   "Internal"
+  ],
   "sockets": {
    "Internal": 2,
    "Small": 1
@@ -9696,6 +9755,12 @@ window.DESYNCED_DATA = [
   "slots": {
    "storage": 2
   },
+  "socket_list": [
+   "Small",
+   "Small",
+   "Internal",
+   "Internal"
+  ],
   "sockets": {
    "Internal": 2,
    "Small": 2
@@ -9737,6 +9802,11 @@ window.DESYNCED_DATA = [
   "slots": {
    "storage": 24
   },
+  "socket_list": [
+   "Medium",
+   "Internal",
+   "Internal"
+  ],
   "sockets": {
    "Internal": 2,
    "Medium": 1
@@ -9782,6 +9852,12 @@ window.DESYNCED_DATA = [
   "slots": {
    "storage": 4
   },
+  "socket_list": [
+   "Medium",
+   "Internal",
+   "Internal",
+   "Internal"
+  ],
   "sockets": {
    "Internal": 3,
    "Medium": 1
@@ -9824,6 +9900,12 @@ window.DESYNCED_DATA = [
   "slots": {
    "storage": 4
   },
+  "socket_list": [
+   "Medium",
+   "Large",
+   "Internal",
+   "Internal"
+  ],
   "sockets": {
    "Internal": 2,
    "Large": 1,
@@ -9866,6 +9948,12 @@ window.DESYNCED_DATA = [
   "slots": {
    "storage": 4
   },
+  "socket_list": [
+   "Medium",
+   "Small",
+   "Internal",
+   "Internal"
+  ],
   "sockets": {
    "Internal": 2,
    "Medium": 1,
@@ -9907,6 +9995,14 @@ window.DESYNCED_DATA = [
   "slots": {
    "storage": 4
   },
+  "socket_list": [
+   "Medium",
+   "Medium",
+   "Internal",
+   "Internal",
+   "Internal",
+   "Internal"
+  ],
   "sockets": {
    "Internal": 4,
    "Medium": 2
@@ -9947,6 +10043,14 @@ window.DESYNCED_DATA = [
   "slots": {
    "storage": 8
   },
+  "socket_list": [
+   "Medium",
+   "Medium",
+   "Internal",
+   "Internal",
+   "Internal",
+   "Internal"
+  ],
   "sockets": {
    "Internal": 4,
    "Medium": 2
@@ -9991,6 +10095,13 @@ window.DESYNCED_DATA = [
   "slots": {
    "storage": 8
   },
+  "socket_list": [
+   "Medium",
+   "Small",
+   "Small",
+   "Internal",
+   "Internal"
+  ],
   "sockets": {
    "Internal": 2,
    "Medium": 1,
@@ -10037,6 +10148,15 @@ window.DESYNCED_DATA = [
   "slots": {
    "storage": 12
   },
+  "socket_list": [
+   "Medium",
+   "Small",
+   "Small",
+   "Small",
+   "Internal",
+   "Internal",
+   "Internal"
+  ],
   "sockets": {
    "Internal": 3,
    "Medium": 1,
@@ -10082,6 +10202,12 @@ window.DESYNCED_DATA = [
   "slots": {
    "storage": 8
   },
+  "socket_list": [
+   "Medium",
+   "Medium",
+   "Internal",
+   "Internal"
+  ],
   "sockets": {
    "Internal": 2,
    "Medium": 2
@@ -10123,6 +10249,14 @@ window.DESYNCED_DATA = [
   "slots": {
    "storage": 12
   },
+  "socket_list": [
+   "Medium",
+   "Medium",
+   "Large",
+   "Internal",
+   "Internal",
+   "Internal"
+  ],
   "sockets": {
    "Internal": 3,
    "Large": 1,
@@ -10169,6 +10303,14 @@ window.DESYNCED_DATA = [
   "slots": {
    "storage": 16
   },
+  "socket_list": [
+   "Large",
+   "Medium",
+   "Medium",
+   "Internal",
+   "Internal",
+   "Internal"
+  ],
   "sockets": {
    "Internal": 3,
    "Large": 1,
@@ -10215,6 +10357,14 @@ window.DESYNCED_DATA = [
   "slots": {
    "storage": 12
   },
+  "socket_list": [
+   "Large",
+   "Medium",
+   "Medium",
+   "Internal",
+   "Internal",
+   "Internal"
+  ],
   "sockets": {
    "Internal": 3,
    "Large": 1,
@@ -10260,6 +10410,14 @@ window.DESYNCED_DATA = [
   "slots": {
    "storage": 6
   },
+  "socket_list": [
+   "Medium",
+   "Medium",
+   "Medium",
+   "Internal",
+   "Internal",
+   "Internal"
+  ],
   "sockets": {
    "Internal": 3,
    "Medium": 3
@@ -10308,6 +10466,15 @@ window.DESYNCED_DATA = [
   "slots": {
    "storage": 8
   },
+  "socket_list": [
+   "Medium",
+   "Medium",
+   "Small",
+   "Small",
+   "Internal",
+   "Internal",
+   "Internal"
+  ],
   "sockets": {
    "Internal": 3,
    "Medium": 2,
@@ -10354,6 +10521,16 @@ window.DESYNCED_DATA = [
   "slots": {
    "storage": 12
   },
+  "socket_list": [
+   "Medium",
+   "Medium",
+   "Medium",
+   "Large",
+   "Internal",
+   "Internal",
+   "Internal",
+   "Internal"
+  ],
   "sockets": {
    "Internal": 4,
    "Large": 1,
@@ -10406,6 +10583,9 @@ window.DESYNCED_DATA = [
   "slots": {
    "storage": 2
   },
+  "socket_list": [
+   "Internal"
+  ],
   "sockets": {
    "Internal": 1
   },
@@ -10450,6 +10630,9 @@ window.DESYNCED_DATA = [
   "slots": {
    "storage": 2
   },
+  "socket_list": [
+   "Internal"
+  ],
   "sockets": {
    "Internal": 1
   },
@@ -10510,6 +10693,12 @@ window.DESYNCED_DATA = [
   "slots": {
    "storage": 8
   },
+  "socket_list": [
+   "Medium",
+   "Medium",
+   "Internal",
+   "Internal"
+  ],
   "sockets": {
    "Internal": 2,
    "Medium": 2
@@ -10567,6 +10756,10 @@ window.DESYNCED_DATA = [
   "slots": {
    "storage": 16
   },
+  "socket_list": [
+   "Internal",
+   "Internal"
+  ],
   "sockets": {
    "Internal": 2
   },
@@ -10614,6 +10807,9 @@ window.DESYNCED_DATA = [
    "anomaly": 1,
    "storage": 3
   },
+  "socket_list": [
+   "Internal"
+  ],
   "sockets": {
    "Internal": 1
   },
@@ -10664,6 +10860,11 @@ window.DESYNCED_DATA = [
   "slots": {
    "storage": 2
   },
+  "socket_list": [
+   "Medium",
+   "Internal",
+   "Internal"
+  ],
   "sockets": {
    "Internal": 2,
    "Medium": 1
@@ -10721,6 +10922,11 @@ window.DESYNCED_DATA = [
   "slots": {
    "storage": 2
   },
+  "socket_list": [
+   "Small",
+   "Internal",
+   "Internal"
+  ],
   "sockets": {
    "Internal": 2,
    "Small": 1
@@ -10772,6 +10978,10 @@ window.DESYNCED_DATA = [
   "slots": {
    "storage": 1
   },
+  "socket_list": [
+   "Medium",
+   "Internal"
+  ],
   "sockets": {
    "Internal": 1,
    "Medium": 1
@@ -10825,6 +11035,10 @@ window.DESYNCED_DATA = [
   "slots": {
    "storage": 1
   },
+  "socket_list": [
+   "Internal",
+   "Internal"
+  ],
   "sockets": {
    "Internal": 2
   },
@@ -10889,6 +11103,9 @@ window.DESYNCED_DATA = [
    "anomaly": 2,
    "storage": 5
   },
+  "socket_list": [
+   "Internal"
+  ],
   "sockets": {
    "Internal": 1
   },
@@ -11005,6 +11222,13 @@ window.DESYNCED_DATA = [
   "slots": {
    "storage": 2
   },
+  "socket_list": [
+   "Small",
+   "Internal",
+   "Internal",
+   "Internal",
+   "Internal"
+  ],
   "sockets": {
    "Internal": 4,
    "Small": 1
@@ -11066,6 +11290,10 @@ window.DESYNCED_DATA = [
   "slots": {
    "storage": 8
   },
+  "socket_list": [
+   "Internal",
+   "Internal"
+  ],
   "sockets": {
    "Internal": 2
   },
@@ -11118,6 +11346,9 @@ window.DESYNCED_DATA = [
   "slots": {
    "storage": 2
   },
+  "socket_list": [
+   "Internal"
+  ],
   "sockets": {
    "Internal": 1
   },
@@ -11174,6 +11405,9 @@ window.DESYNCED_DATA = [
    "anomaly": 2,
    "storage": 5
   },
+  "socket_list": [
+   "Internal"
+  ],
   "sockets": {
    "Internal": 1
   },
@@ -11322,6 +11556,12 @@ window.DESYNCED_DATA = [
   "slots": {
    "storage": 8
   },
+  "socket_list": [
+   "Internal",
+   "Internal",
+   "Internal",
+   "Internal"
+  ],
   "sockets": {
    "Internal": 4
   },
@@ -11377,6 +11617,10 @@ window.DESYNCED_DATA = [
   "slots": {
    "storage": 4
   },
+  "socket_list": [
+   "Internal",
+   "Internal"
+  ],
   "sockets": {
    "Internal": 2
   },
@@ -11452,6 +11696,10 @@ window.DESYNCED_DATA = [
   "slots": {
    "storage": 1
   },
+  "socket_list": [
+   "Internal",
+   "Internal"
+  ],
   "sockets": {
    "Internal": 2
   },
@@ -11535,6 +11783,12 @@ window.DESYNCED_DATA = [
   "slots": {
    "storage": 4
   },
+  "socket_list": [
+   "Medium",
+   "Internal",
+   "Internal",
+   "Internal"
+  ],
   "sockets": {
    "Internal": 3,
    "Medium": 1
@@ -11595,6 +11849,10 @@ window.DESYNCED_DATA = [
    "anomaly": 3,
    "storage": 8
   },
+  "socket_list": [
+   "Internal",
+   "Internal"
+  ],
   "sockets": {
    "Internal": 2
   },
@@ -11647,6 +11905,10 @@ window.DESYNCED_DATA = [
   "slots": {
    "storage": 2
   },
+  "socket_list": [
+   "Medium",
+   "Internal"
+  ],
   "sockets": {
    "Internal": 1,
    "Medium": 1
@@ -11697,6 +11959,9 @@ window.DESYNCED_DATA = [
    "anomaly": 1,
    "storage": 2
   },
+  "socket_list": [
+   "Internal"
+  ],
   "sockets": {
    "Internal": 1
   },
@@ -11784,6 +12049,13 @@ window.DESYNCED_DATA = [
   "slots": {
    "storage": 4
   },
+  "socket_list": [
+   "Medium",
+   "Small",
+   "Internal",
+   "Internal",
+   "Internal"
+  ],
   "sockets": {
    "Internal": 3,
    "Medium": 1,
@@ -11918,6 +12190,10 @@ window.DESYNCED_DATA = [
   "slots": {
    "storage": 2
   },
+  "socket_list": [
+   "Medium",
+   "Internal"
+  ],
   "sockets": {
    "Internal": 1,
    "Medium": 1
@@ -11975,6 +12251,11 @@ window.DESYNCED_DATA = [
    "anomaly": 1,
    "storage": 2
   },
+  "socket_list": [
+   "Small",
+   "Internal",
+   "Internal"
+  ],
   "sockets": {
    "Internal": 2,
    "Small": 1
@@ -12032,6 +12313,10 @@ window.DESYNCED_DATA = [
    "anomaly": 1,
    "storage": 3
   },
+  "socket_list": [
+   "Internal",
+   "Internal"
+  ],
   "sockets": {
    "Internal": 2
   },
@@ -12091,6 +12376,10 @@ window.DESYNCED_DATA = [
   "slots": {
    "storage": 2
   },
+  "socket_list": [
+   "Internal",
+   "Internal"
+  ],
   "sockets": {
    "Internal": 2
   },
@@ -12150,6 +12439,10 @@ window.DESYNCED_DATA = [
   "slots": {
    "storage": 8
   },
+  "socket_list": [
+   "Internal",
+   "Internal"
+  ],
   "sockets": {
    "Internal": 2
   },
@@ -12205,6 +12498,11 @@ window.DESYNCED_DATA = [
   "slots": {
    "storage": 2
   },
+  "socket_list": [
+   "Internal",
+   "Internal",
+   "Internal"
+  ],
   "sockets": {
    "Internal": 3
   },
@@ -12256,6 +12554,9 @@ window.DESYNCED_DATA = [
    "storage": 8,
    "virus": 10
   },
+  "socket_list": [
+   "Internal"
+  ],
   "sockets": {
    "Internal": 1
   },
@@ -12301,6 +12602,11 @@ window.DESYNCED_DATA = [
   "slots": {
    "storage": 2
   },
+  "socket_list": [
+   "Large",
+   "Internal",
+   "Internal"
+  ],
   "sockets": {
    "Internal": 2,
    "Large": 1
@@ -12360,6 +12666,10 @@ window.DESYNCED_DATA = [
   "slots": {
    "storage": 2
   },
+  "socket_list": [
+   "Small",
+   "Internal"
+  ],
   "sockets": {
    "Internal": 1,
    "Small": 1
@@ -12451,6 +12761,10 @@ window.DESYNCED_DATA = [
   "slots": {
    "storage": 1
   },
+  "socket_list": [
+   "Internal",
+   "Internal"
+  ],
   "sockets": {
    "Internal": 2
   },
@@ -12504,6 +12818,13 @@ window.DESYNCED_DATA = [
   "slots": {
    "storage": 4
   },
+  "socket_list": [
+   "Medium",
+   "Internal",
+   "Internal",
+   "Internal",
+   "Internal"
+  ],
   "sockets": {
    "Internal": 4,
    "Medium": 1
@@ -12565,6 +12886,10 @@ window.DESYNCED_DATA = [
   "slots": {
    "storage": 1
   },
+  "socket_list": [
+   "Internal",
+   "Internal"
+  ],
   "sockets": {
    "Internal": 2
   },
@@ -12627,6 +12952,9 @@ window.DESYNCED_DATA = [
   "slots": {
    "storage": 3
   },
+  "socket_list": [
+   "Internal"
+  ],
   "sockets": {
    "Internal": 1
   },
@@ -12691,6 +13019,9 @@ window.DESYNCED_DATA = [
    "anomaly": 1,
    "storage": 6
   },
+  "socket_list": [
+   "Internal"
+  ],
   "sockets": {
    "Internal": 1
   },
@@ -12740,6 +13071,10 @@ window.DESYNCED_DATA = [
   "slots": {
    "storage": 1
   },
+  "socket_list": [
+   "Internal",
+   "Internal"
+  ],
   "sockets": {
    "Internal": 2
   },
@@ -12797,6 +13132,13 @@ window.DESYNCED_DATA = [
    "anomaly": 2,
    "storage": 4
   },
+  "socket_list": [
+   "Small",
+   "Internal",
+   "Internal",
+   "Internal",
+   "Internal"
+  ],
   "sockets": {
    "Internal": 4,
    "Small": 1
@@ -12863,6 +13205,13 @@ window.DESYNCED_DATA = [
    "anomaly": 2,
    "storage": 4
   },
+  "socket_list": [
+   "Small",
+   "Internal",
+   "Internal",
+   "Internal",
+   "Internal"
+  ],
   "sockets": {
    "Internal": 4,
    "Small": 1
@@ -12928,6 +13277,10 @@ window.DESYNCED_DATA = [
    "storage": 4,
    "virus": 4
   },
+  "socket_list": [
+   "Internal",
+   "Internal"
+  ],
   "sockets": {
    "Internal": 2
   },
@@ -12977,6 +13330,9 @@ window.DESYNCED_DATA = [
    "anomaly": 1,
    "storage": 5
   },
+  "socket_list": [
+   "Internal"
+  ],
   "sockets": {
    "Internal": 1
   },
@@ -13077,6 +13433,9 @@ window.DESYNCED_DATA = [
    "anomaly": 1,
    "storage": 4
   },
+  "socket_list": [
+   "Internal"
+  ],
   "sockets": {
    "Internal": 1
   },
@@ -13125,6 +13484,9 @@ window.DESYNCED_DATA = [
    "anomaly": 1,
    "storage": 2
   },
+  "socket_list": [
+   "Internal"
+  ],
   "sockets": {
    "Internal": 1
   },
@@ -13181,6 +13543,10 @@ window.DESYNCED_DATA = [
    "anomaly": 1,
    "storage": 2
   },
+  "socket_list": [
+   "Medium",
+   "Internal"
+  ],
   "sockets": {
    "Internal": 1,
    "Medium": 1
@@ -13236,6 +13602,10 @@ window.DESYNCED_DATA = [
    "storage": 4,
    "virus": 2
   },
+  "socket_list": [
+   "Internal",
+   "Internal"
+  ],
   "sockets": {
    "Internal": 2
   },
@@ -13339,6 +13709,9 @@ window.DESYNCED_DATA = [
    "anomaly": 2,
    "storage": 4
   },
+  "socket_list": [
+   "Internal"
+  ],
   "sockets": {
    "Internal": 1
   },
@@ -13410,6 +13783,9 @@ window.DESYNCED_DATA = [
   "slots": {
    "storage": 4
   },
+  "socket_list": [
+   "Internal"
+  ],
   "sockets": {
    "Internal": 1
   },
@@ -13491,6 +13867,9 @@ window.DESYNCED_DATA = [
    "anomaly": 2,
    "storage": 4
   },
+  "socket_list": [
+   "Internal"
+  ],
   "sockets": {
    "Internal": 1
   },
@@ -13539,6 +13918,10 @@ window.DESYNCED_DATA = [
   "slots": {
    "storage": 8
   },
+  "socket_list": [
+   "Internal",
+   "Internal"
+  ],
   "sockets": {
    "Internal": 2
   },
@@ -13591,6 +13974,12 @@ window.DESYNCED_DATA = [
   "slots": {
    "storage": 4
   },
+  "socket_list": [
+   "Internal",
+   "Internal",
+   "Internal",
+   "Internal"
+  ],
   "sockets": {
    "Internal": 4
   },
@@ -13667,6 +14056,10 @@ window.DESYNCED_DATA = [
   "slots": {
    "storage": 8
   },
+  "socket_list": [
+   "Internal",
+   "Internal"
+  ],
   "sockets": {
    "Internal": 2
   },
@@ -13719,6 +14112,9 @@ window.DESYNCED_DATA = [
    "garage": 2,
    "storage": 5
   },
+  "socket_list": [
+   "Internal"
+  ],
   "sockets": {
    "Internal": 1
   },
@@ -13765,6 +14161,11 @@ window.DESYNCED_DATA = [
   "slots": {
    "storage": 8
   },
+  "socket_list": [
+   "Large",
+   "Internal",
+   "Internal"
+  ],
   "sockets": {
    "Internal": 2,
    "Large": 1
@@ -13824,6 +14225,12 @@ window.DESYNCED_DATA = [
   "slots": {
    "storage": 5
   },
+  "socket_list": [
+   "Internal",
+   "Internal",
+   "Internal",
+   "Internal"
+  ],
   "sockets": {
    "Internal": 4
   },
@@ -13935,6 +14342,11 @@ window.DESYNCED_DATA = [
   "slots": {
    "storage": 5
   },
+  "socket_list": [
+   "Small",
+   "Internal",
+   "Internal"
+  ],
   "sockets": {
    "Internal": 2,
    "Small": 1
@@ -13981,6 +14393,10 @@ window.DESYNCED_DATA = [
   "slots": {
    "storage": 1
   },
+  "socket_list": [
+   "Internal",
+   "Internal"
+  ],
   "sockets": {
    "Internal": 2
   },
@@ -14029,6 +14445,10 @@ window.DESYNCED_DATA = [
   "slots": {
    "storage": 8
   },
+  "socket_list": [
+   "Internal",
+   "Internal"
+  ],
   "sockets": {
    "Internal": 2
   },
@@ -14080,6 +14500,12 @@ window.DESYNCED_DATA = [
   "slots": {
    "storage": 4
   },
+  "socket_list": [
+   "Small",
+   "Internal",
+   "Internal",
+   "Internal"
+  ],
   "sockets": {
    "Internal": 3,
    "Small": 1
@@ -14128,6 +14554,10 @@ window.DESYNCED_DATA = [
   "slots": {
    "storage": 1
   },
+  "socket_list": [
+   "Internal",
+   "Internal"
+  ],
   "sockets": {
    "Internal": 2
   },
@@ -14180,6 +14610,9 @@ window.DESYNCED_DATA = [
    "anomaly": 1,
    "storage": 1
   },
+  "socket_list": [
+   "Internal"
+  ],
   "sockets": {
    "Internal": 1
   },
@@ -14231,6 +14664,9 @@ window.DESYNCED_DATA = [
    "anomaly": 1,
    "storage": 2
   },
+  "socket_list": [
+   "Internal"
+  ],
   "sockets": {
    "Internal": 1
   },
@@ -14275,6 +14711,10 @@ window.DESYNCED_DATA = [
   "slots": {
    "storage": 1
   },
+  "socket_list": [
+   "Internal",
+   "Internal"
+  ],
   "sockets": {
    "Internal": 2
   },
@@ -14322,6 +14762,9 @@ window.DESYNCED_DATA = [
   "slots": {
    "storage": 3
   },
+  "socket_list": [
+   "Internal"
+  ],
   "sockets": {
    "Internal": 1
   },
@@ -14377,6 +14820,9 @@ window.DESYNCED_DATA = [
   "slots": {
    "storage": 1
   },
+  "socket_list": [
+   "Internal"
+  ],
   "sockets": {
    "Internal": 1
   },
@@ -14436,6 +14882,10 @@ window.DESYNCED_DATA = [
    "anomaly": 1,
    "storage": 2
   },
+  "socket_list": [
+   "Small",
+   "Internal"
+  ],
   "sockets": {
    "Internal": 1,
    "Small": 1
@@ -14491,6 +14941,11 @@ window.DESYNCED_DATA = [
   "slots": {
    "storage": 3
   },
+  "socket_list": [
+   "Small",
+   "Internal",
+   "Internal"
+  ],
   "sockets": {
    "Internal": 2,
    "Small": 1
@@ -14537,6 +14992,9 @@ window.DESYNCED_DATA = [
    "anomaly": 4,
    "storage": 6
   },
+  "socket_list": [
+   "Internal"
+  ],
   "sockets": {
    "Internal": 1
   },
@@ -14584,6 +15042,10 @@ window.DESYNCED_DATA = [
   "slots": {
    "storage": 16
   },
+  "socket_list": [
+   "Internal",
+   "Internal"
+  ],
   "sockets": {
    "Internal": 2
   },
@@ -14628,6 +15090,10 @@ window.DESYNCED_DATA = [
   "slots": {
    "storage": 16
   },
+  "socket_list": [
+   "Internal",
+   "Internal"
+  ],
   "sockets": {
    "Internal": 2
   },
@@ -14667,6 +15133,10 @@ window.DESYNCED_DATA = [
   "slots": {
    "storage": 24
   },
+  "socket_list": [
+   "Internal",
+   "Internal"
+  ],
   "sockets": {
    "Internal": 2
   },
@@ -14706,6 +15176,10 @@ window.DESYNCED_DATA = [
   "slots": {
    "storage": 8
   },
+  "socket_list": [
+   "Internal",
+   "Internal"
+  ],
   "sockets": {
    "Internal": 2
   },
@@ -14752,6 +15226,9 @@ window.DESYNCED_DATA = [
    "anomaly": 4,
    "storage": 14
   },
+  "socket_list": [
+   "Internal"
+  ],
   "sockets": {
    "Internal": 1
   },
@@ -14800,6 +15277,13 @@ window.DESYNCED_DATA = [
    "storage": 5,
    "virus": 1
   },
+  "socket_list": [
+   "Large",
+   "Internal",
+   "Internal",
+   "Internal",
+   "Internal"
+  ],
   "sockets": {
    "Internal": 4,
    "Large": 1
@@ -14847,6 +15331,10 @@ window.DESYNCED_DATA = [
   "slots": {
    "storage": 2
   },
+  "socket_list": [
+   "Medium",
+   "Internal"
+  ],
   "sockets": {
    "Internal": 1,
    "Medium": 1
@@ -14907,6 +15395,9 @@ window.DESYNCED_DATA = [
    "anomaly": 1,
    "storage": 6
   },
+  "socket_list": [
+   "Internal"
+  ],
   "sockets": {
    "Internal": 1
   },
@@ -14957,6 +15448,10 @@ window.DESYNCED_DATA = [
   "slots": {
    "storage": 1
   },
+  "socket_list": [
+   "Internal",
+   "Internal"
+  ],
   "sockets": {
    "Internal": 2
   },
@@ -15018,6 +15513,11 @@ window.DESYNCED_DATA = [
   "slots": {
    "storage": 12
   },
+  "socket_list": [
+   "Internal",
+   "Internal",
+   "Internal"
+  ],
   "sockets": {
    "Internal": 3
   },
@@ -15076,6 +15576,10 @@ window.DESYNCED_DATA = [
   "slots": {
    "storage": 1
   },
+  "socket_list": [
+   "Internal",
+   "Internal"
+  ],
   "sockets": {
    "Internal": 2
   },
@@ -15117,6 +15621,10 @@ window.DESYNCED_DATA = [
   "slots": {
    "storage": 1
   },
+  "socket_list": [
+   "Internal",
+   "Internal"
+  ],
   "sockets": {
    "Internal": 2
   },
@@ -15167,6 +15675,12 @@ window.DESYNCED_DATA = [
   "slots": {
    "storage": 4
   },
+  "socket_list": [
+   "Small",
+   "Small",
+   "Internal",
+   "Internal"
+  ],
   "sockets": {
    "Internal": 2,
    "Small": 2
@@ -15224,6 +15738,10 @@ window.DESYNCED_DATA = [
   "slots": {
    "storage": 8
   },
+  "socket_list": [
+   "Internal",
+   "Internal"
+  ],
   "sockets": {
    "Internal": 2
   },
@@ -15331,6 +15849,9 @@ window.DESYNCED_DATA = [
   "slots": {
    "storage": 64
   },
+  "socket_list": [
+   "Internal"
+  ],
   "sockets": {
    "Internal": 1
   },
@@ -15381,6 +15902,10 @@ window.DESYNCED_DATA = [
   "slots": {
    "storage": 1
   },
+  "socket_list": [
+   "Internal",
+   "Internal"
+  ],
   "sockets": {
    "Internal": 2
   },
@@ -15465,6 +15990,11 @@ window.DESYNCED_DATA = [
   "slots": {
    "storage": 1
   },
+  "socket_list": [
+   "Small",
+   "Internal",
+   "Internal"
+  ],
   "sockets": {
    "Internal": 2,
    "Small": 1
