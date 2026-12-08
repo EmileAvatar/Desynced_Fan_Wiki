@@ -13,6 +13,9 @@
 
 A single-page reference for Desynced research and production chains:
 
+- **Blueprints** (top-right tab): blueprints to copy into the game, in **Layouts** (multi-building blueprints), **Bots** and **Buildings**. Each lists premade blueprints (community ones credited to their authors) and the ones saved in your browser.
+  - A layout shows the author's picture, a top-down grid of every building (what it makes, locked slots, recurring requests, channels, and optionally where each building sends its output), what it costs to build, and the blueprint string to copy.
+  - **Import from game** takes any blueprint string, including layouts. **Export my blueprints** / **Import file** save everything to a file and load it on another PC.
 - **Behaviours** (top-right tab): a reference for the visual-programming nodes, all 171 in the game's 14 categories. Each node shows its inputs, outputs and exec paths, the game's explanation, and, where available, an example program to copy and paste in-game. It also lists the 10 example programs that ship with the game.
 - **Production** (top-right tab): a production planner. Pick a bot, building, component or material per faction, set a quantity and choose a component for each socket. It shows the raw resources for the whole build, the machines and time, and one box per item to craft, step by step down to a "Final · put together" section. Loadouts can be named and saved in your browser (local storage only) and reopened from the **Loadouts** page.
   - **Copy to game:** each bot or building loadout gives a blueprint string (`DSB…`) with its name, frame and components. In the game, open the Library and press **Paste Item**.
@@ -42,6 +45,8 @@ Open `index.html` in a browser. There's no server or build step, and it works of
 index.html          the whole site (HTML, CSS and JS in one file)
 assets/data.js      generated game data: items, recipes, research tree
 assets/icons/       generated icons copied from the game files
+assets/blueprints.js  premade blueprints (hand-written; community ones with credit)
+assets/community/   pictures from community blueprints (by their authors, used with permission)
 tools/export_data.py  regenerates assets/ from your own copy of the game
 ```
 
@@ -76,6 +81,7 @@ Notes:
 
 - **Data extraction:** [Desynced-Wiki-Scripts](https://github.com/Mazorlion/Desynced-Wiki-Scripts) by [Mazorlion](https://github.com/Mazorlion) (MIT License, © 2023 Mazorlion). These are the scripts used to export game data for the Desynced community wiki. Our exporter uses its Lua loader to read the game's data files. See [NOTICE](NOTICE).
 - **Blueprint string format:** from Stage Games' share-string decoder [dsconvert.js](https://github.com/ribrdb/DesyncedJavaScriptUtils) (MIT License, © 2023 Stage Games Inc.). The encoder and decoder in `index.html` were written for this site following that format and checked against strings copied from the game. See [NOTICE](NOTICE).
+- **Community blueprints:** shared with their authors' permission, credited on each blueprint. "Starter Factory: Metal Bar and Metal Plate" (blueprint and screenshot) by **STM**, Desynced Discord #blueprint-share. See [NOTICE](NOTICE).
 - **Project:** EmileAvatar.
 
 ## AI disclosure

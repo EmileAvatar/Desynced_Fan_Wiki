@@ -8859,6 +8859,10 @@ window.DESYNCED_DATA = [
   ],
   "techs": [
    "t_satellites"
+  ],
+  "tile_size": [
+   3,
+   2
   ]
  },
  {
@@ -9045,6 +9049,10 @@ window.DESYNCED_DATA = [
   "techs": [
    "t_alien_command2",
    "t_alien_faction_npc"
+  ],
+  "tile_size": [
+   2,
+   2
   ]
  },
  {
@@ -9339,6 +9347,10 @@ window.DESYNCED_DATA = [
   "techs": [
    "t_human_defense1",
    "t_human_faction_npc"
+  ],
+  "tile_size": [
+   2,
+   2
   ]
  },
  {
@@ -9476,6 +9488,10 @@ window.DESYNCED_DATA = [
   "techs": [
    "t_human_comm2",
    "t_human_faction_npc"
+  ],
+  "tile_size": [
+   5,
+   5
   ]
  },
  {
@@ -9827,6 +9843,10 @@ window.DESYNCED_DATA = [
   ],
   "techs": [
    "t_storage3"
+  ],
+  "tile_size": [
+   1,
+   2
   ]
  },
  {
@@ -9875,6 +9895,10 @@ window.DESYNCED_DATA = [
   "techs": [
    "t_robot_tech_basic",
    "t_robots_ai"
+  ],
+  "tile_size": [
+   1,
+   2
   ]
  },
  {
@@ -9923,6 +9947,10 @@ window.DESYNCED_DATA = [
   ],
   "techs": [
    "t_structures4"
+  ],
+  "tile_size": [
+   1,
+   2
   ]
  },
  {
@@ -9971,6 +9999,10 @@ window.DESYNCED_DATA = [
   ],
   "techs": [
    "t_structures1"
+  ],
+  "tile_size": [
+   1,
+   2
   ]
  },
  {
@@ -10019,6 +10051,10 @@ window.DESYNCED_DATA = [
   ],
   "techs": [
    "t_robotics10"
+  ],
+  "tile_size": [
+   1,
+   2
   ]
  },
  {
@@ -10071,6 +10107,10 @@ window.DESYNCED_DATA = [
   ],
   "techs": [
    "t_structures2"
+  ],
+  "tile_size": [
+   1,
+   2
   ]
  },
  {
@@ -10123,6 +10163,10 @@ window.DESYNCED_DATA = [
   ],
   "techs": [
    "t_structures2"
+  ],
+  "tile_size": [
+   1,
+   2
   ]
  },
  {
@@ -10178,6 +10222,10 @@ window.DESYNCED_DATA = [
   ],
   "techs": [
    "t_structures5"
+  ],
+  "tile_size": [
+   2,
+   2
   ]
  },
  {
@@ -10224,6 +10272,10 @@ window.DESYNCED_DATA = [
   ],
   "techs": [
    "t_robotics0"
+  ],
+  "tile_size": [
+   2,
+   2
   ]
  },
  {
@@ -10278,6 +10330,10 @@ window.DESYNCED_DATA = [
   ],
   "techs": [
    "t_structures4"
+  ],
+  "tile_size": [
+   2,
+   2
   ]
  },
  {
@@ -10332,6 +10388,10 @@ window.DESYNCED_DATA = [
   ],
   "techs": [
    "t_robotics3"
+  ],
+  "tile_size": [
+   2,
+   2
   ]
  },
  {
@@ -10386,6 +10446,10 @@ window.DESYNCED_DATA = [
   ],
   "techs": [
    "t_structures5"
+  ],
+  "tile_size": [
+   2,
+   2
   ]
  },
  {
@@ -10438,6 +10502,10 @@ window.DESYNCED_DATA = [
   ],
   "techs": [
    "t_structures4"
+  ],
+  "tile_size": [
+   2,
+   2
   ]
  },
  {
@@ -10492,6 +10560,10 @@ window.DESYNCED_DATA = [
   ],
   "techs": [
    "t_structures4"
+  ],
+  "tile_size": [
+   2,
+   3
   ]
  },
  {
@@ -10552,6 +10624,10 @@ window.DESYNCED_DATA = [
   ],
   "techs": [
    "t_robotics3"
+  ],
+  "tile_size": [
+   3,
+   2
   ]
  },
  {
@@ -10603,6 +10679,10 @@ window.DESYNCED_DATA = [
    "t_human_defense1",
    "t_human_faction_npc",
    "t_human_tech_basic"
+  ],
+  "tile_size": [
+   2,
+   2
   ]
  },
  {
@@ -10776,6 +10856,10 @@ window.DESYNCED_DATA = [
   "techs": [
    "t_human_faction_npc",
    "t_human_industry3"
+  ],
+  "tile_size": [
+   5,
+   4
   ]
  },
  {
@@ -10830,6 +10914,10 @@ window.DESYNCED_DATA = [
   "techs": [
    "t_alien_command3",
    "t_alien_faction_npc"
+  ],
+  "tile_size": [
+   2,
+   2
   ]
  },
  {
@@ -11314,6 +11402,10 @@ window.DESYNCED_DATA = [
   "techs": [
    "t_human_faction_npc",
    "t_human_industry2"
+  ],
+  "tile_size": [
+   3,
+   3
   ]
  },
  {
@@ -11424,6 +11516,10 @@ window.DESYNCED_DATA = [
   "techs": [
    "t_alien_extractor",
    "t_alien_faction_npc"
+  ],
+  "tile_size": [
+   3,
+   3
   ]
  },
  {
@@ -11636,6 +11732,10 @@ window.DESYNCED_DATA = [
   ],
   "techs": [
    "t_fusion_generator"
+  ],
+  "tile_size": [
+   5,
+   5
   ]
  },
  {
@@ -11873,6 +11973,10 @@ window.DESYNCED_DATA = [
   "techs": [
    "t_alien_command3",
    "t_alien_faction_npc"
+  ],
+  "tile_size": [
+   2,
+   2
   ]
  },
  {
@@ -11926,6 +12030,10 @@ window.DESYNCED_DATA = [
   "techs": [
    "t_human_defense2",
    "t_human_faction_npc"
+  ],
+  "tile_size": [
+   3,
+   3
   ]
  },
  {
@@ -12572,6 +12680,10 @@ window.DESYNCED_DATA = [
   ],
   "techs": [
    "t_robots_virus_bug_attacks"
+  ],
+  "tile_size": [
+   3,
+   3
   ]
  },
  {
@@ -13042,6 +13154,10 @@ window.DESYNCED_DATA = [
   "techs": [
    "t_alien_energetics3",
    "t_alien_faction_npc"
+  ],
+  "tile_size": [
+   2,
+   2
   ]
  },
  {
@@ -13301,6 +13417,10 @@ window.DESYNCED_DATA = [
   "techs": [
    "t_human_comm2",
    "t_human_faction_npc"
+  ],
+  "tile_size": [
+   2,
+   2
   ]
  },
  {
@@ -13350,6 +13470,10 @@ window.DESYNCED_DATA = [
    "t_alien_faction_npc",
    "t_alien_feeder",
    "t_alien_tech_basic"
+  ],
+  "tile_size": [
+   2,
+   2
   ]
  },
  {
@@ -13452,6 +13576,10 @@ window.DESYNCED_DATA = [
   "techs": [
    "t_alien_command2",
    "t_alien_faction_npc"
+  ],
+  "tile_size": [
+   3,
+   3
   ]
  },
  {
@@ -13621,6 +13749,10 @@ window.DESYNCED_DATA = [
   ],
   "techs": [
    "t_particle_forge"
+  ],
+  "tile_size": [
+   3,
+   3
   ]
  },
  {
@@ -13728,6 +13860,10 @@ window.DESYNCED_DATA = [
   "techs": [
    "t_alien_faction_npc",
    "t_alien_feeder"
+  ],
+  "tile_size": [
+   2,
+   2
   ]
  },
  {
@@ -13802,6 +13938,10 @@ window.DESYNCED_DATA = [
   "techs": [
    "t_human_defense3",
    "t_human_faction_npc"
+  ],
+  "tile_size": [
+   3,
+   3
   ]
  },
  {
@@ -13995,6 +14135,10 @@ window.DESYNCED_DATA = [
   ],
   "techs": [
    "t_research1"
+  ],
+  "tile_size": [
+   3,
+   3
   ]
  },
  {
@@ -14080,6 +14224,10 @@ window.DESYNCED_DATA = [
   "techs": [
    "t_human_faction_npc",
    "t_human_industry1"
+  ],
+  "tile_size": [
+   2,
+   2
   ]
  },
  {
@@ -14131,6 +14279,10 @@ window.DESYNCED_DATA = [
   "techs": [
    "t_alien_faction_npc",
    "t_alien_production2"
+  ],
+  "tile_size": [
+   2,
+   2
   ]
  },
  {
@@ -14470,6 +14622,10 @@ window.DESYNCED_DATA = [
    "t_human_comm1",
    "t_human_faction_npc",
    "t_human_tech_basic"
+  ],
+  "tile_size": [
+   2,
+   2
   ]
  },
  {
@@ -15011,6 +15167,10 @@ window.DESYNCED_DATA = [
   "techs": [
    "t_alien_faction_npc",
    "t_alien_producer"
+  ],
+  "tile_size": [
+   2,
+   2
   ]
  },
  {
@@ -15066,6 +15226,10 @@ window.DESYNCED_DATA = [
   "techs": [
    "t_human_comm3",
    "t_human_faction_npc"
+  ],
+  "tile_size": [
+   3,
+   3
   ]
  },
  {
@@ -15245,6 +15409,10 @@ window.DESYNCED_DATA = [
   "techs": [
    "t_alien_faction_npc",
    "t_alien_production2"
+  ],
+  "tile_size": [
+   2,
+   2
   ]
  },
  {
@@ -15301,6 +15469,10 @@ window.DESYNCED_DATA = [
   "techs": [
    "t_alien_command2",
    "t_alien_faction_npc"
+  ],
+  "tile_size": [
+   2,
+   2
   ]
  },
  {
@@ -15418,6 +15590,10 @@ window.DESYNCED_DATA = [
   "techs": [
    "t_alien_faction_npc",
    "t_alien_production3"
+  ],
+  "tile_size": [
+   2,
+   2
   ]
  },
  {
@@ -15762,6 +15938,10 @@ window.DESYNCED_DATA = [
   "techs": [
    "t_human_defense2",
    "t_human_faction_npc"
+  ],
+  "tile_size": [
+   2,
+   2
   ]
  },
  {
@@ -15872,6 +16052,10 @@ window.DESYNCED_DATA = [
   "techs": [
    "t_human_faction_npc",
    "t_human_industry1"
+  ],
+  "tile_size": [
+   4,
+   2
   ]
  },
  {
@@ -20928,12 +21112,14 @@ window.DESYNCED_BEHAVIOR = {
    "args": [
     {
      "desc": "Target location, or at currently location if not specified",
+     "extra": true,
      "kind": "in",
      "name": "Coordinate",
      "type": "coord"
     },
     {
      "desc": "Building Rotation (0 to 3) (default 0)",
+     "extra": true,
      "kind": "in",
      "name": "Rotation",
      "type": "posnum"
@@ -20964,6 +21150,7 @@ window.DESYNCED_BEHAVIOR = {
    "icon": "icons/skin__Icons__Special__Commands__Make Order.png",
    "id": "build_registered",
    "name": "Build Registered",
+   "node_ui": true,
    "sample": null,
    "var_args": true
   },
@@ -20984,6 +21171,7 @@ window.DESYNCED_BEHAVIOR = {
    "icon": null,
    "id": "gather_information",
    "name": "Gather Information",
+   "node_ui": false,
    "sample": null,
    "var_args": false
   },
@@ -21010,6 +21198,7 @@ window.DESYNCED_BEHAVIOR = {
    "icon": null,
    "id": "get_registered",
    "name": "Get Registered",
+   "node_ui": false,
    "sample": null,
    "var_args": false
   },
@@ -21036,6 +21225,7 @@ window.DESYNCED_BEHAVIOR = {
    "icon": null,
    "id": "make_carrier",
    "name": "Make Carriers",
+   "node_ui": false,
    "sample": null,
    "var_args": false
   },
@@ -21068,6 +21258,7 @@ window.DESYNCED_BEHAVIOR = {
    "icon": null,
    "id": "make_miner",
    "name": "Make Miners",
+   "node_ui": false,
    "sample": null,
    "var_args": false
   },
@@ -21112,6 +21303,7 @@ window.DESYNCED_BEHAVIOR = {
    "icon": null,
    "id": "make_producer",
    "name": "Make Producer",
+   "node_ui": false,
    "sample": null,
    "var_args": false
   },
@@ -21138,6 +21330,7 @@ window.DESYNCED_BEHAVIOR = {
    "icon": null,
    "id": "make_turret_bots",
    "name": "Make Turret Bots",
+   "node_ui": false,
    "sample": null,
    "var_args": false
   },
@@ -21164,6 +21357,7 @@ window.DESYNCED_BEHAVIOR = {
    "icon": "icons/skin__Icons__Special__Commands__Make Order.png",
    "id": "produce_registered",
    "name": "Produce Registered Unit",
+   "node_ui": true,
    "sample": null,
    "var_args": true
   },
@@ -21184,6 +21378,7 @@ window.DESYNCED_BEHAVIOR = {
    "icon": null,
    "id": "serve_construction",
    "name": "Serve Construction",
+   "node_ui": false,
    "sample": null,
    "var_args": false
   },
@@ -21204,6 +21399,7 @@ window.DESYNCED_BEHAVIOR = {
    "icon": "icons/skin__Icons__Special__Commands__Notify.png",
    "id": "debug_print",
    "name": "Debug Print",
+   "node_ui": false,
    "sample": null,
    "var_args": false
   },
@@ -21230,12 +21426,14 @@ window.DESYNCED_BEHAVIOR = {
     },
     {
      "desc": "Component (and index if multiple are equipped)",
+     "extra": true,
      "kind": "in",
      "name": "Component/Index",
      "type": "comp_num"
     },
     {
      "desc": "Failed to get register",
+     "extra": true,
      "kind": "exec",
      "name": "Failed",
      "type": null
@@ -21248,6 +21446,7 @@ window.DESYNCED_BEHAVIOR = {
    "icon": "icons/skin__Icons__Special__Commands__Set Component Reg.png",
    "id": "get_reg_remotely",
    "name": "Get from Component Remotely",
+   "node_ui": false,
    "sample": null,
    "var_args": false
   },
@@ -21262,6 +21461,7 @@ window.DESYNCED_BEHAVIOR = {
     },
     {
      "desc": "Component (and index if multiple are equipped)",
+     "extra": true,
      "kind": "in",
      "name": "Component/Index",
      "type": "comp_num"
@@ -21280,6 +21480,7 @@ window.DESYNCED_BEHAVIOR = {
    "icon": "icons/skin__Icons__Special__Commands__Set Component Reg.png",
    "id": "load_behavior",
    "name": "Load Behavior",
+   "node_ui": true,
    "sample": null,
    "var_args": true
   },
@@ -21294,6 +21495,7 @@ window.DESYNCED_BEHAVIOR = {
     },
     {
      "desc": "",
+     "extra": true,
      "kind": "in",
      "name": "Timeout",
      "type": "num"
@@ -21306,6 +21508,7 @@ window.DESYNCED_BEHAVIOR = {
    "icon": "icons/skin__Icons__Special__Commands__Notify.png",
    "id": "notify",
    "name": "Notify",
+   "node_ui": true,
    "sample": "V02rugD00ZsUA21cKTA34kYhJ1rBwi41rBxFC07Fz2w28CU1P0as2O11rBwhY1rBxFC28EzzP22WKBc2Dq0xw00UuuY01S",
    "var_args": true
   },
@@ -21326,6 +21529,7 @@ window.DESYNCED_BEHAVIOR = {
    "icon": "icons/skin__Icons__Special__Commands__Notify.png",
    "id": "ping",
    "name": "Ping",
+   "node_ui": false,
    "sample": "V02rugE1CW6YQ1rAMqo34kZAG1kNZqx1sI96h00UuuY0FuEN730UuGE1tR5zU00UuuY016",
    "var_args": false
   },
@@ -21346,6 +21550,7 @@ window.DESYNCED_BEHAVIOR = {
    "icon": "icons/skin__Icons__Special__Commands__Make Order.png",
    "id": "event_radio",
    "name": "Radio Event",
+   "node_ui": true,
    "sample": null,
    "var_args": false
   },
@@ -21372,6 +21577,7 @@ window.DESYNCED_BEHAVIOR = {
    "icon": "icons/skin__Icons__Special__Commands__Scan.png",
    "id": "read_radio",
    "name": "Read Radio",
+   "node_ui": false,
    "sample": null,
    "var_args": false
   },
@@ -21398,6 +21604,7 @@ window.DESYNCED_BEHAVIOR = {
    "icon": "icons/skin__Icons__Special__Commands__Scan.png",
    "id": "read_signal",
    "name": "Read Signal",
+   "node_ui": false,
    "sample": null,
    "var_args": false
   },
@@ -21424,12 +21631,14 @@ window.DESYNCED_BEHAVIOR = {
     },
     {
      "desc": "Component (and index if multiple are equipped)",
+     "extra": true,
      "kind": "in",
      "name": "Component/Index",
      "type": "comp_num"
     },
     {
      "desc": "Failed to set register",
+     "extra": true,
      "kind": "exec",
      "name": "Failed",
      "type": null
@@ -21442,6 +21651,7 @@ window.DESYNCED_BEHAVIOR = {
    "icon": "icons/skin__Icons__Special__Commands__Set Component Reg.png",
    "id": "set_reg_remotely",
    "name": "Set to Component Remotely",
+   "node_ui": false,
    "sample": null,
    "var_args": false
   },
@@ -21466,6 +21676,7 @@ window.DESYNCED_BEHAVIOR = {
    "icon": "icons/skin__Icons__Special__Commands__Make Order.png",
    "id": "activate",
    "name": "Activate",
+   "node_ui": false,
    "sample": null,
    "var_args": false
   },
@@ -21474,6 +21685,7 @@ window.DESYNCED_BEHAVIOR = {
    "args": [
     {
      "desc": "The unit to check for (if not self)",
+     "extra": true,
      "kind": "in",
      "name": "Unit",
      "type": "entity"
@@ -21498,6 +21710,7 @@ window.DESYNCED_BEHAVIOR = {
    "icon": "icons/skin__Icons__Common__56x56__Home.png",
    "id": "can_equip",
    "name": "Can Equip",
+   "node_ui": false,
    "sample": null,
    "var_args": false
   },
@@ -21511,6 +21724,7 @@ window.DESYNCED_BEHAVIOR = {
    "icon": "icons/skin__Icons__Special__Commands__Set Register.png",
    "id": "clear_all_links",
    "name": "Clear All Links",
+   "node_ui": false,
    "sample": null,
    "var_args": false
   },
@@ -21525,6 +21739,7 @@ window.DESYNCED_BEHAVIOR = {
     },
     {
      "desc": "Index for when multiple components equipped of same type",
+     "extra": true,
      "kind": "in",
      "name": "Component Index",
      "type": "posnum"
@@ -21537,6 +21752,7 @@ window.DESYNCED_BEHAVIOR = {
     },
     {
      "desc": "Index for when multiple components equipped of same type",
+     "extra": true,
      "kind": "in",
      "name": "Component Index",
      "type": "posnum"
@@ -21549,6 +21765,7 @@ window.DESYNCED_BEHAVIOR = {
    "icon": "icons/skin__Icons__Special__Commands__Set Register.png",
    "id": "clear_link",
    "name": "Clear Link",
+   "node_ui": false,
    "sample": "V02rugD00ZrgW1kIyn229KtvP1mdoOq2yRWLc02Gtj720HOnj000gcg29Kh6o04YPFt1r9kT41z2xSD2yPbs9018W0VU",
    "var_args": false
   },
@@ -21569,6 +21786,7 @@ window.DESYNCED_BEHAVIOR = {
    "icon": "icons/skin__Icons__Special__Commands__Move To.png",
    "id": "deploy",
    "name": "Deploy",
+   "node_ui": false,
    "sample": null,
    "var_args": false
   },
@@ -21589,18 +21807,21 @@ window.DESYNCED_BEHAVIOR = {
     },
     {
      "desc": "Specific inventory slot with the component to equip",
+     "extra": true,
      "kind": "in",
      "name": "Slot Index",
      "type": "posnum"
     },
     {
      "desc": "Specific component socket to equip on or swap with",
+     "extra": true,
      "kind": "in",
      "name": "Socket Index",
      "type": "posnum"
     },
     {
      "desc": "The unit to equip component on (if not self)",
+     "extra": true,
      "kind": "in",
      "name": "Unit",
      "type": "entity"
@@ -21613,6 +21834,7 @@ window.DESYNCED_BEHAVIOR = {
    "icon": "icons/skin__Icons__Common__56x56__Home.png",
    "id": "equip_component",
    "name": "Equip Component",
+   "node_ui": false,
    "sample": null,
    "var_args": false
   },
@@ -21633,6 +21855,7 @@ window.DESYNCED_BEHAVIOR = {
     },
     {
      "desc": "The unit to check (if not self)",
+     "extra": true,
      "kind": "in",
      "name": "Unit",
      "type": "entity"
@@ -21645,6 +21868,7 @@ window.DESYNCED_BEHAVIOR = {
    "icon": "icons/skin__Icons__Special__Commands__Compare Values.png",
    "id": "get_equipped_num",
    "name": "Get Equipped Num",
+   "node_ui": false,
    "sample": null,
    "var_args": false
   },
@@ -21665,6 +21889,7 @@ window.DESYNCED_BEHAVIOR = {
     },
     {
      "desc": "Component (and index if multiple are equipped)",
+     "extra": true,
      "kind": "in",
      "name": "Component/Index",
      "type": "comp_num"
@@ -21677,6 +21902,7 @@ window.DESYNCED_BEHAVIOR = {
    "icon": "icons/skin__Icons__Special__Commands__Set Component Reg.png",
    "id": "get_comp_reg",
    "name": "Get from Component",
+   "node_ui": false,
    "sample": null,
    "var_args": false
   },
@@ -21697,12 +21923,14 @@ window.DESYNCED_BEHAVIOR = {
     },
     {
      "desc": "Component (and index if multiple are equipped)",
+     "extra": true,
      "kind": "in",
      "name": "Component/Index",
      "type": "comp_num"
     },
     {
      "desc": "Returns the currently working component",
+     "extra": true,
      "kind": "out",
      "name": "Value",
      "type": null
@@ -21715,6 +21943,7 @@ window.DESYNCED_BEHAVIOR = {
    "icon": "icons/skin__Icons__Special__Commands__Compare Values.png",
    "id": "is_working",
    "name": "Is Working",
+   "node_ui": false,
    "sample": null,
    "var_args": false
   },
@@ -21747,6 +21976,7 @@ window.DESYNCED_BEHAVIOR = {
    "icon": "icons/skin__Icons__Special__Commands__Make Order.png",
    "id": "mine",
    "name": "Mine",
+   "node_ui": false,
    "sample": null,
    "var_args": false
   },
@@ -21791,6 +22021,7 @@ window.DESYNCED_BEHAVIOR = {
    "icon": "icons/skin__Icons__Special__Commands__Scan.png",
    "id": "scan",
    "name": "Radar",
+   "node_ui": false,
    "sample": null,
    "var_args": false
   },
@@ -21805,6 +22036,7 @@ window.DESYNCED_BEHAVIOR = {
     },
     {
      "desc": "Component (and index if multiple are equipped)",
+     "extra": true,
      "kind": "in",
      "name": "Component/Index",
      "type": "comp_num"
@@ -21817,6 +22049,7 @@ window.DESYNCED_BEHAVIOR = {
     },
     {
      "desc": "Component (and index if multiple are equipped)",
+     "extra": true,
      "kind": "in",
      "name": "Component/Index",
      "type": "comp_num"
@@ -21829,6 +22062,7 @@ window.DESYNCED_BEHAVIOR = {
    "icon": "icons/skin__Icons__Special__Commands__Set Register.png",
    "id": "set_link",
    "name": "Set Link",
+   "node_ui": false,
    "sample": "4d3bEIye2fVSng3WqwOU0xokOC25vA8t2JZIgm1UWD613pjgUE0zP4hW36Q9Ly0EoTor3jiXVs1Wqoo80vHdhz4C75Bj3KrEF548U0Xb3es3Dl1mCf1Z000qQ41OU5jHe",
    "var_args": false
   },
@@ -21842,6 +22076,7 @@ window.DESYNCED_BEHAVIOR = {
    "icon": "icons/skin__Icons__Special__Commands__Notify.png",
    "id": "set_signpost",
    "name": "Set Signpost",
+   "node_ui": true,
    "sample": null,
    "var_args": true
   },
@@ -21862,6 +22097,7 @@ window.DESYNCED_BEHAVIOR = {
     },
     {
      "desc": "Component (and index if multiple are equipped)",
+     "extra": true,
      "kind": "in",
      "name": "Component/Index",
      "type": "comp_num"
@@ -21874,6 +22110,7 @@ window.DESYNCED_BEHAVIOR = {
    "icon": "icons/skin__Icons__Special__Commands__Set Component Reg.png",
    "id": "set_comp_reg",
    "name": "Set to Component",
+   "node_ui": false,
    "sample": null,
    "var_args": false
   },
@@ -21894,18 +22131,21 @@ window.DESYNCED_BEHAVIOR = {
     },
     {
      "desc": "Specific component socket to unequip from",
+     "extra": true,
      "kind": "in",
      "name": "Socket Index",
      "type": "posnum"
     },
     {
      "desc": "Specific inventory slot to place into or swap with",
+     "extra": true,
      "kind": "in",
      "name": "Slot Index",
      "type": "posnum"
     },
     {
      "desc": "The unit to equip component on (if not self)",
+     "extra": true,
      "kind": "in",
      "name": "Unit",
      "type": "entity"
@@ -21918,6 +22158,7 @@ window.DESYNCED_BEHAVIOR = {
    "icon": "icons/skin__Icons__Common__56x56__Detach.png",
    "id": "unequip_component",
    "name": "Unequip Component",
+   "node_ui": false,
    "sample": null,
    "var_args": false
   },
@@ -21932,6 +22173,7 @@ window.DESYNCED_BEHAVIOR = {
     },
     {
      "desc": "Component (and index if multiple are equipped)",
+     "extra": true,
      "kind": "in",
      "name": "Component/Index",
      "type": "comp_num"
@@ -21950,6 +22192,7 @@ window.DESYNCED_BEHAVIOR = {
    "icon": "icons/skin__Icons__Special__Commands__Wait.png",
    "id": "wait_component",
    "name": "Wait Component",
+   "node_ui": false,
    "sample": "V02rMa9057Lu41kIyn329KtvP1mdoOq2yRWLc3BYvDV28Aqyl20Fjl11rAJLk22kZQc01oI",
    "var_args": false
   },
@@ -21963,6 +22206,7 @@ window.DESYNCED_BEHAVIOR = {
    "icon": "icons/skin__Icons__Common__56x56__Deny.png",
    "id": "last",
    "name": "Break",
+   "node_ui": true,
    "sample": null,
    "var_args": false
   },
@@ -21976,6 +22220,7 @@ window.DESYNCED_BEHAVIOR = {
    "icon": null,
    "id": "call",
    "name": "Call",
+   "node_ui": true,
    "sample": null,
    "var_args": true
   },
@@ -21989,6 +22234,7 @@ window.DESYNCED_BEHAVIOR = {
    "icon": null,
    "id": "cmt",
    "name": "Comment",
+   "node_ui": false,
    "sample": null,
    "var_args": false
   },
@@ -22009,6 +22255,7 @@ window.DESYNCED_BEHAVIOR = {
    "icon": "icons/skin__Icons__Common__56x56__J Value.png",
    "id": "jump",
    "name": "Jump",
+   "node_ui": false,
    "sample": "5m3YxVw84XJFlw24tPSo1r2L8L3mKUrZ2SEiKA1NUiEH1MDB7y0QmVQm0Qz9aJ3hYzUj1tPR554Fop503HO9MG3M0r9Y3y90eu2MBd5m2xxcAA0962pa0oCuIy1cMU7G2iiUGY3Y4d1W2Nd5410aQYkf28dFvn3EQa3r3klEil1kXFpA0AbN7C2i2XeI0Mc4Oj",
    "var_args": false
   },
@@ -22029,6 +22276,7 @@ window.DESYNCED_BEHAVIOR = {
    "icon": "icons/skin__Icons__Special__Commands__Set Register.png",
    "id": "label",
    "name": "Label",
+   "node_ui": false,
    "sample": "5m3YxVw84XJFlw24tPSo1r2L8L3mKUrZ2SEiKA1NUiEH1MDB7y0QmVQm0Qz9aJ3hYzUj1tPR554Fop503HO9MG3M0r9Y3y90eu2MBd5m2xxcAA0962pa0oCuIy1cMU7G2iiUGY3Y4d1W2Nd5410aQYkf28dFvn3EQa3r3klEil1kXFpA0AbN7C2i2XeI0Mc4Oj",
    "var_args": false
   },
@@ -22042,6 +22290,7 @@ window.DESYNCED_BEHAVIOR = {
    "icon": "icons/skin__Icons__Common__56x56__Unlocked.png",
    "id": "lock",
    "name": "Lock",
+   "node_ui": false,
    "sample": null,
    "var_args": false
   },
@@ -22055,6 +22304,7 @@ window.DESYNCED_BEHAVIOR = {
    "icon": "icons/skin__Icons__Special__Commands__Make Order.png",
    "id": "event_parameter",
    "name": "Parameter Event",
+   "node_ui": true,
    "sample": null,
    "var_args": false
   },
@@ -22068,6 +22318,7 @@ window.DESYNCED_BEHAVIOR = {
    "icon": "icons/skin__Icons__Common__56x56__Deny.png",
    "id": "restart",
    "name": "Restart",
+   "node_ui": false,
    "sample": null,
    "var_args": false
   },
@@ -22081,6 +22332,7 @@ window.DESYNCED_BEHAVIOR = {
    "icon": "icons/skin__Icons__Common__56x56__Deny.png",
    "id": "ret",
    "name": "Return",
+   "node_ui": true,
    "sample": null,
    "var_args": false
   },
@@ -22095,18 +22347,21 @@ window.DESYNCED_BEHAVIOR = {
     },
     {
      "desc": "Second",
+     "extra": true,
      "kind": "exec",
      "name": "Second",
      "type": null
     },
     {
      "desc": "Third",
+     "extra": true,
      "kind": "exec",
      "name": "Third",
      "type": null
     },
     {
      "desc": "Fourth",
+     "extra": true,
      "kind": "exec",
      "name": "Fourth",
      "type": null
@@ -22125,6 +22380,7 @@ window.DESYNCED_BEHAVIOR = {
    "icon": "icons/skin__Icons__Special__Commands__Count Item.png",
    "id": "sequence",
    "name": "Sequence",
+   "node_ui": false,
    "sample": null,
    "var_args": false
   },
@@ -22142,6 +22398,7 @@ window.DESYNCED_BEHAVIOR = {
    "icon": "icons/skin__Icons__Common__56x56__Deny.png",
    "id": "exit",
    "name": "Stop Behavior",
+   "node_ui": false,
    "sample": null,
    "var_args": false
   },
@@ -22155,6 +22412,7 @@ window.DESYNCED_BEHAVIOR = {
    "icon": "icons/skin__Icons__Common__56x56__Unlocked.png",
    "id": "unlock",
    "name": "Unlock",
+   "node_ui": true,
    "sample": null,
    "var_args": false
   },
@@ -22175,6 +22433,7 @@ window.DESYNCED_BEHAVIOR = {
    "icon": "icons/skin__Icons__Special__Commands__Wait.png",
    "id": "wait",
    "name": "Wait Ticks",
+   "node_ui": false,
    "sample": null,
    "var_args": false
   },
@@ -22195,6 +22454,7 @@ window.DESYNCED_BEHAVIOR = {
     },
     {
      "desc": "The unit to check for (if not self)",
+     "extra": true,
      "kind": "in",
      "name": "Unit",
      "type": "entity"
@@ -22207,6 +22467,7 @@ window.DESYNCED_BEHAVIOR = {
    "icon": "icons/skin__Icons__Special__Commands__Count Free Space.png",
    "id": "checkfreespace",
    "name": "Check Space for Item",
+   "node_ui": false,
    "sample": null,
    "var_args": false
   },
@@ -22227,6 +22488,7 @@ window.DESYNCED_BEHAVIOR = {
     },
     {
      "desc": "The unit to check for (if not self)",
+     "extra": true,
      "kind": "in",
      "name": "Unit",
      "type": "entity"
@@ -22239,6 +22501,7 @@ window.DESYNCED_BEHAVIOR = {
    "icon": "icons/skin__Icons__Special__Commands__Count Item.png",
    "id": "count_item",
    "name": "Count Items",
+   "node_ui": true,
    "sample": "V058hik2woTaI21cbOz00W1gr22TIuo1kNaSL20D0P300UuuY3HEnhN02q3fd21cPWy39I8mL1or2Op29Kcbj25sxo500UuuYm",
    "var_args": false
   },
@@ -22253,6 +22516,7 @@ window.DESYNCED_BEHAVIOR = {
     },
     {
      "desc": "The unit to check for (if not self)",
+     "extra": true,
      "kind": "in",
      "name": "Unit",
      "type": "entity"
@@ -22265,6 +22529,7 @@ window.DESYNCED_BEHAVIOR = {
    "icon": "icons/skin__Icons__Special__Commands__Count Item.png",
    "id": "count_slots",
    "name": "Count Slots",
+   "node_ui": true,
    "sample": null,
    "var_args": false
   },
@@ -22279,6 +22544,7 @@ window.DESYNCED_BEHAVIOR = {
     },
     {
      "desc": "Item and amount to drop off",
+     "extra": true,
      "kind": "in",
      "name": "Item / Amount",
      "type": "item_num"
@@ -22297,6 +22563,7 @@ window.DESYNCED_BEHAVIOR = {
    "icon": "icons/skin__Icons__Special__Commands__Drop Items.png",
    "id": "dodrop",
    "name": "Drop Off Items",
+   "node_ui": true,
    "sample": "4W3bEIye3fwNjk3JECPg0y39MG3hY0aB1ec5xT1UMwde1Zo3HO0gAAgb12wbKZ1UOcsF0LrwGE49YVIh2SYWFg0glIqD2VsJgH1WSiu53zcym80tUIMz2mzZEP0ol6XE0k9G5N001DOZ3zge2Ep",
    "var_args": false
   },
@@ -22329,6 +22596,7 @@ window.DESYNCED_BEHAVIOR = {
    "icon": "icons/skin__Icons__Special__Commands__Make Order.png",
    "id": "get_active_order",
    "name": "Get Active Order",
+   "node_ui": false,
    "sample": null,
    "var_args": false
   },
@@ -22355,6 +22623,7 @@ window.DESYNCED_BEHAVIOR = {
    "icon": "icons/skin__Icons__Special__Commands__Count Item.png",
    "id": "get_inventory_item",
    "name": "Get First Item",
+   "node_ui": false,
    "sample": null,
    "var_args": false
   },
@@ -22375,6 +22644,7 @@ window.DESYNCED_BEHAVIOR = {
    "icon": "icons/skin__Icons__Special__Commands__Compare Values.png",
    "id": "get_first_locked_0",
    "name": "Get First Locked Id",
+   "node_ui": false,
    "sample": null,
    "var_args": false
   },
@@ -22407,6 +22677,7 @@ window.DESYNCED_BEHAVIOR = {
    "icon": "icons/skin__Icons__Special__Commands__Count Item.png",
    "id": "get_inventory_item_index",
    "name": "Get Inventory Item",
+   "node_ui": false,
    "sample": null,
    "var_args": false
   },
@@ -22421,6 +22692,7 @@ window.DESYNCED_BEHAVIOR = {
     },
     {
      "desc": "The unit to check for (if not self)",
+     "extra": true,
      "kind": "in",
      "name": "Unit",
      "type": "entity"
@@ -22433,6 +22705,7 @@ window.DESYNCED_BEHAVIOR = {
    "icon": "icons/skin__Icons__Special__Commands__Count Item.png",
    "id": "get_inventory_total",
    "name": "Get Inventory Total",
+   "node_ui": false,
    "sample": null,
    "var_args": false
   },
@@ -22459,6 +22732,7 @@ window.DESYNCED_BEHAVIOR = {
    "icon": "icons/skin__Icons__Special__Commands__Count Item.png",
    "id": "get_item_info",
    "name": "Get Item Info",
+   "node_ui": true,
    "sample": null,
    "var_args": false
   },
@@ -22485,6 +22759,7 @@ window.DESYNCED_BEHAVIOR = {
    "icon": "icons/skin__Icons__Special__Commands__Count Item.png",
    "id": "get_max_stack",
    "name": "Get Max Stack",
+   "node_ui": false,
    "sample": null,
    "var_args": false
   },
@@ -22505,6 +22780,7 @@ window.DESYNCED_BEHAVIOR = {
     },
     {
      "desc": "The unit to check for (if not self)",
+     "extra": true,
      "kind": "in",
      "name": "Unit",
      "type": "entity"
@@ -22517,6 +22793,7 @@ window.DESYNCED_BEHAVIOR = {
    "icon": "icons/skin__Icons__Special__Commands__Count Free Space.png",
    "id": "getfreespace",
    "name": "Get Space for Item",
+   "node_ui": false,
    "sample": null,
    "var_args": false
   },
@@ -22537,6 +22814,7 @@ window.DESYNCED_BEHAVIOR = {
     },
     {
      "desc": "The unit to check for (if not self)",
+     "extra": true,
      "kind": "in",
      "name": "Unit",
      "type": "entity"
@@ -22549,6 +22827,7 @@ window.DESYNCED_BEHAVIOR = {
    "icon": "icons/skin__Icons__Special__Commands__Count Item.png",
    "id": "have_item",
    "name": "Have Item",
+   "node_ui": false,
    "sample": null,
    "var_args": false
   },
@@ -22575,6 +22854,7 @@ window.DESYNCED_BEHAVIOR = {
    "icon": "icons/skin__Icons__Special__Commands__Count Free Space.png",
    "id": "is_fixed",
    "name": "Is Item Slot Locked",
+   "node_ui": false,
    "sample": null,
    "var_args": false
   },
@@ -22589,6 +22869,7 @@ window.DESYNCED_BEHAVIOR = {
     },
     {
      "desc": "Individual slot to lock",
+     "extra": true,
      "kind": "in",
      "name": "Slot Index",
      "type": "posnum"
@@ -22601,6 +22882,7 @@ window.DESYNCED_BEHAVIOR = {
    "icon": "icons/skin__Icons__Special__Commands__Count Free Space.png",
    "id": "lock_slots",
    "name": "Lock Item Slots",
+   "node_ui": true,
    "sample": "2d3bEIye2qnppo1wlqdV2piXHJ4colJi49hpUS49FnY40DeO5V1nK8gH4JRU453rnJr82huMTb1NlveV1qm7Hu1DhRzS3INCCr06d0Qc",
    "var_args": false
   },
@@ -22615,6 +22897,7 @@ window.DESYNCED_BEHAVIOR = {
     },
     {
      "desc": "Item and amount to pick up",
+     "extra": true,
      "kind": "in",
      "name": "Item / Amount",
      "type": "item_num"
@@ -22633,6 +22916,7 @@ window.DESYNCED_BEHAVIOR = {
    "icon": "icons/skin__Icons__Special__Commands__Pick Up Items.png",
    "id": "dopickup",
    "name": "Pick Up Items",
+   "node_ui": true,
    "sample": "4W3bEIye3fwNjk3JECPg0y39MG3hY0aB1ec5xT1UMwde1Zo3HO0gAAgb12wbKZ1UOcsF0LrwGE49YVIh2SYWFg0glIqD2VsJgH1WSiu53zcym80tUIMz2mzZEP0ol6XE0k9G5N001DOZ3zge2Ep",
    "var_args": false
   },
@@ -22647,6 +22931,7 @@ window.DESYNCED_BEHAVIOR = {
     },
     {
      "desc": "Optionally request on a specific logistics channel (1-4)",
+     "extra": true,
      "kind": "in",
      "name": "Channel",
      "type": "posnum"
@@ -22659,6 +22944,7 @@ window.DESYNCED_BEHAVIOR = {
    "icon": "icons/skin__Icons__Special__Commands__Make Order.png",
    "id": "request_item",
    "name": "Request Item",
+   "node_ui": true,
    "sample": "V02rMa900Zlp221cKrw34kYhJ1meMtZ25rrbw07Fz2w24kaMu28DbjZ1rBxEt23ezW900A",
    "var_args": false
   },
@@ -22673,6 +22959,7 @@ window.DESYNCED_BEHAVIOR = {
     },
     {
      "desc": "Optionally request on a specific logistics channel (1-4)",
+     "extra": true,
      "kind": "in",
      "name": "Channel",
      "type": "posnum"
@@ -22685,6 +22972,7 @@ window.DESYNCED_BEHAVIOR = {
    "icon": "icons/skin__Icons__Special__Commands__Make Order.png",
    "id": "request_wait",
    "name": "Request Wait",
+   "node_ui": true,
    "sample": null,
    "var_args": false
   },
@@ -22698,6 +22986,7 @@ window.DESYNCED_BEHAVIOR = {
    "icon": "icons/skin__Icons__Common__32x32__Sort.png",
    "id": "sort_storage",
    "name": "Sort Storage",
+   "node_ui": false,
    "sample": null,
    "var_args": false
   },
@@ -22706,6 +22995,7 @@ window.DESYNCED_BEHAVIOR = {
    "args": [
     {
      "desc": "Individual slot to unlock",
+     "extra": true,
      "kind": "in",
      "name": "Slot Index",
      "type": "posnum"
@@ -22718,6 +23008,7 @@ window.DESYNCED_BEHAVIOR = {
    "icon": "icons/skin__Icons__Special__Commands__Count Free Space.png",
    "id": "unlock_slots",
    "name": "Unlock Item Slots",
+   "node_ui": false,
    "sample": null,
    "var_args": false
   },
@@ -22735,12 +23026,14 @@ window.DESYNCED_BEHAVIOR = {
    "desc": "Diverts the program depending on the category of the passed value",
    "exec_arg": {
     "desc": "Where to continue if there is no match",
+    "index": 2,
     "name": "No Match"
    },
    "explain": "Switches to different execution paths based on an input value.",
    "icon": "icons/skin__Icons__Special__Commands__Compare Values.png",
    "id": "category",
    "name": "Category Switch",
+   "node_ui": true,
    "sample": null,
    "var_args": true
   },
@@ -22770,12 +23063,14 @@ window.DESYNCED_BEHAVIOR = {
    "desc": "Compares two values for full equality",
    "exec_arg": {
     "desc": "Where to continue if the values are the same",
+    "index": 1,
     "name": "If Equal"
    },
    "explain": "Checks if both the <hl>data part</> (identifier, target reference or coordinate) and <hl>numerical part</> of two values are equal and continues execution based on the result.",
    "icon": "icons/skin__Icons__Special__Commands__Compare Values.png",
    "id": "compare_register",
    "name": "Compare",
+   "node_ui": false,
    "sample": null,
    "var_args": false
   },
@@ -22807,12 +23102,14 @@ window.DESYNCED_BEHAVIOR = {
    "desc": "Compare the data part (identifier, target reference or coordinate) of two values",
    "exec_arg": {
     "desc": "Where to continue if the data parts are the same",
+    "index": 1,
     "name": "If Equal"
    },
    "explain": "Checks if the inputs contain the same <hl>data part</> (identifier, target reference or coordinate) and continues execution based on the result.",
    "icon": "icons/skin__Icons__Special__Commands__Compare Values.png",
    "id": "compare_data",
    "name": "Compare Data",
+   "node_ui": false,
    "sample": "V02rMaA1CVygy1rAMqo0007ku00XOHi289lCC1z4boV23ezW221c39c07OOYi1CVzpA22TJ3325rsXl1mZxi922kYAG01oW",
    "var_args": false
   },
@@ -22857,12 +23154,14 @@ window.DESYNCED_BEHAVIOR = {
    "desc": "Divert program depending on the numbers of Value and Compare",
    "exec_arg": {
     "desc": "Where to continue if the numerical values are the same",
+    "index": 1,
     "name": "If Equal"
    },
    "explain": "Compares two numerical values and diverts logic depending on whether one is larger or smaller or both the same.",
    "icon": "icons/skin__Icons__Special__Commands__Compare Values.png",
    "id": "check_number",
    "name": "Compare Number",
+   "node_ui": false,
    "sample": null,
    "var_args": false
   },
@@ -22895,12 +23194,14 @@ window.DESYNCED_BEHAVIOR = {
    "desc": "Compares item or unit types",
    "exec_arg": {
     "desc": "Where to continue if the types are the same",
+    "index": 1,
     "name": "If Equal"
    },
    "explain": "Checks if the inputs are of the same <hl>type</> and continues execution based on the result. Two inputs that don't denote a type will be treated as equal.",
    "icon": "icons/skin__Icons__Special__Commands__Compare Values.png",
    "id": "compare_type",
    "name": "Compare Type",
+   "node_ui": false,
    "sample": "3X3bEIye3Ws2zI1vrccS1GoXMX07HSFF1bRCNE17PfAn12QQs91US35J2fs4Ba0n7R082RvSGF2Z9Y9m2huVZ50FlMsE0QCZ3539VOuz0q0wH32aQ9vc3l5CDH00RCNR0Ypkum0xJ",
    "var_args": false
   },
@@ -22915,42 +23216,49 @@ window.DESYNCED_BEHAVIOR = {
     },
     {
      "desc": "Resources or materials",
+     "extra": true,
      "kind": "exec",
      "name": "Inventory Item",
      "type": null
     },
     {
      "desc": "Components of various sizes",
+     "extra": true,
      "kind": "exec",
      "name": "Component Item",
      "type": null
     },
     {
      "desc": "Unit/building/object types",
+     "extra": true,
      "kind": "exec",
      "name": "Type",
      "type": null
     },
     {
      "desc": "Color/filter/label values",
+     "extra": true,
      "kind": "exec",
      "name": "Information Value",
      "type": null
     },
     {
      "desc": "Research technology values",
+     "extra": true,
      "kind": "exec",
      "name": "Research Value",
      "type": null
     },
     {
      "desc": "World coordinate",
+     "extra": true,
      "kind": "exec",
      "name": "Coordinate",
      "type": null
     },
     {
      "desc": "Reference to an object in the world",
+     "extra": true,
      "kind": "exec",
      "name": "Target Reference",
      "type": null
@@ -22960,12 +23268,14 @@ window.DESYNCED_BEHAVIOR = {
    "desc": "Diverts the program depending on the type of data",
    "exec_arg": {
     "desc": "Where to continue if there is no match",
+    "index": 9,
     "name": "No Match"
    },
    "explain": "Continues execution of the behavior depending on what is contained by the data part of the passed <hl>Data</> value.\n\nOutput pins not connected will continue with 'No Match'.",
    "icon": "icons/skin__Icons__Common__56x56__Processing.png",
    "id": "data_type",
    "name": "Data Type Switch",
+   "node_ui": false,
    "sample": null,
    "var_args": false
   },
@@ -22998,6 +23308,7 @@ window.DESYNCED_BEHAVIOR = {
    "icon": "icons/skin__Icons__Special__Commands__Compare Values.png",
    "id": "is_empty",
    "name": "Is Empty",
+   "node_ui": false,
    "sample": null,
    "var_args": false
   },
@@ -23018,12 +23329,14 @@ window.DESYNCED_BEHAVIOR = {
     },
     {
      "desc": "Second Filter",
+     "extra": true,
      "kind": "in",
      "name": "Filter",
      "type": "radar"
     },
     {
      "desc": "Third Filter",
+     "extra": true,
      "kind": "in",
      "name": "Filter",
      "type": "radar"
@@ -23042,6 +23355,7 @@ window.DESYNCED_BEHAVIOR = {
    "icon": "icons/skin__Icons__Special__Commands__Compare Values.png",
    "id": "match",
    "name": "Match",
+   "node_ui": false,
    "sample": null,
    "var_args": false
   },
@@ -23074,6 +23388,7 @@ window.DESYNCED_BEHAVIOR = {
     },
     {
      "desc": "Closest unit",
+     "extra": true,
      "kind": "out",
      "name": "Closest",
      "type": null
@@ -23086,6 +23401,7 @@ window.DESYNCED_BEHAVIOR = {
    "icon": "icons/skin__Icons__Special__Commands__Closest Enemy.png",
    "id": "select_nearest",
    "name": "Select Nearest",
+   "node_ui": false,
    "sample": null,
    "var_args": false
   },
@@ -23103,12 +23419,14 @@ window.DESYNCED_BEHAVIOR = {
    "desc": "Diverts the program depending on the passed value",
    "exec_arg": {
     "desc": "Where to continue if there is no match",
+    "index": 1,
     "name": "No Match"
    },
    "explain": "Switches to different execution paths based on an input value.",
    "icon": "icons/skin__Icons__Special__Commands__Compare Values.png",
    "id": "switch",
    "name": "Switch",
+   "node_ui": true,
    "sample": null,
    "var_args": true
   },
@@ -23126,54 +23444,63 @@ window.DESYNCED_BEHAVIOR = {
     },
     {
      "desc": "Where to continue if it is a building",
+     "extra": true,
      "kind": "exec",
      "name": "Building",
      "type": null
     },
     {
      "desc": "Where to continue if it is a moving unit",
+     "extra": true,
      "kind": "exec",
      "name": "Unit",
      "type": null
     },
     {
      "desc": "Where to continue if it is a construction site",
+     "extra": true,
      "kind": "exec",
      "name": "Construction",
      "type": null
     },
     {
      "desc": "Where to continue if it is a wall",
+     "extra": true,
      "kind": "exec",
      "name": "Wall",
      "type": null
     },
     {
      "desc": "Where to continue if it is a gate",
+     "extra": true,
      "kind": "exec",
      "name": "Gate",
      "type": null
     },
     {
      "desc": "Where to continue if it is a foundation",
+     "extra": true,
      "kind": "exec",
      "name": "Foundation",
      "type": null
     },
     {
      "desc": "Where to continue if it is a dropped item",
+     "extra": true,
      "kind": "exec",
      "name": "Dropped Item",
      "type": null
     },
     {
      "desc": "Where to continue if it is a resource node",
+     "extra": true,
      "kind": "exec",
      "name": "Resource",
      "type": null
     },
     {
      "desc": "Where to continue if it is a reference to a destroyed object",
+     "extra": true,
      "kind": "exec",
      "name": "Destroyed Object",
      "type": null
@@ -23183,12 +23510,14 @@ window.DESYNCED_BEHAVIOR = {
    "desc": "Diverts the program depending on the type of a target reference",
    "exec_arg": {
     "desc": "Where to continue if there is no match",
+    "index": 11,
     "name": "No Match"
    },
    "explain": "Continues execution of the behavior depending on the type of the passed <hl>Target Reference</>.\n\nOutput pins not connected will continue with 'No Match'.",
    "icon": "icons/skin__Icons__Special__Commands__Compare Values.png",
    "id": "entity_type",
    "name": "Target Type Switch",
+   "node_ui": false,
    "sample": "6W3YxVw81l9GKn2WCHGi0gj82b0g6aYz2vmKaq065ucK3CmCWp1vfP4E2H7Du24HyWfh2S9odm2unxFm1ZO5Nm31faUf2ntqRd0vOFMP13x0s72wB42D2bgl5M1OVg801NWdOF3rw96g00s4gL0x5PUT1nI3uf08dxmi27v6e23DoVNK1HPv",
    "var_args": false
   },
@@ -23203,6 +23532,7 @@ window.DESYNCED_BEHAVIOR = {
     },
     {
      "desc": "The unit to check (if not self)",
+     "extra": true,
      "kind": "in",
      "name": "Unit",
      "type": "entity"
@@ -23215,6 +23545,7 @@ window.DESYNCED_BEHAVIOR = {
    "icon": "icons/skin__Icons__Common__56x56__Network.png",
    "id": "check_logistics_options",
    "name": "Check Logistics",
+   "node_ui": true,
    "sample": null,
    "var_args": false
   },
@@ -23247,6 +23578,7 @@ window.DESYNCED_BEHAVIOR = {
    "icon": "icons/skin__Icons__Special__Commands__Count Item.png",
    "id": "faction_item_amount",
    "name": "Faction Item Amount",
+   "node_ui": false,
    "sample": null,
    "var_args": false
   },
@@ -23267,6 +23599,7 @@ window.DESYNCED_BEHAVIOR = {
     },
     {
      "desc": "",
+     "extra": true,
      "kind": "exec",
      "name": "No Grid",
      "type": null
@@ -23279,6 +23612,7 @@ window.DESYNCED_BEHAVIOR = {
    "icon": "icons/skin__Icons__Special__Commands__Scan.png",
    "id": "get_grid_info",
    "name": "Get Grid Info",
+   "node_ui": true,
    "sample": null,
    "var_args": false
   },
@@ -23302,12 +23636,14 @@ window.DESYNCED_BEHAVIOR = {
    "desc": "Checks if a unit or coordinates is in the logistics network",
    "exec_arg": {
     "desc": "Where to continue if unit or coordinate is in a logistics network",
+    "index": 1,
     "name": "Inside"
    },
    "explain": "Diverts logic depending on whether a unit or coordinate is inside a logistics network.",
    "icon": "icons/skin__Icons__Common__56x56__Power.png",
    "id": "is_logistics",
    "name": "Is Inside Logistics Network",
+   "node_ui": false,
    "sample": null,
    "var_args": false
   },
@@ -23337,12 +23673,14 @@ window.DESYNCED_BEHAVIOR = {
    "desc": "Checks if two units or coordinates are in the same logistics network",
    "exec_arg": {
     "desc": "Where to continue if both units or coordinates are in the same logistics network",
+    "index": 1,
     "name": "Same Grid"
    },
    "explain": "Returns true if the two entities are on the same logistics network.",
    "icon": "icons/skin__Icons__Common__56x56__Power.png",
    "id": "is_same_grid",
    "name": "Is Same Grid",
+   "node_ui": false,
    "sample": null,
    "var_args": false
   },
@@ -23369,6 +23707,7 @@ window.DESYNCED_BEHAVIOR = {
    "icon": "icons/skin__Icons__Special__Commands__Make Order.png",
    "id": "order_transfer",
    "name": "Order Transfer To",
+   "node_ui": false,
    "sample": null,
    "var_args": false
   },
@@ -23382,6 +23721,7 @@ window.DESYNCED_BEHAVIOR = {
    "icon": "icons/skin__Icons__Special__Commands__Make Order.png",
    "id": "order_to_shared_storage",
    "name": "Order to Shared Storage",
+   "node_ui": false,
    "sample": null,
    "var_args": false
   },
@@ -23395,6 +23735,7 @@ window.DESYNCED_BEHAVIOR = {
    "icon": "icons/skin__Icons__Common__56x56__Network.png",
    "id": "set_logistics_options",
    "name": "Set Logistics",
+   "node_ui": true,
    "sample": "2i3flt3g43MHy42CkT121UP6Yj0JlyqH3blvYp12jvHB3Z8O1I3cRcuK13mqwz3cMEYr3cZLWf0g2H8j3cDS2L0RImB10trpdK1nVgZI1MR7684Gjv",
    "var_args": false
   },
@@ -23409,12 +23750,14 @@ window.DESYNCED_BEHAVIOR = {
     },
     {
      "desc": "Minimum range (if not 0)",
+     "extra": true,
      "kind": "in",
      "name": "Min Range",
      "type": "num"
     },
     {
      "desc": "The unit or coordinate to start from (if not self)",
+     "extra": true,
      "kind": "in",
      "name": "Source",
      "type": "coord"
@@ -23439,6 +23782,7 @@ window.DESYNCED_BEHAVIOR = {
    "icon": "icons/skin__Icons__Special__Commands__Make Order.png",
    "id": "for_coordinate",
    "name": "Loop Coordinate",
+   "node_ui": false,
    "sample": null,
    "var_args": false
   },
@@ -23453,6 +23797,7 @@ window.DESYNCED_BEHAVIOR = {
     },
     {
      "desc": "Socket index of the component (is 0 for integrated components)",
+     "extra": true,
      "kind": "out",
      "name": "Socket Index",
      "type": "num"
@@ -23471,6 +23816,7 @@ window.DESYNCED_BEHAVIOR = {
    "icon": "icons/skin__Icons__Special__Commands__Count Item.png",
    "id": "for_component",
    "name": "Loop Equipped Components",
+   "node_ui": false,
    "sample": "4w3YxVw83N5hsf2N72v21wlqdV1w59mf2iQlyI3b6kSN2qNbeT2ucU4M2du9081bSutT2MBBeE2xTuTJ1urOph1tHKMr0LRWRM0avnxQ3jO9Ys38Uk5H1z4OKy1wmQOj1i1HdI0DAn5Y2bW0Av0gyF8N1lgBc51H40X518RUgK0s33RY2IR",
    "var_args": false
   },
@@ -23507,6 +23853,7 @@ window.DESYNCED_BEHAVIOR = {
    "icon": "icons/skin__Icons__Special__Commands__Count Item.png",
    "id": "for_ingredients",
    "name": "Loop Ingredients",
+   "node_ui": true,
    "sample": null,
    "var_args": false
   },
@@ -23527,36 +23874,42 @@ window.DESYNCED_BEHAVIOR = {
     },
     {
      "desc": "Items reserved for outgoing order or recipe",
+     "extra": true,
      "kind": "out",
      "name": "Reserved Stack",
      "type": "num"
     },
     {
      "desc": "Items available",
+     "extra": true,
      "kind": "out",
      "name": "Unreserved Stack",
      "type": "num"
     },
     {
      "desc": "Space reserved for an incoming order",
+     "extra": true,
      "kind": "out",
      "name": "Reserved Space",
      "type": "num"
     },
     {
      "desc": "Remaining space",
+     "extra": true,
      "kind": "out",
      "name": "Unreserved Space",
      "type": "num"
     },
     {
      "desc": "Slot Index",
+     "extra": true,
      "kind": "out",
      "name": "Index",
      "type": "num"
     },
     {
      "desc": "Unit",
+     "extra": true,
      "kind": "in",
      "name": "Unit",
      "type": "entity"
@@ -23569,6 +23922,7 @@ window.DESYNCED_BEHAVIOR = {
    "icon": "icons/skin__Icons__Special__Commands__Count Item.png",
    "id": "for_inventory_item",
    "name": "Loop Inventory Slots",
+   "node_ui": false,
    "sample": null,
    "var_args": false
   },
@@ -23595,6 +23949,7 @@ window.DESYNCED_BEHAVIOR = {
     },
     {
      "desc": "",
+     "extra": true,
      "kind": "out",
      "name": "Index",
      "type": null
@@ -23607,6 +23962,7 @@ window.DESYNCED_BEHAVIOR = {
    "icon": "icons/skin__Icons__Special__Commands__Count Item.png",
    "id": "memory_loop",
    "name": "Loop Memory",
+   "node_ui": true,
    "sample": "5V3YxVw83JETKb3V8u6o0iV6Ya3Jm0vf25wHsQ1DnjVG1EhaLv1NUYvM1MDB7y1AtPzc1Mr8XB36hwCE2jUAWn1Pi73B2dYEbz3zcrTB0oLJd328jlrA3ka87s3r89zO3Ixrjo3pwI720c9HSy0VNcd40bClk31dWIL81s8Y3S00Jq0Y0yAVfc3mu",
    "var_args": false
   },
@@ -23633,6 +23989,7 @@ window.DESYNCED_BEHAVIOR = {
    "icon": "icons/skin__Icons__Special__Commands__Scan.png",
    "id": "for_count_resources",
    "name": "Loop Nearby Resources",
+   "node_ui": false,
    "sample": null,
    "var_args": false
   },
@@ -23653,6 +24010,7 @@ window.DESYNCED_BEHAVIOR = {
     },
     {
      "desc": "Increment step, use -1 or 1 based on inputs if left empty",
+     "extra": true,
      "kind": "in",
      "name": "Step",
      "type": "num"
@@ -23677,6 +24035,7 @@ window.DESYNCED_BEHAVIOR = {
    "icon": "icons/skin__Icons__Special__Commands__Make Order.png",
    "id": "for_number",
    "name": "Loop Number",
+   "node_ui": false,
    "sample": null,
    "var_args": false
   },
@@ -23709,6 +24068,7 @@ window.DESYNCED_BEHAVIOR = {
    "icon": "icons/skin__Icons__Special__Commands__Make Order.png",
    "id": "for_producers",
    "name": "Loop Producers",
+   "node_ui": false,
    "sample": null,
    "var_args": false
   },
@@ -23741,6 +24101,7 @@ window.DESYNCED_BEHAVIOR = {
    "icon": "icons/skin__Icons__Special__Commands__Make Order.png",
    "id": "for_producers_items",
    "name": "Loop Products",
+   "node_ui": true,
    "sample": "4j3YxVw83WrDqD2fYjuz1j3MVd3ZRfWE1c5oAT3EiyEW0kGOAD19i5RG3JlJSv3HVtw82D3pvI0Q7VQX2SBv2A11I1P40ZC10t1eeALa0Kq2BC0Ga2hD3djiSq0LmhmR1GMKQ803DQis048utU3JxDNA0pAghE3BL",
    "var_args": false
   },
@@ -23773,6 +24134,7 @@ window.DESYNCED_BEHAVIOR = {
    "icon": "icons/skin__Icons__Special__Commands__Make Order.png",
    "id": "for_research_unlocks",
    "name": "Loop Research Unlocks",
+   "node_ui": false,
    "sample": "4j3YxVw83N5hsf4870Km1w6gCm2iQlyI3b6v712hIRUP1jxAlq2pXtmm3Ff3bE2N2Q6i1wlqdV0Ux6wP09XDbH1Do6aR1EqNvT2du1M44DohJF1t7hjx3Jk1Rf0pTQdH0BS6ZI02gBTK0rYsiK3AeTx109yTOU0pj94S2ux",
    "var_args": false
   },
@@ -23799,6 +24161,7 @@ window.DESYNCED_BEHAVIOR = {
    "icon": "icons/skin__Icons__Special__Commands__Make Order.png",
    "id": "for_research",
    "name": "Loop Researchable Tech",
+   "node_ui": false,
    "sample": "3h3YxVw83N5hsf4870ro1w6gCm2iQlyI3b6v712hIRUP1jxAlq2pXtmm3Ff3bE2N2Q6i1wlqdV15Hlaf1DtsHb1sz2n90AgpPZ0PrBQg12syJi0aV2c50Nwd3O0o5W",
    "var_args": false
   },
@@ -23825,6 +24188,7 @@ window.DESYNCED_BEHAVIOR = {
    "icon": "icons/skin__Icons__Special__Commands__Make Order.png",
    "id": "for_unlocked",
    "name": "Loop Researched",
+   "node_ui": true,
    "sample": "V0589ch1CVygy21cbNz00W1gr25viZw1z75O31r9TP523ezW01p7QRs29YkjY001Ev24dY6XA1rAMtu33cAe01kNZr92yOV502R0igZ4dP8FQ2xwOJp3jco9u2DsHB01rBkIK1rBOTs23ezW300X",
    "var_args": false
   },
@@ -23845,6 +24209,7 @@ window.DESYNCED_BEHAVIOR = {
     },
     {
      "desc": "Found signal",
+     "extra": true,
      "kind": "out",
      "name": "Signal",
      "type": "entity"
@@ -23863,6 +24228,7 @@ window.DESYNCED_BEHAVIOR = {
    "icon": "icons/skin__Icons__Special__Commands__Make Order.png",
    "id": "for_signal_match",
    "name": "Loop Signal",
+   "node_ui": true,
    "sample": null,
    "var_args": false
   },
@@ -23883,12 +24249,14 @@ window.DESYNCED_BEHAVIOR = {
     },
     {
      "desc": "Second Filter",
+     "extra": true,
      "kind": "in",
      "name": "Filter",
      "type": "radar"
     },
     {
      "desc": "Third Filter",
+     "extra": true,
      "kind": "in",
      "name": "Filter",
      "type": "radar"
@@ -23913,6 +24281,7 @@ window.DESYNCED_BEHAVIOR = {
    "icon": "icons/skin__Icons__Special__Commands__Make Order.png",
    "id": "for_entities_in_range",
    "name": "Loop Units (Range)",
+   "node_ui": false,
    "sample": "V058hik02qAks21cKXI2NbWvV2AjPm81vjnu321MU3Q1q0ayl21cbNw00W1gr25via528CEU31r8wR721MTit21KIal22kYQZ3YGixs1CVzMM02rudx1CW6ow1vjlnH21MU3Q21MPWZ21KGRc0yJrtP28EzzP22WKBc2Dq0xw00UuuY01G",
    "var_args": false
   },
@@ -23939,6 +24308,7 @@ window.DESYNCED_BEHAVIOR = {
    "icon": "icons/skin__Icons__Special__Commands__Count Item.png",
    "id": "memory_get",
    "name": "Memory Get",
+   "node_ui": true,
    "sample": null,
    "var_args": false
   },
@@ -23965,6 +24335,7 @@ window.DESYNCED_BEHAVIOR = {
    "icon": "icons/skin__Icons__Special__Commands__Count Item.png",
    "id": "memory_insert",
    "name": "Memory Insert",
+   "node_ui": true,
    "sample": null,
    "var_args": false
   },
@@ -23991,6 +24362,7 @@ window.DESYNCED_BEHAVIOR = {
    "icon": "icons/skin__Icons__Special__Commands__Count Item.png",
    "id": "memory_length",
    "name": "Memory Length",
+   "node_ui": true,
    "sample": null,
    "var_args": false
   },
@@ -24017,6 +24389,7 @@ window.DESYNCED_BEHAVIOR = {
    "icon": "icons/skin__Icons__Special__Commands__Count Item.png",
    "id": "memory_remove",
    "name": "Memory Remove",
+   "node_ui": true,
    "sample": null,
    "var_args": false
   },
@@ -24049,6 +24422,7 @@ window.DESYNCED_BEHAVIOR = {
    "icon": "icons/skin__Icons__Special__Commands__Count Item.png",
    "id": "memory_set",
    "name": "Memory Set",
+   "node_ui": true,
    "sample": null,
    "var_args": false
   },
@@ -24069,6 +24443,7 @@ window.DESYNCED_BEHAVIOR = {
     },
     {
      "desc": "",
+     "extra": true,
      "kind": "out",
      "name": "Remove Count",
      "type": null
@@ -24081,6 +24456,7 @@ window.DESYNCED_BEHAVIOR = {
    "icon": "icons/skin__Icons__Special__Commands__Count Item.png",
    "id": "memory_sift",
    "name": "Memory Sift",
+   "node_ui": true,
    "sample": null,
    "var_args": false
   },
@@ -24095,6 +24471,7 @@ window.DESYNCED_BEHAVIOR = {
     },
     {
      "desc": "Unit",
+     "extra": true,
      "kind": "in",
      "name": "Unit",
      "type": "entity"
@@ -24107,6 +24484,7 @@ window.DESYNCED_BEHAVIOR = {
    "icon": "icons/skin__Icons__Special__Commands__Move To.png",
    "id": "attack_move",
    "name": "Attack Move",
+   "node_ui": false,
    "sample": null,
    "var_args": false
   },
@@ -24133,6 +24511,7 @@ window.DESYNCED_BEHAVIOR = {
    "icon": "icons/skin__Icons__Special__Commands__Move To.png",
    "id": "get_location",
    "name": "Get Location",
+   "node_ui": false,
    "sample": "4n3YxVw80sfebZ3FYilH1mhyfZ1aqqXJ3mEgt61mSlGp1lR1A02pEzn83JGOGx2yjtHI03dj7c393Dme48tMBM0oR9Wf3gYKqo4Ir13P0oIFCO1kWMsT3Fqfg00LjJLm4bI1Jf2giIcU4BzdP64d1urc15VNyW2ReA392sJGaE32eOpU00IptM4J1AVYH",
    "var_args": false
   },
@@ -24159,6 +24538,7 @@ window.DESYNCED_BEHAVIOR = {
    "icon": "icons/skin__Icons__Special__Commands__Move To.png",
    "id": "get_offset",
    "name": "Get Offset",
+   "node_ui": false,
    "sample": "2W3bEIye4XJFlw0eSEdy3tXhH132VJta0glM3R1vgfPV2XzKR33GxCnS1mFGcl4SPuUM30qovr0QMAzZ1Ds",
    "var_args": false
   },
@@ -24191,6 +24571,7 @@ window.DESYNCED_BEHAVIOR = {
    "icon": "icons/skin__Icons__Special__Commands__Move To.png",
    "id": "is_passable",
    "name": "Is Passable",
+   "node_ui": false,
    "sample": null,
    "var_args": false
   },
@@ -24211,6 +24592,7 @@ window.DESYNCED_BEHAVIOR = {
    "icon": "icons/skin__Icons__Special__Commands__Notify.png",
    "id": "lookat",
    "name": "Look At",
+   "node_ui": false,
    "sample": null,
    "var_args": false
   },
@@ -24231,6 +24613,7 @@ window.DESYNCED_BEHAVIOR = {
    "icon": "icons/skin__Icons__Special__Commands__Move To.png",
    "id": "moveaway_range",
    "name": "Move Away (Range)",
+   "node_ui": true,
    "sample": null,
    "var_args": false
   },
@@ -24245,6 +24628,7 @@ window.DESYNCED_BEHAVIOR = {
     },
     {
      "desc": "Unit to offset from",
+     "extra": true,
      "kind": "in",
      "name": "Unit",
      "type": "entity"
@@ -24257,6 +24641,7 @@ window.DESYNCED_BEHAVIOR = {
    "icon": "icons/skin__Icons__Special__Commands__Move To.png",
    "id": "move_offset",
    "name": "Move Offset",
+   "node_ui": false,
    "sample": "2W3bEIye4XJFlw0eSEdy3tXhH132VJta0glM3R1vgfPV2XzKR33GxCnS1mFGcl4SPuUM30qovr0QMAzZ1Ds",
    "var_args": false
   },
@@ -24277,6 +24662,7 @@ window.DESYNCED_BEHAVIOR = {
     },
     {
      "desc": "The unit to move (if not self)",
+     "extra": true,
      "kind": "in",
      "name": "Unit",
      "type": "entity"
@@ -24289,6 +24675,7 @@ window.DESYNCED_BEHAVIOR = {
    "icon": "icons/skin__Icons__Special__Commands__Move To.png",
    "id": "domove",
    "name": "Move Unit",
+   "node_ui": true,
    "sample": null,
    "var_args": false
   },
@@ -24302,6 +24689,7 @@ window.DESYNCED_BEHAVIOR = {
    "icon": "icons/skin__Icons__Special__Commands__Scout.png",
    "id": "scout",
    "name": "Scout",
+   "node_ui": true,
    "sample": null,
    "var_args": false
   },
@@ -24328,6 +24716,7 @@ window.DESYNCED_BEHAVIOR = {
    "icon": "icons/skin__Icons__Special__Commands__Scout.png",
    "id": "scout_rand_range",
    "name": "Scout Range",
+   "node_ui": false,
    "sample": null,
    "var_args": false
   },
@@ -24341,6 +24730,7 @@ window.DESYNCED_BEHAVIOR = {
    "icon": "icons/skin__Icons__Special__Commands__Notify.png",
    "id": "stop",
    "name": "Stop Unit",
+   "node_ui": false,
    "sample": null,
    "var_args": false
   },
@@ -24361,6 +24751,7 @@ window.DESYNCED_BEHAVIOR = {
    "icon": "icons/skin__Icons__Special__Commands__Make Order.png",
    "id": "abort_construction",
    "name": "Abort Construction",
+   "node_ui": false,
    "sample": null,
    "var_args": false
   },
@@ -24381,6 +24772,7 @@ window.DESYNCED_BEHAVIOR = {
     },
     {
      "desc": "Optional Component to check (if Component not equipped)",
+     "extra": true,
      "kind": "in",
      "name": "Component",
      "type": "comp_num"
@@ -24390,12 +24782,14 @@ window.DESYNCED_BEHAVIOR = {
    "desc": "Returns if a unit can produce an item",
    "exec_arg": {
     "desc": "Where to continue if the item cannot be produced",
+    "index": 1,
     "name": "Cannot Produce"
    },
    "explain": "Checks if a unit can produce a specific item and diverts logic depending on the result.",
    "icon": "icons/skin__Icons__Special__Commands__Can Produce.png",
    "id": "can_produce",
    "name": "Can Produce",
+   "node_ui": false,
    "sample": null,
    "var_args": false
   },
@@ -24416,6 +24810,7 @@ window.DESYNCED_BEHAVIOR = {
    "icon": "icons/skin__Icons__Special__Commands__Make Order.png",
    "id": "clear_research",
    "name": "Clear Research Tech",
+   "node_ui": false,
    "sample": null,
    "var_args": false
   },
@@ -24442,6 +24837,7 @@ window.DESYNCED_BEHAVIOR = {
    "icon": "icons/skin__Icons__Special__Commands__Make Order.png",
    "id": "get_research_requirement",
    "name": "Get Research Requirement",
+   "node_ui": false,
    "sample": null,
    "var_args": false
   },
@@ -24462,6 +24858,7 @@ window.DESYNCED_BEHAVIOR = {
    "icon": "icons/skin__Icons__Special__Commands__Make Order.png",
    "id": "get_research",
    "name": "Get Research Tech",
+   "node_ui": false,
    "sample": null,
    "var_args": false
   },
@@ -24488,6 +24885,7 @@ window.DESYNCED_BEHAVIOR = {
    "icon": "icons/skin__Icons__Special__Commands__Make Order.png",
    "id": "is_unlocked",
    "name": "Is Researched",
+   "node_ui": false,
    "sample": null,
    "var_args": false
   },
@@ -24496,18 +24894,21 @@ window.DESYNCED_BEHAVIOR = {
    "args": [
     {
      "desc": "Target location, or at currently location if not specified",
+     "extra": true,
      "kind": "in",
      "name": "Coordinate",
      "type": "coord"
     },
     {
      "desc": "Building Rotation (0 to 3) (default 0)",
+     "extra": true,
      "kind": "in",
      "name": "Rotation",
      "type": "posnum"
     },
     {
      "desc": "Reference to the placed building",
+     "extra": true,
      "kind": "out",
      "name": "Target Reference",
      "type": null
@@ -24526,6 +24927,7 @@ window.DESYNCED_BEHAVIOR = {
    "icon": "icons/skin__Icons__Special__Commands__Make Order.png",
    "id": "construct",
    "name": "Place Construction",
+   "node_ui": true,
    "sample": null,
    "var_args": true
   },
@@ -24534,18 +24936,21 @@ window.DESYNCED_BEHAVIOR = {
    "args": [
     {
      "desc": "Component (and index if multiple are equipped)",
+     "extra": true,
      "kind": "in",
      "name": "Component/Index",
      "type": "comp_num"
     },
     {
      "desc": "The unit or building to operate on (if not self)",
+     "extra": true,
      "kind": "in",
      "name": "Unit",
      "type": "entity"
     },
     {
      "desc": "Component and index the production was started on",
+     "extra": true,
      "kind": "out",
      "name": "Component/Index",
      "type": null
@@ -24564,6 +24969,7 @@ window.DESYNCED_BEHAVIOR = {
    "icon": "icons/skin__Icons__Special__Commands__Make Order.png",
    "id": "produce_unit",
    "name": "Produce Unit",
+   "node_ui": true,
    "sample": null,
    "var_args": true
   },
@@ -24584,6 +24990,7 @@ window.DESYNCED_BEHAVIOR = {
    "icon": "icons/skin__Icons__Special__Commands__Make Order.png",
    "id": "set_research",
    "name": "Set Research Tech",
+   "node_ui": false,
    "sample": null,
    "var_args": false
   },
@@ -24598,6 +25005,7 @@ window.DESYNCED_BEHAVIOR = {
     },
     {
      "desc": "The unit to check for (if not self)",
+     "extra": true,
      "kind": "in",
      "name": "Unit",
      "type": "entity"
@@ -24610,6 +25018,7 @@ window.DESYNCED_BEHAVIOR = {
    "icon": "icons/skin__Icons__Special__Commands__Check Battery.png",
    "id": "check_battery",
    "name": "Check Battery",
+   "node_ui": false,
    "sample": null,
    "var_args": false
   },
@@ -24624,6 +25033,7 @@ window.DESYNCED_BEHAVIOR = {
     },
     {
      "desc": "The unit or coordinate to check for (if not self)",
+     "extra": true,
      "kind": "in",
      "name": "Target",
      "type": "coord"
@@ -24636,6 +25046,7 @@ window.DESYNCED_BEHAVIOR = {
    "icon": "icons/skin__Icons__Common__56x56__Power.png",
    "id": "check_grid_effeciency",
    "name": "Check Efficiency",
+   "node_ui": false,
    "sample": null,
    "var_args": false
   },
@@ -24650,6 +25061,7 @@ window.DESYNCED_BEHAVIOR = {
     },
     {
      "desc": "The unit to check for (if not self)",
+     "extra": true,
      "kind": "in",
      "name": "Unit",
      "type": "entity"
@@ -24662,6 +25074,7 @@ window.DESYNCED_BEHAVIOR = {
    "icon": "icons/skin__Icons__Common__56x56__H Value.png",
    "id": "check_health",
    "name": "Check Health",
+   "node_ui": false,
    "sample": null,
    "var_args": false
   },
@@ -24676,18 +25089,21 @@ window.DESYNCED_BEHAVIOR = {
     },
     {
      "desc": "The unit to check for (if not self)",
+     "extra": true,
      "kind": "in",
      "name": "Unit",
      "type": "entity"
     },
     {
      "desc": "Value of battery remaining",
+     "extra": true,
      "kind": "out",
      "name": "Current",
      "type": null
     },
     {
      "desc": "Value of maximum battery amount",
+     "extra": true,
      "kind": "out",
      "name": "Max",
      "type": null
@@ -24700,6 +25116,7 @@ window.DESYNCED_BEHAVIOR = {
    "icon": "icons/skin__Icons__Special__Commands__Check Battery.png",
    "id": "get_battery",
    "name": "Get Battery",
+   "node_ui": false,
    "sample": null,
    "var_args": false
   },
@@ -24714,12 +25131,14 @@ window.DESYNCED_BEHAVIOR = {
     },
     {
      "desc": "Second Filter",
+     "extra": true,
      "kind": "in",
      "name": "Filter",
      "type": "radar"
     },
     {
      "desc": "Third Filter",
+     "extra": true,
      "kind": "in",
      "name": "Filter",
      "type": "radar"
@@ -24738,6 +25157,7 @@ window.DESYNCED_BEHAVIOR = {
    "icon": "icons/skin__Icons__Special__Commands__Closest Enemy.png",
    "id": "get_closest_entity",
    "name": "Get Closest Unit",
+   "node_ui": false,
    "sample": null,
    "var_args": false
   },
@@ -24758,12 +25178,14 @@ window.DESYNCED_BEHAVIOR = {
     },
     {
      "desc": "Value of health remaining",
+     "extra": true,
      "kind": "out",
      "name": "Current",
      "type": null
     },
     {
      "desc": "Value of maximum health",
+     "extra": true,
      "kind": "out",
      "name": "Max",
      "type": null
@@ -24776,6 +25198,7 @@ window.DESYNCED_BEHAVIOR = {
    "icon": "icons/skin__Icons__Common__56x56__H Value.png",
    "id": "get_health",
    "name": "Get Health",
+   "node_ui": false,
    "sample": null,
    "var_args": false
   },
@@ -24790,6 +25213,7 @@ window.DESYNCED_BEHAVIOR = {
     },
     {
      "desc": "The component identifier and equipped index of the running behavior controller",
+     "extra": true,
      "kind": "out",
      "name": "Component/Index",
      "type": null
@@ -24802,6 +25226,7 @@ window.DESYNCED_BEHAVIOR = {
    "icon": "icons/skin__Icons__Special__Commands__Set Register.png",
    "id": "get_self",
    "name": "Get Self",
+   "node_ui": false,
    "sample": "V02rugE1CW6YQ1rAMqo34kZAG1kNZqx1sI96h00UuuY0FuEN730UuGE1tR5zU00UuuY016",
    "var_args": false
   },
@@ -24822,12 +25247,14 @@ window.DESYNCED_BEHAVIOR = {
     },
     {
      "desc": "Value of shield remaining",
+     "extra": true,
      "kind": "out",
      "name": "Current",
      "type": null
     },
     {
      "desc": "Value of maximum shield amount",
+     "extra": true,
      "kind": "out",
      "name": "Max",
      "type": null
@@ -24840,6 +25267,7 @@ window.DESYNCED_BEHAVIOR = {
    "icon": "icons/skin__Icons__Common__56x56__H Value.png",
    "id": "get_shield",
    "name": "Get Shield",
+   "node_ui": false,
    "sample": null,
    "var_args": false
   },
@@ -24866,6 +25294,7 @@ window.DESYNCED_BEHAVIOR = {
    "icon": "icons/skin__Icons__Common__56x56__Power.png",
    "id": "get_entity_at",
    "name": "Get Unit At",
+   "node_ui": false,
    "sample": null,
    "var_args": false
   },
@@ -24892,6 +25321,7 @@ window.DESYNCED_BEHAVIOR = {
    "icon": "icons/skin__Icons__Special__Commands__Count Item.png",
    "id": "get_unit_info",
    "name": "Get Unit Info",
+   "node_ui": true,
    "sample": null,
    "var_args": false
   },
@@ -24918,6 +25348,7 @@ window.DESYNCED_BEHAVIOR = {
    "icon": "icons/skin__Icons__Special__Commands__Count Item.png",
    "id": "get_unit_power_info",
    "name": "Get Unit Power Info",
+   "node_ui": true,
    "sample": null,
    "var_args": false
   },
@@ -24932,6 +25363,7 @@ window.DESYNCED_BEHAVIOR = {
     },
     {
      "desc": "The unit to check for (if not self)",
+     "extra": true,
      "kind": "in",
      "name": "Unit",
      "type": "entity"
@@ -24950,6 +25382,7 @@ window.DESYNCED_BEHAVIOR = {
    "icon": "icons/skin__Icons__Special__Commands__Count Item.png",
    "id": "has_like_component",
    "name": "Has Like Component",
+   "node_ui": false,
    "sample": null,
    "var_args": false
   },
@@ -24976,6 +25409,7 @@ window.DESYNCED_BEHAVIOR = {
    "icon": "icons/skin__Icons__Special__Commands__Count Free Space.png",
    "id": "is_docked",
    "name": "Is Docked",
+   "node_ui": false,
    "sample": null,
    "var_args": false
   },
@@ -24996,6 +25430,7 @@ window.DESYNCED_BEHAVIOR = {
     },
     {
      "desc": "How many of it are equipped",
+     "extra": true,
      "kind": "out",
      "name": "Number",
      "type": null
@@ -25008,6 +25443,7 @@ window.DESYNCED_BEHAVIOR = {
    "icon": "icons/skin__Icons__Special__Commands__Count Free Space.png",
    "id": "is_equipped",
    "name": "Is Equipped",
+   "node_ui": false,
    "sample": null,
    "var_args": false
   },
@@ -25034,6 +25470,7 @@ window.DESYNCED_BEHAVIOR = {
     },
     {
      "desc": "The unit to check (if not self)",
+     "extra": true,
      "kind": "in",
      "name": "Unit",
      "type": "entity"
@@ -25043,12 +25480,14 @@ window.DESYNCED_BEHAVIOR = {
    "desc": "Checks the movement state of a unit",
    "exec_arg": {
     "desc": "Where to continue if unit is moving",
+    "index": 1,
     "name": "Moving"
    },
    "explain": "Checks the movement status of a unit and diverts logic according to the result.",
    "icon": "icons/skin__Icons__Special__Commands__Move To.png",
    "id": "is_moving",
    "name": "Is Moving",
+   "node_ui": false,
    "sample": null,
    "var_args": false
   },
@@ -25062,6 +25501,7 @@ window.DESYNCED_BEHAVIOR = {
    "icon": "icons/skin__Icons__Common__56x56__Power.png",
    "id": "shutdown",
    "name": "Turn Off",
+   "node_ui": false,
    "sample": null,
    "var_args": false
   },
@@ -25075,6 +25515,7 @@ window.DESYNCED_BEHAVIOR = {
    "icon": "icons/skin__Icons__Common__56x56__Power.png",
    "id": "turnon",
    "name": "Turn On",
+   "node_ui": false,
    "sample": null,
    "var_args": false
   },
@@ -25107,6 +25548,7 @@ window.DESYNCED_BEHAVIOR = {
    "icon": "icons/skin__Icons__Special__Commands__Add Numbers.png",
    "id": "add",
    "name": "Add",
+   "node_ui": false,
    "sample": "4n3YxVw80sfebZ3FYilH1mhyfZ1aqqXJ3mEgt61mSlGp1lR1A02pEzn83JGOGx2yjtHI03dj7c393Dme48tMBM0oR9Wf3gYKqo4Ir13P0oIFCO1kWMsT3Fqfg00LjJLm4bI1Jf2giIcU4BzdP64d1urc15VNyW2ReA392sJGaE32eOpU00IptM4J1AVYH",
    "var_args": false
   },
@@ -25139,6 +25581,7 @@ window.DESYNCED_BEHAVIOR = {
    "icon": "icons/skin__Icons__Special__Commands__Compare Values.png",
    "id": "bitwise_op",
    "name": "Bitwise Op",
+   "node_ui": true,
    "sample": null,
    "var_args": false
   },
@@ -25168,12 +25611,14 @@ window.DESYNCED_BEHAVIOR = {
    "desc": "Checks if a specific bit is set in a number",
    "exec_arg": {
     "desc": "Execution path if bit is set",
+    "index": 1,
     "name": "Bit Set"
    },
    "explain": "Checks whether the bit at a specific index is set in the input <hl>Value</>. The index is 1-based (1 = least significant bit).\n\nIf the bit is set (1), execution jumps to the <hl>Bit Set</> path.\nIf the bit is clear (0), execution jumps to the <hl>Bit Clear</> path.",
    "icon": "icons/skin__Icons__Special__Commands__Compare Values.png",
    "id": "check_bit",
    "name": "Check Bit",
+   "node_ui": false,
    "sample": null,
    "var_args": false
   },
@@ -25204,12 +25649,14 @@ window.DESYNCED_BEHAVIOR = {
     },
     {
      "desc": "",
+     "extra": true,
      "kind": "in",
      "name": "X",
      "type": "num"
     },
     {
      "desc": "",
+     "extra": true,
      "kind": "in",
      "name": "Y",
      "type": "num"
@@ -25222,6 +25669,7 @@ window.DESYNCED_BEHAVIOR = {
    "icon": "icons/skin__Icons__Special__Commands__Compare Values.png",
    "id": "combine_register",
    "name": "Combine",
+   "node_ui": false,
    "sample": null,
    "var_args": false
   },
@@ -25251,6 +25699,7 @@ window.DESYNCED_BEHAVIOR = {
    "icon": "icons/skin__Icons__Special__Commands__Set Register.png",
    "id": "set_reg",
    "name": "Copy",
+   "node_ui": false,
    "sample": "3W3bEIye46U9yq3NmKKR12zdfK0kGNlX0yMA8M1sAjR732tz0E0OauG50T7oyz1j5YIq2gViSb24q4jh1UWD624cqTiE2H2sxW27unYF000qIO0f0uTP1",
    "var_args": false
   },
@@ -25271,6 +25720,7 @@ window.DESYNCED_BEHAVIOR = {
     },
     {
      "desc": "The unit or coordinate to start from (if not self)",
+     "extra": true,
      "kind": "in",
      "name": "Source",
      "type": "coord"
@@ -25283,6 +25733,7 @@ window.DESYNCED_BEHAVIOR = {
    "icon": "icons/skin__Icons__Special__Commands__Closest Enemy.png",
    "id": "get_distance",
    "name": "Distance",
+   "node_ui": false,
    "sample": null,
    "var_args": false
   },
@@ -25311,6 +25762,7 @@ window.DESYNCED_BEHAVIOR = {
     },
     {
      "desc": "",
+     "extra": true,
      "kind": "out",
      "name": "Remainder",
      "type": null
@@ -25323,6 +25775,7 @@ window.DESYNCED_BEHAVIOR = {
    "icon": "icons/skin__Icons__Special__Commands__Divide Numbers.png",
    "id": "div",
    "name": "Divide",
+   "node_ui": true,
    "sample": null,
    "var_args": false
   },
@@ -25351,6 +25804,7 @@ window.DESYNCED_BEHAVIOR = {
    "icon": "icons/skin__Icons__Common__56x56__Processing.png",
    "id": "get_type",
    "name": "Get Type",
+   "node_ui": false,
    "sample": "2h3bEIye3Ws2zI1vrccS1GoXMX07HSFF1bRCNE17PfAn12QQs91US35J2fs4Ba0n7R081Dqt8l2ONsvP1XxBYI001eT232ZeBCh",
    "var_args": false
   },
@@ -25383,6 +25837,7 @@ window.DESYNCED_BEHAVIOR = {
    "icon": "icons/skin__Icons__Special__Commands__Mul Numbers.png",
    "id": "mul",
    "name": "Multiply",
+   "node_ui": false,
    "sample": null,
    "var_args": false
   },
@@ -25415,6 +25870,7 @@ window.DESYNCED_BEHAVIOR = {
    "icon": "icons/skin__Icons__Special__Commands__Compare Values.png",
    "id": "percent_value",
    "name": "Percent",
+   "node_ui": false,
    "sample": null,
    "var_args": false
   },
@@ -25423,6 +25879,7 @@ window.DESYNCED_BEHAVIOR = {
    "args": [
     {
      "desc": "The unit or coordinate to start from (if not use 0,0)",
+     "extra": true,
      "kind": "in",
      "name": "Source",
      "type": "coord"
@@ -25447,6 +25904,7 @@ window.DESYNCED_BEHAVIOR = {
    "icon": "icons/skin__Icons__Special__Commands__Count Item.png",
    "id": "random_coordinate",
    "name": "Random Coordinate",
+   "node_ui": false,
    "sample": "4n3YxVw80sfebZ3FYilH1mhyfZ1aqqXJ3mEgt61mSlGp1lR1A02pEzn83JGOGx2yjtHI03dj7c393Dme48tMBM0oR9Wf3gYKqo4Ir13P0oIFCO1kWMsT3Fqfg00LjJLm4bI1Jf2giIcU4BzdP64d1urc15VNyW2ReA392sJGaE32eOpU00IptM4J1AVYH",
    "var_args": false
   },
@@ -25479,6 +25937,7 @@ window.DESYNCED_BEHAVIOR = {
    "icon": "icons/skin__Icons__Special__Commands__Count Item.png",
    "id": "random_number",
    "name": "Random Number",
+   "node_ui": false,
    "sample": null,
    "var_args": false
   },
@@ -25529,6 +25988,7 @@ window.DESYNCED_BEHAVIOR = {
    "icon": "icons/skin__Icons__Special__Commands__Compare Values.png",
    "id": "remap_value",
    "name": "Remap",
+   "node_ui": false,
    "sample": null,
    "var_args": false
   },
@@ -25551,36 +26011,42 @@ window.DESYNCED_BEHAVIOR = {
     },
     {
      "desc": "",
+     "extra": true,
      "kind": "out",
      "name": "Target Reference",
      "type": null
     },
     {
      "desc": "",
+     "extra": true,
      "kind": "out",
      "name": "Identifier",
      "type": null
     },
     {
      "desc": "",
+     "extra": true,
      "kind": "out",
      "name": "X",
      "type": null
     },
     {
      "desc": "",
+     "extra": true,
      "kind": "out",
      "name": "Y",
      "type": null
     },
     {
      "desc": "",
+     "extra": true,
      "kind": "out",
      "name": "Coordinate",
      "type": null
     },
     {
      "desc": "",
+     "extra": true,
      "kind": "out",
      "name": "Data",
      "type": null
@@ -25593,6 +26059,7 @@ window.DESYNCED_BEHAVIOR = {
    "icon": "icons/skin__Icons__Special__Commands__Compare Values.png",
    "id": "separate_register",
    "name": "Separate",
+   "node_ui": false,
    "sample": null,
    "var_args": false
   },
@@ -25613,6 +26080,7 @@ window.DESYNCED_BEHAVIOR = {
    "icon": "icons/skin__Icons__Special__Commands__Compare Values.png",
    "id": "simulation_tick",
    "name": "Simulation Tick",
+   "node_ui": false,
    "sample": null,
    "var_args": false
   },
@@ -25641,6 +26109,7 @@ window.DESYNCED_BEHAVIOR = {
    "icon": "icons/skin__Icons__Special__Commands__Compare Values.png",
    "id": "sqrt",
    "name": "Square Root",
+   "node_ui": false,
    "sample": null,
    "var_args": false
   },
@@ -25673,6 +26142,7 @@ window.DESYNCED_BEHAVIOR = {
    "icon": "icons/skin__Icons__Special__Commands__Substact Numbers.png",
    "id": "sub",
    "name": "Subtract",
+   "node_ui": false,
    "sample": null,
    "var_args": false
   },
@@ -25681,6 +26151,7 @@ window.DESYNCED_BEHAVIOR = {
    "args": [
     {
      "desc": "The unit or coordinate to check for (if not self)",
+     "extra": true,
      "kind": "in",
      "name": "Target",
      "type": "coord"
@@ -25702,12 +26173,14 @@ window.DESYNCED_BEHAVIOR = {
    "desc": "Divert program depending on the altitude at a unit or coordinate",
    "exec_arg": {
     "desc": "No visibility on target",
+    "index": 4,
     "name": "No Visibility"
    },
    "explain": "Branches execution based on the altitude at a location.\n\n<img image=\"Main/textures/behaviors/check_altitude.png\"/>\n\nOptional parameter <hl>Target</> can specify a different unit or a specific coordinate to check.",
    "icon": "icons/skin__Icons__Special__Commands__Compare Values.png",
    "id": "check_altitude",
    "name": "Check Altitude",
+   "node_ui": true,
    "sample": null,
    "var_args": false
   },
@@ -25716,6 +26189,7 @@ window.DESYNCED_BEHAVIOR = {
    "args": [
     {
      "desc": "The unit or coordinate to check for (if not self)",
+     "extra": true,
      "kind": "in",
      "name": "Target",
      "type": "coord"
@@ -25737,12 +26211,14 @@ window.DESYNCED_BEHAVIOR = {
    "desc": "Divert program depending on the blightness at a unit or coordinate",
    "exec_arg": {
     "desc": "No visibility on target",
+    "index": 4,
     "name": "No Visibility"
    },
    "explain": "Branches execution depending on whether a location is inside the <hl>blight</>.\n\nOptional parameter <hl>Target</> can specify a different unit or a specific coordinate to check.",
    "icon": "icons/skin__Icons__Special__Commands__Compare Values.png",
    "id": "check_blight",
    "name": "Check Blight",
+   "node_ui": true,
    "sample": null,
    "var_args": false
   },
@@ -25769,6 +26245,7 @@ window.DESYNCED_BEHAVIOR = {
    "icon": "icons/skin__Icons__Special__Commands__Compare Values.png",
    "id": "is_daynight",
    "name": "Check Day/Night",
+   "node_ui": false,
    "sample": null,
    "var_args": false
   },
@@ -25807,6 +26284,7 @@ window.DESYNCED_BEHAVIOR = {
    "icon": "icons/skin__Icons__Special__Commands__Compare Values.png",
    "id": "get_season",
    "name": "Check Season",
+   "node_ui": false,
    "sample": null,
    "var_args": false
   },
@@ -25842,12 +26320,14 @@ window.DESYNCED_BEHAVIOR = {
    "desc": "Divert program depending on the trust level of a unit's faction towards you",
    "exec_arg": {
     "desc": "No Unit Passed",
+    "index": 1,
     "name": "No Unit"
    },
    "explain": "Returns the trust of the unit passed towards your own faction and diverts logic according to the result.",
    "icon": "icons/skin__Icons__Common__56x56__Question.png",
    "id": "gettrust",
    "name": "Check Trust",
+   "node_ui": false,
    "sample": null,
    "var_args": false
   },
@@ -25868,6 +26348,7 @@ window.DESYNCED_BEHAVIOR = {
    "icon": "icons/skin__Icons__Common__56x56__Question.png",
    "id": "gethome",
    "name": "Get Home",
+   "node_ui": false,
    "sample": null,
    "var_args": false
   },
@@ -25894,6 +26375,7 @@ window.DESYNCED_BEHAVIOR = {
    "icon": "icons/skin__Icons__Special__Commands__Notify.png",
    "id": "get_resource_num",
    "name": "Get Resource Amount",
+   "node_ui": false,
    "sample": null,
    "var_args": false
   },
@@ -25926,6 +26408,7 @@ window.DESYNCED_BEHAVIOR = {
    "icon": "icons/skin__Icons__Special__Commands__Notify.png",
    "id": "get_resource_item",
    "name": "Get Resource Type",
+   "node_ui": false,
    "sample": null,
    "var_args": false
   },
@@ -25946,6 +26429,7 @@ window.DESYNCED_BEHAVIOR = {
    "icon": "icons/skin__Icons__Special__Commands__Compare Values.png",
    "id": "get_stability",
    "name": "Get Stability",
+   "node_ui": false,
    "sample": null,
    "var_args": false
   },
@@ -25972,6 +26456,7 @@ window.DESYNCED_BEHAVIOR = {
    "icon": "icons/skin__Icons__Special__Commands__Read Key.png",
    "id": "readkey",
    "name": "Read Key",
+   "node_ui": false,
    "sample": null,
    "var_args": false
   },
@@ -26004,6 +26489,7 @@ window.DESYNCED_BEHAVIOR = {
    "icon": "icons/skin__Icons__Special__Commands__Drop Items.png",
    "id": "solve",
    "name": "Solve Explorable",
+   "node_ui": false,
    "sample": null,
    "var_args": false
   }

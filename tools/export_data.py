@@ -221,6 +221,10 @@ def main():
                 if size:
                     sockets[size] = sockets.get(size, 0) + 1
                 socket_list.append(size)  # keep empty entries so the indices still match the game's
+            # footprint in tiles (w, h) for drawing multi-building layouts; 1x1 when the visual has none
+            ts = tbl(visual["tile_size"]) if visual else None
+            if ts and ts[1] and ts[2] and (int(ts[1]), int(ts[2])) != (1, 1):
+                e["tile_size"] = [int(ts[1]), int(ts[2])]
             if sockets:
                 e["sockets"] = sockets
                 # in the game's own order: a blueprint's socket index is the 1-based position in this list
@@ -350,8 +354,11 @@ def main():
         for _, a in (tbl(ins["args"]) or {}).items():
             a = tbl(a)
             if a:
-                args.append({"kind": str(a[1]), "name": str(a[2] or ""), "desc": str(a[3] or ""),
-                             "type": str(a[4]) if a[4] else None})
+                arg = {"kind": str(a[1]), "name": str(a[2] or ""), "desc": str(a[3] or ""),
+                       "type": str(a[4]) if a[4] else None}
+                if a[5]:  # "is extra param": hidden under the node's "Extra Options" in the game's editor
+                    arg["extra"] = True
+                args.append(arg)
         ex = tbl(ins["exec_arg"])  # the node's own exec output, e.g. "No Match"
         instructions.append({
             "id": str(key),
@@ -361,7 +368,10 @@ def main():
             "desc": str(ins["desc"] or ""),
             "explain": str(ins["explain"] or ""),
             "args": args,
-            "exec_arg": {"name": str(ex[2] or ""), "desc": str(ex[3] or "")} if ex else None,
+            # index = which exec value the node's own (top-right) exec pin stands for
+            "exec_arg": {"index": int(ex[1]) if isinstance(ex[1], (int, float)) else None,
+                         "name": str(ex[2] or ""), "desc": str(ex[3] or "")} if ex else None,
+            "node_ui": ins["node_ui"] is not None,  # the node has its own extra controls in the game's editor
             "var_args": ins["var_args"] is not None,
             "altnames": sorted(str(v) for v in values(ins["altnames"])),
             "sample": str(ins["sample"]) if ins["sample"] else None,
